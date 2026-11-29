@@ -106,6 +106,20 @@ she'll write first. she always does
 - `she's bad at replying too`：Juno 把两个人配在一起的理由，它自己说了一半。
 - **导出：** `Introduction from Juno · Rachel · Sent after: 1 day on Orbit`（不写原因，2026-11-19）
 
+### 1.2a 2025 年 4 月 2 日，周三
+
+```text
+You  11:52 PM
+tell me a joke
+
+Juno  11:52 PM
+i'm not good at those
+ask me again sometime
+```
+
+- 翻旧聊天的玩家由此知道可以问它要笑话（`night1-layers.md` 10.4）。今晚再问，它有三个准备好了。
+- 2026-11-29 定。
+
 ### 1.3 2025 年 8 月 5 日，周二
 
 ```text

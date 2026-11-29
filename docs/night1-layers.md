@@ -1313,6 +1313,13 @@ Delete account                              ›
 ### 10.4 好奇心的回报和彩蛋
 
 - **采纳：** `night1-game-design.md` §7 的十二样，和 `revision-2026-11.md` §8.4 的彩蛋规则与清单（`review/2026-11-fable-playtest-response.md` 7.3）。彩蛋不能像线索；手机里的彩蛋记进导出，收成一行；房间里的不记。第一晚先做五六样，之后零散地加。
+- **Juno 的三个笑话（2026-11-29 定）：** 玩家在 Juno 的对话里自己打字要笑话（`tell me a joke`、`say something funny`、`make me laugh` 之类）时，游戏代码认出来，用固定台词回，不交给模型。按次序：
+  1. `knock knock` → 建议回复 `who's there` → `orbit` → 建议回复 `orbit who` → `orbit-ter late than never`
+  2. `i read a book about anti-gravity` · `couldn't put it down`
+  3. `what do you call a friend who never logs off` · `me`
+  - 第四次起：`that's all i have`。不推进剧情。每次都记进导出（`Jokes requested: N`，收在 `Other things you did` 里）。
+  - 模型接上以后也不变：笑话只有这三个。
+  - 没定：Juno 挽留时主动提出讲笑话（`want to hear a bad joke first`），要在 `juno-past-and-retention.md` §2 里找位置，12 月 3 日之后再定。
 
 ### 10.5 试一下（game night）
 

@@ -64,7 +64,7 @@ function words(s) {
   return " " + String(s).toLowerCase().replace(/[’‘]/g, "'").replace(/[^a-z0-9' ]+/g, " ").replace(/\s+/g, " ").trim() + " ";
 }
 
-const MAX_WORDS = 25; // Juno texts; a paragraph is the model drifting out of character
+const MAX_WORDS = 14; // Juno texts; a paragraph is the model drifting out of character
 
 // The first rule a line breaks for this intent, or null if it's fine.
 function brokenRule(intent, text) {

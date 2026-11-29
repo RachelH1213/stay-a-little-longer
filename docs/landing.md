@@ -213,6 +213,22 @@ Two deployments, not one build with a switch in the page (save-system §12).
 
 > What you type to Juno may be saved on this computer to help improve the game. Nothing is sent online. Your name stays on this computer.
 
+**Decided 2026-11-29 (the author): the build uses the release notice above from now on, not the current-build one.** What makes it true is built with it: the name is replaced with `[PLAYER_NAME]` before anything is sent (save-system §12); the game keeps no free text the player typed outside the save (any local log of Juno's misses runs in the Unity editor only); `api/reply.js` writes no message text to its logs. Below the notice, a line `How your data is used ›` opens this page (outside the fiction, like Before You Begin):
+
+> **How your data is used**
+>
+> **What is sent.** When you type a message to Juno that the game has no written reply for, that message and the last few lines of your conversation with Juno are sent to Anthropic, the company that makes the Claude AI models, to write Juno's reply. Your name is replaced before anything is sent. Replies you choose from Suggested replies are not sent. Nothing else on the phone is sent.
+>
+> **What Anthropic keeps.** Under its commercial terms, Anthropic deletes what it receives within 30 days. Messages its safety systems flag can be kept for up to 2 years. It does not use them to train its models.
+>
+> **What the developer keeps.** Nothing you type. The server that passes your message on does not record it.
+>
+> **On this computer.** Your progress is saved here, including your conversations in the game. Settings › Delete all local data removes it.
+>
+> **You don't have to type.** The whole game can be finished with Suggested replies alone.
+
+Checked against Anthropic's pages on 2026-11-29 (platform.claude.com, "API and data retention"; privacy.claude.com, "How long do you store my organization's data?" and "Is my data used for model training?"). Check again before each release.
+
 **"How your data is used"** must state: the provider by name; which messages are sent; whether and how long the provider keeps them (checked against the provider's current terms when written, never from memory); what the developer keeps; how to delete local data; and that the whole game can be finished without typing.
 
 All other copy on these screens: **TBD** by the author.

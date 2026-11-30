@@ -392,6 +392,22 @@ From the playtest with classmates and Ernesto Klar, and `review/2026-11-fable-pl
 ### 8.5 Places
 
 - **A café prologue, without the phone.** Before the room: the café table, the phone face down, the chair opposite empty. The player chooses quiet lines under the picture, like `Go to sleep` and Saturday's three: 9:02 `Text her` (the phone lights for a moment with `here` sent, then dims); 9:27 `Text her again` or `Keep waiting` (waiting changes nothing); 9:41 `Go home` (`heading home`, `message me when you can`). Then black, 11:31, the room. The player never sees Plans or Juno there, so nothing leaks; the messages are the ones already in her thread. Wording is a draft. It shares code with Saturday's scene. One new picture. The opening order becomes Title → Before You Begin → Name → café → the room.
+- **The café prologue, decided in detail (2026-11-30, the author: build it now, before Dec 3).** The picture is the approved one (`StayALittleLonger_Rebuild`, `ArtSource/cafe/`, review `2026-11-29-cafe-art`), its six states stacked as its README says. No phone screen, no Orbit, no Juno, no status bar: only the picture, a small time caption at the bottom left (Secondary style of the room, like `Put down`), and the choices at the bottom right where `Go to sleep` sits. One choice at a time unless two are listed. Nothing costs battery.
+
+  | Time | Picture | Choices | What happens |
+  |---|---|---|---|
+  | — | black | — | `Tuesday, October 20` · `Halfway Café`, centred, 2 s, then the picture fades in |
+  | 8:51 PM | cup full, phone face down, the next table taken | `Wait` | the caption becomes 9:02 PM |
+  | 9:02 PM | same | `Text her` | the phone turns over, lit, and `here` appears in a small line above the choices for 2 s; the phone goes face down again |
+  | 9:27 PM | cup empty, the next table still taken | `Text her again` · `Keep waiting` | `Text her again`: the phone lights with `you ok?`, as above. `Keep waiting`: nothing is sent; the next table empties while the player watches (a 1 s cross-fade) |
+  | 9:41 PM | closing: stools up on the counter, the next table cleared | `Go home` | the phone lights with `heading home` then `message me when you can`; then the phone is gone from the table; 2 s; black |
+  | — | black | — | `11:31 PM`, 2 s, then the room and Juno's `still awake?` as now |
+
+  - **Rachel's thread follows what was sent:** `here` 9:02, `you ok?` 9:27 only if the player chose `Text her again`, `heading home` and `message me when you can` 9:41, all `Delivered`. Never a message the player didn't send. Recorded: `cafe_texted_again` (true/false).
+  - **The room's first two Night Log lines** become `Waited at Halfway Café. She never came.` and `Phone at 20%. My cable's at the studio.` The notebook isn't open the first time the phone is picked up; it opens itself the first time a new line is written to it that night (`desk-cards-notebook.md` 6.2, changed 2026-11-30).
+  - **Saving:** quitting during the café starts it again from the top on Continue; once the room appears, Continue goes to the room. Esc opens the pause menu as in the room.
+  - Reduce motion: every fade is a cut. Sound, if any: rain and a quiet café, the phone's buzz when it lights.
+  - Not in it: the barista's line, the subway.
 - **Wednesday morning** is the same room in morning light; **Saturday** the same room at dusk (already decided). No kitchen and no subway.
 - **Dani's visit on Wednesday night** is a knock and a new thing on the desk; she is not drawn.
 - Not used: a passer-by in a park who saw Rachel (the player has never met her and she isn't missing); going out at night when stuck (the clock and the battery are the night's tension).

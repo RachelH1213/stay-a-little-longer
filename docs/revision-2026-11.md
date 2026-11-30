@@ -400,7 +400,7 @@ From the playtest with classmates and Ernesto Klar, and `review/2026-11-fable-pl
   | 8:51 PM | cup full, phone face down, the next table taken | `Wait` | the caption becomes 9:02 PM |
   | 9:02 PM | same | `Text her` | the phone turns over, lit, and `here` appears in a small line above the choices for 2 s; the phone goes face down again |
   | 9:27 PM | cup empty, the next table still taken | `Text her again` · `Keep waiting` | `Text her again`: the phone lights with `you ok?`, as above. `Keep waiting`: nothing is sent; the next table empties while the player watches (a 1 s cross-fade) |
-  | 9:41 PM | closing: stools up on the counter, the next table cleared | `Go home` | the phone lights with `heading home` then `message me when you can`; then the phone is gone from the table; 2 s; black |
+  | 9:41 PM | closing: every light in the café goes off at once (a cut, no fade), the next table cleared; the street outside stays lit (the author's change, 2026-11-30, replacing the stools on the counter) | `Go home` | the phone lights with `heading home` then `message me when you can`; then the phone is gone from the table; 2 s; black |
   | — | black | — | `11:31 PM`, 2 s, then the room and Juno's `still awake?` as now |
 
   - **Rachel's thread follows what was sent:** `here` 9:02, `you ok?` 9:27 only if the player chose `Text her again`, `heading home` and `message me when you can` 9:41, all `Delivered`. Never a message the player didn't send. Recorded: `cafe_texted_again` (true/false).

@@ -174,6 +174,18 @@ Orbit's own setting, claiming only what an app can do: `Battery Saver` · `Orbit
 
 Any composer (Juno, Rachel, Dani). See `rebuild-CLAUDE.md`.
 
+**Wording and place (decided 2026-11-30, the author: general, no country singled out):** the note sits over the whole screen, outside the phone, in Before You Begin's type and style, never in Orbit's, so it reads as the game's maker speaking, never as Orbit:
+
+```text
+If you're in danger, or thinking about hurting yourself, please reach out to someone now: a person you trust, a local helpline, or your local emergency number. findahelpline.com lists free, confidential services in many countries.
+
+This is a game. It will be here when you come back.
+
+[ Back to the game ]
+```
+
+Juno doesn't answer the message that brought it up, and play goes on after `Back to the game`.
+
 ---
 
 ## 3. Night 2 (new structure)

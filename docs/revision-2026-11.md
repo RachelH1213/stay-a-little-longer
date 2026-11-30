@@ -405,6 +405,12 @@ From the playtest with classmates and Ernesto Klar, and `review/2026-11-fable-pl
   | 9:41 PM | every light in the café goes off at once (a cut), the next table cleared; the street stays lit (the author's change, 2026-11-30) | phone (`Go home`) | the phone lights, with no warm halo (the lights are off), `heading home · Delivered` then `message me when you can · Delivered`; the phone is gone from the table; 2 s; black |
   | — | black | — | `11:31 PM`, 2 s, then the room and Juno's `still awake?` as now |
 
+  **Feedback where the eye is (changed 2026-12-01, the author: the bottom-right line went unnoticed and Drink felt like nothing).**
+  - What the player sends appears as a chat bubble just above the phone on the table, in the phone's own style for the player's messages, with a small `Delivered` under it; 2.5 s, then it fades. Two messages stack. Nothing at the bottom right.
+  - Every time the clock moves (after Drink, after each text, after Keep waiting), the picture dips to near black for about 1 s with the new time centred, like the opening card and the room's `11:31 PM`; the small time at the bottom left stays.
+  - Drink: a clear sip sound; the cup is lifted (the art's `saucer_only`, the saucer alone) for 0.6 s, then put back, then the time dip. Steam rises from the full cup at 8:51 only (3–4 looping frames, a still frame with Reduce motion); from 9:02 the coffee is cold and there is none. The coffee level isn't used: from this camera it can't be seen.
+  - Reduce motion: every fade and dip is a cut.
+
   - **Rachel's thread follows what was sent:** `here` 9:02, `you ok?` 9:27 only if the player chose `Text her again`, `heading home` and `message me when you can` 9:41, all `Delivered`. Never a message the player didn't send. Recorded: `cafe_texted_again` (true/false).
   - **The room's first two Night Log lines** become `Waited at Halfway Café. She never came.` and `Phone at 20%. My cable's at the studio.` The notebook isn't open the first time the phone is picked up; it opens itself the first time a new line is written to it that night (`desk-cards-notebook.md` 6.2, changed 2026-11-30).
   - **Saving:** quitting during the café starts it again from the top on Continue; once the room appears, Continue goes to the room. Esc opens the pause menu as in the room.

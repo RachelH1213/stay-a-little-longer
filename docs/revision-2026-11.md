@@ -426,3 +426,25 @@ The playtest showed banners vanishing before anyone read them, cut to one line. 
 - **With the phone down,** the phone on the desk lights up and stays lit, showing the notification, until the player picks it up.
 - Built in round 7b.
 
+
+### 8.8 The first sound pass (decided 2026-11-30, built before Dec 3)
+
+Quiet and close: a small room at night, a phone in the hand. Nothing loud, no music under play. All sounds are placeholders made in the project (synthesised or recorded by the author), never downloaded packs with unclear licences; the final sound comes later. The Sound slider sets everything; the game is fully playable muted.
+
+| Where | Sound |
+|---|---|
+| The room, always | soft rain on the window, low; a faint fridge or room hum. Quieter while the phone is held |
+| The café | rain on the glass, quiet café murmur, a cup set down; stops at the black |
+| The phone buzzing | a short double buzz on the desk (louder, with a rattle) or in the hand (soft) |
+| Juno's message | its own soft two-note chime, warm, rising; never used for anyone else |
+| A person's message (Rachel, Dani) | a plain single tick |
+| Orbit's notices (12:30, Conversation Assist, Battery Saver) | a neutral, slightly synthetic tone, different from both |
+| Sending a message | a light tap |
+| Typing in the composer | very quiet key ticks, only while keys are pressed |
+| Juno typing | none (the orbit animation is enough) |
+| Picking the phone up / putting it down | a cloth-and-wood slide |
+| Screenshot / a card taken out | a small paper slide |
+| The notebook | a page turn when it opens; a pen scratch when a line is written or struck |
+| The lamp | a click |
+| 12:40 | nothing: her leaving is silent |
+| Going to sleep | the rain stays a moment after the picture goes black, then fades |

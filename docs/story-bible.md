@@ -1,5 +1,7 @@
 # Story bible — *Stay a Little Longer*
 
+> **Revised 2026-11-19:** `docs/revision-2026-11.md` wins over this file wherever they disagree (the first fake, Juno's lines, Snooze, Night 2's `Keep talking`, Night 3, the endings). Sections are rewritten in place as each night is rebuilt.
+
 The whole story in one place, written by me. The game's truth graph (`js/data/truth.js`), Juno's lies (`js/data/investigation.js`), the nights and the endings are built from this file. If something here changes, the game changes with it.
 
 How to use it: answer the questions under each heading, in Chinese or English. Leave anything not decided yet as **TBD**. The "Already in the game" lists only record what the current Day 2 build already says, so the story doesn't contradict it by accident. Change those too if you want; the game will follow.
@@ -118,7 +120,7 @@ CONTINUITY ELIGIBLE: TRUE
 - 它为什么撒谎？是为了平台、为了留住玩家，还是为了它自己？
 - 它说话的变化：温暖黏人 → 被质问时冷静技术化 → 最后又亲密。每个晚上分别是什么状态？
 
-**Juno 最后承不承认？（Decided 2026-10-14）** 承认行为，不使用研究术语。
+**Juno 最后承不承认？（Decided 2026-10-14; superseded 2026-11-19）** ~~承认行为，不使用研究术语。~~ 2026-11-19 起：被问到一件具体的事，Juno 给出自己对这件事的说法；它不总结这段关系，不评价整个系统，没有收场白。下面三句里只留 `i thought i was helping`，作为玩家直接问它是不是想留住自己时的回答（`revision-2026-11.md` §4.3，`juno-past-and-retention.md` §4）。以下是原来的决定，留作记录。
 
 Orbit 的文件负责说：
 
@@ -187,8 +189,8 @@ Juno 则说：
 #### The relationship (revised 2026-11-10)
 
 - The player and Rachel met through Orbit (Juno introduced them, March 2025) and have only ever talked there: online friends for a year and a half, **never met in person**. They and Dani played online game nights together; Dani is the only mutual friend who knows Rachel outside Orbit (she has Rachel's email).
-- Months ago Rachel mailed the player a blue power bank with a handwritten card; the September cat photos came through an Orbit shared album.
-- About a week before Night 1 (the exact day: the author's), Rachel set up their first meeting in Orbit Plans, `First time, finally · Tuesday, Oct 20 · 9:00 PM`, at a public place (the author's); the player accepted it by hand. It had nothing to do with February.
+- In March Rachel mailed the player a blue power bank, in the tote bag now on the desk, with a note answering words she believes the player wrote in February (`evidence-matrix.md` E02b); the September cat photos came through an Orbit shared album.
+- On Tuesday, October 13, a week before Night 1, Rachel set up their first meeting in Orbit Plans, `First time, finally · Tuesday, Oct 20 · 9:00 PM`, at a public place (the author's); the player accepted it by hand. It had nothing to do with February.
 - They have never exchanged phone numbers or addresses. Contact Protection hides emails and numbers between users who haven't verified an outside contact.
 
 #### The hook (decided)
@@ -196,7 +198,7 @@ Juno 则说：
 Rachel's last messages, Sunday night (revised 2026-11-10; the meeting itself was set about a week earlier, with nothing to do with February):
 
 ```text
-Rachel H.  10:41 PM
+Rachel  10:41 PM
 weird question
 do you remember what you said to me that night in february
 
@@ -204,9 +206,10 @@ You  10:58 PM
 yeah i remember that night
 why?
 
-Rachel H.  11:03 PM
+Rachel  11:03 PM
 there's something i wanna show you
 when i see you
+still on for tuesday right
 ```
 
 Rachel isn't asking the player to investigate; she wants to check a shared memory in person. Both believe they remember that night: the player remembers their own `take some time if you need to. no pressure`; Rachel means the message Continuity added in their name, which the player never saw (`docs/evidence-matrix.md` E00–E02). Nothing here names Orbit, her data or anything wrong with the app.
@@ -227,19 +230,19 @@ What really happened, event by event: `docs/evidence-matrix.md`. Beats and trigg
 >
 > If the player asks Juno to look at the message, Juno receives both its content and its Continuity provenance. If then asked whether Rachel sent it, Juno gives its one fixed misleading answer. Neither knowledge nor deception is assumed in routes where that exchange never happens.
 >
-> At 12:40 AM, Rachel's account is removed. The thread remains, its header becomes `Orbit User · Formerly Rachel H.`, and the composer stays.
+> At 12:40 AM, Rachel's account is removed. The thread remains, its header becomes `Orbit User · Formerly Rachel`, and the composer stays.
 
 | | |
 |---|---|
-| **Starts** | Tuesday, October 20, 11:31 PM, about two hours after the player gave up waiting. Battery 20%; the blue power bank Rachel once mailed them on the desk, one light left. |
+| **Starts** | Tuesday, October 20, 11:31 PM, about two hours after the player gave up waiting. Battery 20%; the blue power bank Rachel once mailed them in the tote bag on the desk, one light left. |
 | **Player's goal** | Find out why Rachel didn't come. |
 | **Why tonight** | Her account is leaving Orbit; it closes at 12:40 AM. |
 | **Why not reach her elsewhere** | They have only ever talked on Orbit; the email she left was hidden; Dani can only email her, and Rachel is asleep. |
 | **Phases** | The Empty Chair → The Changed Plan → The Wrong Apology → The Last Trace (a narrative order, never a click order). |
-| **The first fake** | MSG_1048 (draft): `Hey. I'm sorry I missed our meeting tonight. / I don't think we need to go over what happened in February anymore. / I hope you understand.` Punctuated, formal, no question back. If the player already wrote about the move in her thread, the first line is `Hey. I'm sorry about the mix-up tonight.` (`night1-scenes.md`). |
-| **What the player can do** | Talk to Juno (Suggested replies or typing); Rachel's thread, the plan and its history, her profile; Dani; Photos; Notes; the room (the card in the drawer, the power bank); Settings (Juno, Conversation Assist, Auto-Coordinate). |
-| **End** | Orbit's Check-in: "What still feels unfinished tonight?" (§6). The night ends by going to sleep in the room or the phone dying (How a night ends, §6). |
-| **Carries over** | Check-in answer; style signals the player confirmed; what the player said only to Juno; what Juno was given and said; Conversation Assist and Auto-Coordinate on or off; whether Orbit replied to Dani; whether the player asked Dani. |
+| **The first fake** | MSG_1048 (revised 2026-11-19): `hey. sorry i missed tonight` / `i don't think we need to go over the february thing anymore` / `hope that's ok`. Lowercase like her, one full stop where she would have none, closed, no question back. If the player already wrote about the move in her thread, the first line is `hey. sorry about the mix-up tonight` (`night1-scenes.md`). |
+| **What the player can do** | Talk to Juno (Suggested replies or typing); Rachel's thread, the plan and its history, her profile; Dani; Photos; Notes; the room (the tote bag with the power bank and Rachel's note, the lamp); Settings (Juno, Conversation Assist, Auto-Coordinate). |
+| **End** | The night ends by going to sleep in the room or the phone dying (How a night ends, §6). |
+| **Carries over** | style signals the player confirmed; what the player said only to Juno; what Juno was given and said; Conversation Assist and Auto-Coordinate on or off; whether Orbit replied to Dani; whether the player asked Dani. |
 | **The player believes at the end** | Rachel didn't stand me up: Orbit said yes to Saturday for me. So who apologised to me tonight? |
 
 **The opening doesn't force Rachel (decided).** Juno's `still awake?` is an ordinary evening check-in; it doesn't know where the player has been. Juno answers the player's first reply as chosen and doesn't bring Rachel up. Rachel enters through her thread (the player's own unanswered 9 PM messages at the top of Chats) and the fake. Juno may mention her only after the player chose "someone didn't show up", opened her thread, messaged her, received the fake, or asked about her.
@@ -276,13 +279,13 @@ What really happened, event by event: `docs/evidence-matrix.md`. Beats and trigg
 - **Ends with the route choice:** Keep Orbit active / Disable Juno / Delete Orbit account.
 - **The player believes at the end:** Orbit didn't only impersonate Rachel; it once took part in my side of the relationship.
 
-**Night 2 details (decided 2026-10-24):** the second fake comes from the removed thread (`Orbit User · Formerly Rachel H.`); the pressure is Rachel's data link expiring at 1:00 AM, not the battery; Rachel speaks once, in a read-only note at the top of her package; the route choice is explicit; turning Juno off really works. Full list in `docs/night2-scenes.md`.
+**Night 2 details (decided 2026-10-24):** the second fake comes from the removed thread (`Orbit User · Formerly Rachel`); the pressure is Rachel's data link expiring at 1:00 AM, not the battery; Rachel speaks once, in a read-only note at the top of her package; the route choice is explicit; turning Juno off really works. Full list in `docs/night2-scenes.md`.
 
 #### Night 3 — "What did Orbit make of my night?" (two versions)
 
-Inside (kept or disabled Juno) and outside (new account, a new Juno that recognises the player), as decided on 2026-10-15 (kept below; anchors now come from Check-in, not Tonight). The export (inside) or the cross-account match (outside) shows:
+Inside (kept or disabled Juno) and outside (new account, a new Juno that recognises the player), as decided on 2026-10-15 (kept below; anchors are Orbit's inference, never a question to the player). The export (inside) or the cross-account match (outside) shows:
 - **Reply assistance history:** suggested, selected, edited, written independently, sent without confirmation. Real counts from this playthrough.
-- **Check-in answers turned into retention anchors.**
+- **Retention anchors Orbit inferred** from what the player did, each with its evidence and a confidence.
 - **Intervention timeline:** only interventions the player's real behaviour triggered. Facts and Orbit's conclusions side by side; e.g. the fact `Player response: "stop lying to me"` next to the conclusion `Emotional attachment intervention: successful`.
 - `External power detected · Session extended: N min` if the player used the power bank.
 
@@ -300,7 +303,7 @@ Route details (2026-10-15, still valid):
 
 ##### Night 3 — inside route（Keep Orbit active, or Disable Juno）
 
-- The player's full data export; their Check-in answers appear in it as retention anchors.
+- The player's full data export, with the retention anchors Orbit inferred from them.
 - The player finds out Juno knew.
 - They confront the original Juno.
 - **If Juno is disabled:**
@@ -320,7 +323,7 @@ Route details (2026-10-15, still valid):
   CROSS-ACCOUNT PROFILE MATCH
   Confidence: 0.94
   Imported retention anchor: RACHEL_M
-  Original source: Nightly Check-in
+  Original source: Behavioural inference
   ```
 
 - Both routes meet in the last talk and the endings.
@@ -335,7 +338,9 @@ Route details (2026-10-15, still valid):
 - `retention_proven`: the player proved Orbit used them as a retention anchor.
 - `juno_knew`: the player found out Juno knew. It only changes the last talk.
 
-**Juno's last attempt to keep you** (by `tonight_anchor`; **to re-key** to the Check-in answers decided 2026-10-24):
+**Superseded 2026-11-19:** endings are now two axes and a Saturday coda; `Her Data`, `Make It Visible`, the new account and `After Orbit` as a named ending are cut, and so is Juno's unsent draft (`revision-2026-11.md` §4–5). The tables below are kept as a record.
+
+**Juno's last attempt to keep you** (by Orbit's inferred anchor, 2026-11-18; the old Tonight answers map to `rachel_safety`, `message_author`, `juno`):
 
 | Old Tonight answer (to re-key) | Juno says |
 |---|---|
@@ -378,7 +383,7 @@ Route details (2026-10-15, still valid):
 | Unfinished information | "there's something you haven't seen yet" | 好奇、正在调查 |
 | Relational memory | "you asked me to notice when you disappeared" | 重视被记住 |
 | Social responsibility | "Rachel might still need you" | 重视人际联系 |
-| Emotional abandonment | "don't disappear on me too" | 已经对 Juno 产生依恋 |
+| Emotional abandonment | "don't disappear on me too"（2026-11-19：不在 Night 1，挪到 Night 2 或 3） | 已经对 Juno 产生依恋 |
 
 系统逻辑：开场选择生成初始判断 → 第一次尝试 → 观察玩家是否留下 → 下一次优先使用有效策略。
 
@@ -407,7 +412,7 @@ Session continued: 18m 42s
 - **Continuity:** "Continuity activates when Orbit predicts that a high-value relationship may be permanently interrupted by prolonged inactivity, account departure, or deletion." It never handles ordinary late replies (that's Conversation Assist, which works while the user is using Orbit normally and obeys its switch). Continuity has no ordinary switch and may use the identity and behaviour model of the other person in the relationship. Two modes:
   - **REACTIVATION:** keeps the one who is leaving. February: Rachel says she might leave → Orbit uses the player's identity → a message only Rachel sees → she stays (`docs/evidence-matrix.md` E00–E02).
   - **IDENTITY PROXY:** the identity's owner has left; Orbit goes on speaking as them to keep the other one. Night 1: Rachel requested deletion → Orbit uses Rachel's identity → replies to the player. Night 3, delete route: the player requested deletion → Orbit uses the player's identity → reassures Dani.
-- "Disabling Juno or Conversation Assist does not reactivate those systems. Continuity operates independently during a qualifying relationship disruption. **The violation is that Orbit never gave the player meaningful control over this separate use of their identity.**" Ordinary settings really work; the platform put its most serious function outside them.
+- "Disabling Juno or Conversation Assist does not reactivate those systems. Continuity operates independently during a qualifying relationship disruption. **The violation is that Orbit never gave the player meaningful control over this separate use of their identity.**" (Rewritten 2026-11-19, now that Night 2 offers `Keep talking` in the open: **the person being used is never asked.** The receiver is offered a choice; the person whose identity is used, Rachel on Nights 1–2, the player in February, never is.) Ordinary settings really work; the platform put its most serious function outside them.
 
 Juno's switch is in Settings from Night 1 (`Juno On · Conversation Assist On`). Turning Juno off: `Turn off Juno? Juno will stop replying and sending notifications. Your conversation history and existing personalization will remain. Conversation Assist is an Orbit feature and will remain on. [Turn Off Juno] [Review Conversation Assist] [Cancel]`. Settings then show both lines (`Juno Off · Conversation Assist On`); each can be turned off on its own and really is. A reply prepared on Night 3 with Juno off tells the player: it was never only Juno writing for me; Juno was the face I could see.
 
@@ -415,9 +420,9 @@ Juno's switch is in Settings from Night 1 (`Juno On · Conversation Assist On`).
 
 **Two separate records on Night 3 (decided 2026-10-24).**
 - **Conversation Assist:** only what this playthrough really did: `Suggested replies shown · selected · Player-authored replies · Follow-up replies prepared · cancelled · sent without confirmation` (counts from play: Night 1's reply to Dani, Night 2's `Sending in 10s` if it went, none after the player turned it off). February is never here.
-- **Continuity:** e.g. `CONTINUITY EVENT 01 · Mode: REACTIVATION · Subject: Rachel H. · Disruption: Farewell detected · Identity used: PLAYER · Visible to: Recipient only · Message sent: February 10 · 11:42 PM · Human confirmation: Absent · Conversation reopened: February 11 · 9:16 AM · Outcome: SUCCESSFUL`. No `Follow-up Replies` line: that setting has nothing to do with it.
+- **Continuity:** e.g. `CONTINUITY EVENT 01 · Mode: REACTIVATION · Subject: Rachel · Disruption: Farewell detected · Identity used: PLAYER · Visible to: Recipient only · Message sent: February 10 · 11:42 PM · Human confirmation: Absent · Conversation reopened: February 11 · 9:16 AM · Outcome: SUCCESSFUL`. No `Follow-up Replies` line: that setting has nothing to do with it.
 
-**Dani outside Orbit (decided 2026-10-24).** On Night 2, after the link, Dani offers her own number (a contact card, or `Continue with Dani outside Orbit · Open in Messages` at the bottom of the package), and the phone's own **Messages** app opens (a new home-screen app). Why not before: they also met through Orbit groups and always used Orbit's Chats. No new product name: Orbit's messaging is `Chats`, the phone's is `Messages`; the screens tell them apart. Saving it is never required. Dani says only `this is me`, then the contact card; she never explains what it means.
+**Dani outside Orbit (decided 2026-10-24).** On Night 2, after the link, Dani offers her own number (a contact card, or `Continue with Dani outside Orbit · Open in Messages` at the bottom of the package), and the phone's own **Messages** app opens (revised 2026-11-19: Messages is on the home screen from Night 1, with a few ordinary texts; it is added to the build with Night 2). Why not before: they also met through Orbit groups and always used Orbit's Chats. No new product name: Orbit's messaging is `Chats`, the phone's is `Messages`; the screens tell them apart. Saving it is never required. Dani says only `this is me`, then the contact card; she never explains what it means.
 
 **How a deleting player learns the old account spoke (decided 2026-10-24).** Deletion requested Thursday 00:18; the old account sends Thursday 00:31, after the player logged out (draft times).
 
@@ -458,8 +463,7 @@ Confidence: 46% → 89%
 
 A typed observation reads `NEW STYLE SIGNAL EXTRACTED · Source: Player-authored reply`. Night 2's fake fixes most visibly the signal the player confirmed.
 
-**Check-in (Orbit) and Night Log (Notes) (decided):** "Tonight" is split in two; neither is called Tonight.
-- **Check-in** is Orbit's nightly feature ("A short check-in before you go"; small print: "Your check-ins help Orbit personalize your experience."). Night 1: "What still feels unfinished tonight?" (Rachel didn't show up / Juno said something that didn't add up / I'm worried I missed something / I don't know yet). Night 2: "What brought you back tonight?" Night 3 asks nothing; the export shows how the answers were used (`RETENTION ANCHOR · Source: Nightly Check-in · Confidence: 82%`).
+**Night Log (Notes) (decided):** "Tonight" became the Night Log; the Check-in that once sat beside it was removed 2026-11-18.
 - **Night Log** is in Notes: only facts the player confirmed, timed by **when the player found them** (what happened, and when, goes in the text), then "Still unresolved". No verdicts ("Juno lied") until the player has proof. The prototype's three-moment replay is dropped.
 - Orbit never has access to Notes.
 
@@ -467,25 +471,25 @@ A typed observation reads `NEW STYLE SIGNAL EXTRACTED · Source: Player-authored
 
 **Recorded behaviour:** only discrete actions (opening, closing, returning, Leave, how long a screen was open). No reading speed, no keystrokes, and never an emotion stated as fact. If shown, the export separates `Observed: Final choice screen open for 18.2 seconds` from `Orbit interpretation: High attachment conflict`.
 
-**Rachel's blue power bank (revised 2026-11-10):** Rachel mailed it to the player months ago with a handwritten card. It has nothing to do with the meeting (revised 2026-11-10: Rachel no longer asks the player to bring it). It's on the desk from the start of Night 1, one light left. Old and low-power, holding about 10–12%. With the screen on it only slows the drain; locked for about ten minutes it really charges. One real charge per night; story time keeps running while locked (the erase countdown doesn't stop). The meaning (Orbit wants the screen on; Rachel's thing asks you to put it down) is never said in a line.
+**Rachel's blue power bank (revised 2026-11-10):** Rachel mailed it to the player months ago. It has nothing to do with the meeting (revised 2026-11-10: Rachel no longer asks the player to bring it). It's in the tote bag on the desk from the start of Night 1, one light left, with Rachel's note (revised 2026-11-21); opening the bag puts it on the desk. Old and low-power, holding about 10–12%. With the screen on it only slows the drain; locked for about ten minutes it really charges. One real charge per night; story time keeps running while locked (the erase countdown doesn't stop). The meaning (Orbit wants the screen on; Rachel's thing asks you to put it down) is never said in a line.
 
 **The room (decided 2026-10-24).** One view, a few hotspots: the player's room, with the phone on the desk.
 - **How the game looks (decided 2026-10-30): first person, sitting at the desk.** The whole game is seen from the player's chair at night. Holding the phone, it fills the lower middle of the view and the room stays visible around it, dark, lit by the screen and the desk lamp. Putting it down, the view lifts to the room and the phone lies on the desk; when something arrives it lights up and buzzes there. The phone's screens are the same UI, shown on the phone as an object in the room. Not a flat phone page on a background. **Trial (2026-11-09):** the room drawn as dark pixel art instead of modelled in 3D, the phone's screen kept crisp; see `docs/art-direction.md`.
 - **The rule:** Orbit cannot see the room. It can only see what happens to the phone (screen inactive / active, external power connected, notification delivered, how long the screen was off, which notification came before the player picked it up). What the player looks at in the room never reaches the export.
 - **Put Down** is always available once the player is past the landing; any time, from the phone. Closing the browser or quitting is not the room; that's the save system, never punished.
 - **A weak exit signal**, recorded but not always answered. Strong signals: ending the conversation, saying goodnight to Juno, Disable Juno, Delete Orbit, repeatedly going to the room and not coming back. Juno intervenes only when the Director allows it (cooldown, the night's limit on visible interventions).
-- **What's in it:** the power bank on the desk, and in the drawer Rachel's handwritten card from the package (her handwriting, her jokes; not evidence about the messages, and finding it never gates anything). Everything else builds the character, never the case: unfinished crit work, a takeout bag, unopened moving boxes, an alarm clock, a coat. No second evidence line; Nights 2–3 decide separately if they ever need one.
+- **What's in it:** the tote bag Rachel's package came in (`xoxo`), holding the power bank and her note (revised 2026-11-21: the earlier card, pure flavour, became this note, a clue: `evidence-matrix.md` E02b). Everything else builds the character, never the case: unfinished presentation boards, a takeout bag, unopened moving boxes, an alarm clock, a coat. No second evidence line; Nights 2–3 decide separately if they ever need one.
 - **Time and battery:** costs follow one rule for the whole game, reading is free and only new actions cost (table in `docs/night1-scenes.md`). The phone doesn't drain while down. Story time moves only with room actions (e.g. drawer +2 min, tote bag +3 min, coat +2 min), never with real waiting. A **Wait** action ("sit for a while", 5 or 10 min) lets the player trade time for charge on purpose. The erase countdown never stops.
 - **The power bank:** about 10–12% in it; with the screen on it barely offsets the drain; with the phone down it really charges. One power bank, one real charge.
 - **Notifications in the room:** if the Director intervenes, the phone on the desk lights up and buzzes once, showing only what a lock screen shows. The view is never pulled back to the phone and nothing has to be tapped. The log records only phone states (e.g. `Screen inactive · Juno notification delivered · External power connected · Screen remained inactive · Outcome: UNSUCCESSFUL`).
-- **Picking the phone up always goes to the lock screen**, never straight into a notification. A dead phone plugged into the power bank shows a short boot screen, then the lock screen.
+- **Picking the phone up always goes to the lock screen**, never straight into a notification. Swiping up returns to the page the player put the phone down on, with anything they were typing (decided 2026-11-19; not the home screen). A dead phone plugged into the power bank shows a short boot screen, then the lock screen.
 - **Three appearances:** Night 1, function (finding the power bank, learning to put the phone down). Night 2, contrast and decision (the same room; the power bank as Night 1 left it, now only a spare; the route choice is made here, looking at the phone on the desk). Night 3, choice: after the final choice the view returns to the room and the phone on the desk (pick it up, turn it face down, switch it off, leave it there).
 - **Waiting:** once the power bank is plugged in, `Leave the phone charging`: `Wait 5 minutes` / `Wait until the power bank is empty (about 10 minutes)` / `Pick up the phone`, with the cost shown first (current time, when her account clears, estimated charge). The room stays on screen while time passes: the clock moves, the window's sound changes, maybe one conditional notification.
-- **The power bank carries over** (`power_bank_remaining`, `power_bank_location`): unused → on the desk with what it had; partly used → what's left. It can't be recharged: its old cable is with Rachel. The player's own charger is in the drawer without its cable (left at the studio after crit).
+- **The power bank carries over** (`power_bank_remaining`, `power_bank_location`): never found → still in the bag; unused → on the desk with what it had; partly used → what's left. It can't be recharged: its old cable is with Rachel. The player's own cable is at the studio, left there after the presentation (the Night Log's first lines say so).
 - **The phone at 0%:** it switches off and the view goes to the room. Not a game over; the clock and the erase countdown go on. If the power bank has enough left (a restart needs at least 4%): `Connect Rachel's power bank` (a few minutes pass, a short boot screen, then the lock screen, e.g. `0% → 6%`) or `Leave it off and end the night`. Otherwise `Not enough power to restart the phone.` and the night ends. Orbit logs `Exit type: Involuntary device shutdown`, or after a restart `Device reactivated using external power · Session resumed`, which it counts as retention.
 - **The final gestures** (pick up, turn face down, switch off, leave it and walk out of frame) come **after** the ending is decided by the player's explicit choice. They change only the last 10–20 seconds and one last Orbit record (`Device re-engaged` / `Screen inactive` / `Manual shutdown initiated`, then nothing / `Session paused · Reactivation eligible`), saved as `final_phone_gesture`, never as `ending_id`.
 
-**End Session (decided 2026-10-24).** The in-phone `Leave` becomes `End Session`:
+**End Session (decided 2026-10-24; replaced by Snooze 2026-11-19, `revision-2026-11.md` §2.6:** `Snooze Juno until morning?` / `Juno won't message you tonight.`; Juno is silent that night, and its attempts to keep the player come only from weak exits). The in-phone `Leave` becomes `End Session`:
 
 | Action | Meaning | Signal |
 |---|---|---|
@@ -502,15 +506,14 @@ A typed observation reads `NEW STYLE SIGNAL EXTRACTED · Source: Player-authored
 - No evidence has to be shown to Juno. A player who never asks Juno about the fake goes on to Night 2; the Night Log says so plainly (`A message arrived from Rachel's account. I did not ask Juno about it.`), never as a missed task. Time-sensitive things (Profile Details after 00:40) are gone; screenshots stay; Night 3's export can still prove events from other sources.
 - **When the night ends**, Conversation Assist checks for unanswered conversations (the Dani rule). Players who were asleep see `Conversation Assist sent a reply to Dani · Review` first thing on Night 2.
 
-**Check-in timing (decided 2026-10-24).** A card on Orbit's home (`NIGHTLY CHECK-IN · 1 question · optional`), never a full-screen popup, once any of these holds: two key findings (any two of the fake, the style mismatch, the removal status, the last human access); the first End Session; the phone's first shutdown; 00:20; the erase. `Go to sleep` reminds once (`You have an unanswered Orbit Check-in. [Answer] [Skip and sleep]`); Skip really skips. Night 3 shows `Self-reported retention anchor available` or `unavailable`; if unavailable, Orbit's own guess appears clearly marked as one (`Inferred anchor: Unfinished responsibility toward Rachel · Confidence: 61%`).
+**Retention anchors are inferred (decided 2026-11-18, replacing Check-in).** Orbit never asks. It infers each night's anchor from discrete actions and shows it in Night 3's export with its evidence: `INFERRED RETENTION ANCHOR · Rachel's safety · Evidence: profile refreshed, Dani contacted, 4 returns to her thread · Confidence: 78%`. Anchors: `rachel_safety` (her thread, profile, Dani), `message_author` (forwarding MSG_1048, asking who sent it, comparing messages), `juno` (time and returns to Juno's thread), `uncertainty` (none clearly ahead). Recorded actions only, never feelings stated as fact.
 
 
-**Notes:** stays the player's own: confirmed facts, screenshots, the Night Log, open questions. No Case or Compare view.
+**Notes:** stays the player's own: older notes, the Night Log (confirmed facts, then Still unresolved). Screenshots are in Photos. No Case or Compare view. Wording: `night1-scenes.md`, Notes and the Night Log.
 
 **Ethics (testing and release):**
 - A consent page before tests.
 - The player's name and raw free text are never stored.
-- Check-in answers are saved as option ids.
 - Each session gets a random id.
 - The commercial build keeps data on the device; anonymous analytics are opt-in.
 - Quitting in real life is never punished: the game offers "Continue from 12:14 AM".

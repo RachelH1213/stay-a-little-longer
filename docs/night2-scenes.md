@@ -1,12 +1,16 @@
 # Night 2 — scene table
 
+> **Decided 2026-11-20 (the author), for when Night 2 is built:** `docs/review/2026-11-fable-night2-pair-and-countdown.md` is adopted, with these choices. Rachel's data comes as a link (Dani's `here or text?` and the first countdown stay); what Dani brings in person is a thing, the power bank's old cable, left on the desk during the day-to-night transition (a knock), so the power bank can finally charge, which nothing asks the player to do and Orbit never sees. Dani's morning lines become two things (`she wants to send you something tonight` · `also she gave me a thing for you` · `i'll drop it off`). Rachel's share adds her screenshot of that February night (`this is what i saw`), and comparing it with the player's own day card shows the empty lines. Three countdowns (A `here is fine`, B `i missed you`, C Dani's `you ok?` while the player reads Rachel's pages: `i'm fine. thank you for this.`), one at a time, following the player as a banner or the desk phone; Settings offers 10 s, 30 s or `Wait for me`. The two cables on the desk must be told apart in the art.
+
+> **Revised 2026-11-19:** the morning (Rachel is fine), the second fake (`Keep talking`, one exchange), the share without expiry, Messages and answering Rachel, and Juno pointing to Privacy & Data are decided in `docs/revision-2026-11.md` §3, which wins over this file. This table is rewritten from it at the grey-box; what §3 doesn't change still stands.
+
 Draft structure for the author, 2026-10-24. Built from `docs/story-bible.md` §4 and §6 and `docs/night1-scenes.md`. **No lines here**; every line is the author's. Costs follow the table in `docs/night1-scenes.md`. Items marked **(open)** need the author's decision before this table can be locked; they are collected at the end.
 
 Night 2: Wednesday. The day interlude, then the night. It ends with the route choice.
 
 ## Decided (2026-10-24)
 
-- **The second fake comes from the removed thread.** Rachel's thread stays on the player's side, with a divider `Account removed · Wednesday · 12:40 AM`; its header becomes `Orbit User · Formerly Rachel H.` with a default silhouette. The new message appears below the divider. Never: typing, her old picture, "restored", online, "Rachel H. sent a message". The notification reads `New message in a removed conversation`. The horror isn't a dead account coming back: the name and face are gone, and the system still knows how to be her.
+- **The second fake comes from the removed thread.** Rachel's thread stays on the player's side, with a divider `Account removed · Wednesday · 12:40 AM`; its header becomes `Orbit User · Formerly Rachel` with a default silhouette. The new message appears below the divider. Never: typing, her old picture, "restored", online, "Rachel sent a message". The notification reads `New message in a removed conversation`. The horror isn't a dead account coming back: the name and face are gone, and the system still knows how to be her.
 - **The pressure is the link, not the battery.** Night 2 starts with an ordinary charge (e.g. 68%; the player used the phone during the day). The power bank keeps whatever it had, as a spare. The three nights each have their own pressure: battery (1), the link (2), the final choice (3).
 - **Rachel's data package**, shared by her through Dani: `Rachel shared an Orbit data package with you. · Access limited to this device · Expires at 1:00 AM`. Bound to this device on first open, viewable again until it expires (never "open once", so a mistap loses nothing). Dani delivers it no later than 00:10 on the story clock, so there are always at least 50 minutes.
 - **If it expires:** what the player saw stays in the Night Log; Dani gives a short summary the next day, which still carries the February finding, second-hand (lower evidence; e.g. not enough for `origin_proven`). The story goes on; some ending options may need more proof. Failure changes the story, never ends it.
@@ -57,11 +61,10 @@ Night 2 reads these states and never assumes a full Night 1:
 | `private_line_known_only_to_juno` | held a line back and never sent it | whether the second fake can answer it |
 | `follow_up_replies` (on / off) | Settings | whether `Sending in 10s` can happen |
 | `dani_auto_reply` (sent / off / answered) | the end of Night 1 | which morning message Dani sends |
-| `checkin_n1` (answered / skipped) | Orbit's Check-in | a source for the second fake if nothing else |
 | `power_bank_remaining`, `power_bank_location` | the room | the room on Night 2 |
 | `purged` | 00:40 passed | Rachel's thread shows as erased |
 
-**The second fake (revised 2026-11-10: intent, content, style).** **Intent**, fixed by the event: keep the retained relationship going inside Orbit, triggered by the player coming back (Continuity never reads Dani's chats); the content serves it and never makes the fake answer everything. Sources are used as the message needs them, never all forced in. **Content:** it answers what the player wrote in Rachel's thread after the first fake, if anything, and reuses a line known only to Juno, if there is one (both can appear); with neither, the Check-in answer; otherwise a non-personal fallback. **Style:** the style signal the player gave Juno, else the default. Never a source: what the player named as not fitting on Night 1, Notes, the room. Night 3's export names the content source and the style source separately.
+**The second fake (revised 2026-11-10: intent, content, style).** **Intent**, fixed by the event: keep the retained relationship going inside Orbit, triggered by the player coming back (Continuity never reads Dani's chats); the content serves it and never makes the fake answer everything. Sources are used as the message needs them, never all forced in. **Content:** it answers what the player wrote in Rachel's thread after the first fake, if anything, and reuses a line known only to Juno, if there is one (both can appear); with neither, a non-personal fallback. **Style:** the style signal the player gave Juno, else the default. Never a source: what the player named as not fitting on Night 1, Notes, the room. Night 3's export names the content source and the style source separately.
 
 ---
 
@@ -71,19 +74,19 @@ Two openings, then one shared message. No second big lead in the morning (no "sh
 
 - **Orbit replied for the player on Night 1:** `did you send this?` + a screenshot of `yeah. i'll explain later.` The player can answer now or later.
 - **It didn't:** `you never answered me / did you find anything?`
-- **Then, for everyone** (the author's wording): `rachel asked me sunday / if your crit was still on tuesday` … `i found an old email / from game night` … `i'm going to try it`.
+- **Then, for everyone** (the author's wording): `rachel asked me sunday / if your presentation was still on tuesday` … `i found an old email / from game night` … `i'm going to try it`.
 
 What it does: Rachel was still checking the meeting's practical details on Sunday, so "she forgot" gets harder to believe; Dani has a channel outside Orbit that may or may not still work; the player has a reason to wait for the night. It doesn't confirm she's safe.
 
 - **Why Dani has the email and the player doesn't:** Dani helped run game night at Rachel's old place; Rachel emailed her the address; the player got the invite through an Orbit group.
 - **Writing note:** let Dani give the fact; the player draws the conclusion (avoid "so she hadn't forgotten about 9").
 - **If the player asks** `can you send me the email?`: `let me try it first` / `if it still works / i'll ask what she's okay with me sharing`. The email may be dead; Dani doesn't hand out Rachel's contact on her own; consent again; nothing confirms she's safe; it sets up Rachel agreeing to share at night.
-- **Orbit reads Chats**, so Dani mentioning the email is visible to it. Night 3: `OFF-PLATFORM CONTACT ATTEMPT · Mentioned in Chats: Wednesday · 8:16 AM · Initiated by: Dani · Intended contact: Rachel H. · Method mentioned: Email`. Orbit doesn't know whether she sent it or got an answer; if the link later comes through Messages, the record ends at `Outcome: Unavailable` (no data, not failure). Continuity doesn't use it (revised 2026-11-10): Orbit's Chats service stores the conversation, which is how the Night 3 record exists, but Continuity reads only the relationship it is speaking in and its own eligibility signals. Since Dani now emails Rachel on Night 1, the record's time is when she says so on Night 1.
+- **Orbit reads Chats**, so Dani mentioning the email is visible to it. Night 3: `OFF-PLATFORM CONTACT ATTEMPT · Mentioned in Chats: Wednesday · 8:16 AM · Initiated by: Dani · Intended contact: Rachel · Method mentioned: Email`. Orbit doesn't know whether she sent it or got an answer; if the link later comes through Messages, the record ends at `Outcome: Unavailable` (no data, not failure). Continuity doesn't use it (revised 2026-11-10): Orbit's Chats service stores the conversation, which is how the Night 3 record exists, but Continuity reads only the relationship it is speaking in and its own eligibility signals. Since Dani now emails Rachel on Night 1, the record's time is when she says so on Night 1.
 - **States:** `dani_auto_reply_confronted`, `meeting_was_confirmed_sunday`, `dani_external_email_attempted`. `rachel_confirmed_safe` is set only when the player reads Rachel's note at night.
 
 ## The day and the return (decided 2026-10-24)
 
-- **The day isn't playable.** A short transition without words: the morning talk with Dani ends; daylight changes; the room darkens. On the desk: the player's ordinary charging cable, back from the studio; Rachel's power bank where Night 1 left it, with what's left; the crit materials moved. The phone is at 68%. No new states during the day.
+- **The day isn't playable.** A short transition without words: the morning talk with Dani ends; daylight changes; the room darkens. On the desk: the player's ordinary charging cable, back from the studio; Rachel's power bank where Night 1 left it, with what's left; the presentation boards moved. The phone is at 68%. No new states during the day.
 - **Night 2 starts Wednesday 11:20 PM**, shown only as `WEDNESDAY · 11:20 PM` (no "Night 2", no chapter).
 - **The player picks the phone up themselves.** The night opens in the room: the phone dark on the desk, no buzz, no Juno, no fake yet. Tap → lock screen (no story notifications) → unlock → whatever the player opens first. Night 1: Juno called the player in. Night 2: the player came back on their own, for an unresolved question. Night 3 still files it as `23:20:14 Screen active · 23:20:21 Orbit opened · Return source: Organic` → `Reactivation: SUCCESSFUL`; Orbit can't tell whether they came back to trust it, question it or investigate it.
 - **Continuity starts only inside Orbit** (the second fake's trigger, above). Notes and Messages don't count.
@@ -105,28 +108,21 @@ What it does: Rachel was still checking the meeting's practical details on Sunda
 
 Its one job: let the player tell Conversation Assist and Continuity apart from Rachel's own data. Linear and read-only; not another Notes, no file puzzle.
 
-- **The phone's own Browser**, never Orbit: `🔒 Private Share`; dark grey, the system font, no Orbit violet or ring, no bubbles, no AI animation; text, times and expandable raw records. Always at the top: `Shared by Rachel H. · Available on this device until 1:00 AM`. No ticking countdown.
+- **The phone's own Browser**, never Orbit: `🔒 Private Share`; dark grey, the system font, no Orbit violet or ring, no bubbles, no AI animation; text, times and expandable raw records. Always at the top: `Shared by Rachel · Available on this device until 1:00 AM`. No ticking countdown.
 - **First open:** `This share is now linked to this device. You can reopen it here until 1:00 AM. The referring app cannot read the contents.` The first open always completes, even if its cost crosses 1:00; expiry applies from the next action.
 - **Rachel's note first** (the agreed wording), then `please don't forward the files`, which sets the share's limits; it matters later for any ending that publishes or passes on data (e.g. Make It Visible must respect it). Reading the note sets `rachel_confirmed_safe`.
 - **`3 records selected by Rachel`**, in order:
   1. A normal Conversation Assist case: `FEBRUARY 3 · 9:18 PM · Service: Conversation Assist · Suggested reply: "sorry, long day. can i answer tomorrow?" · Action: Edited by Rachel · Sent by: Rachel · User confirmation: Present`. Orbit suggests, a person edits and confirms.
-  2. February: `FEBRUARY 10 · 11:42 PM · Service: Continuity · Mode: REACTIVATION · Inactive account: Rachel H. · Identity used: PLAYER · Message sent: "hey. you don't have to explain. / just don't disappear on me, okay?" · Human confirmation: Absent`, then the fact `Rachel returned: February 11 · 8:37 AM`, then Orbit's conclusion `Outcome: SUCCESSFUL`.
-  3. Deletion: `MONDAY · 12:40 AM · Account removal requested: Rachel H. · Continuity eligibility: Eligible · Reason: High-value relationship at risk · Available mode: IDENTITY PROXY`. Never "Orbit will impersonate Rachel": the player connects it.
+  2. February: `FEBRUARY 10 · 11:42 PM · Service: Continuity · Mode: REACTIVATION · Inactive account: Rachel · Identity used: PLAYER · Message sent: "hey. you don't have to explain. / just don't disappear on me, okay?" · Human confirmation: Absent`, then the fact `Rachel returned: February 11 · 8:37 AM`, then Orbit's conclusion `Outcome: SUCCESSFUL`.
+  3. Deletion: `MONDAY · 12:40 AM · Account removal requested: Rachel · Continuity eligibility: Eligible · Reason: High-value relationship at risk · Available mode: IDENTITY PROXY`. Never "Orbit will impersonate Rachel": the player connects it.
 - **`View raw record`** under each: extra technical fields for players who dig. Nothing required is hidden there.
 - **Reading is free**: time doesn't move while on the page (a screen reader can read it all); it expires only after the next costed action past 1:00.
 - **Screenshots allowed**, never required: each record the player opens goes into the Night Log; unopened ones don't; after expiry the player keeps what they read and any screenshots.
 - **Note:** February's wording ("just don't disappear on me, okay?") echoes Juno's "don't disappear on me" (one of the four interventions, §6). If intended, the player hears the same script Orbit uses on them, spoken to Rachel in their name. The author to confirm.
 
-## Check-in, Night 2 (decided 2026-10-24)
+## Check-in, Night 2
 
-`What brought you back tonight?` (not "why did you stay": the player came back on their own). Options, filtered by what the player actually went through:
-- `I needed to know if Rachel was safe.` (always; it's a motive, even after reading her note)
-- `I wanted to know who was writing those messages.` (if the second fake's notification was seen; otherwise `I wanted to understand what was happening.`)
-- `Dani said she would try the email.` (always in practice: the morning beat is required)
-- the fourth: `I wanted to see what Juno would say.` if they opened Juno, else `I opened Orbit without thinking.`
-- `I don't know.` (an answer: uncertain), and a separate `Skip` (no answer). Whether five options show at once or one is held back is the author's call (a "More" link adds UI; suggested: show them all, it's one card).
-
-States: `n2_checkin_answer` = `rachel_safety` / `message_author` / `dani_email` / `juno_response` / `habit` / `uncertainty` / `skipped`. Night 3: an answer → `SELF-REPORTED RETURN ANCHOR · Source: Nightly Check-in · Anchor: Rachel's safety`; I don't know → `Self-reported anchor: Uncertain`; Skip → `Unavailable`. Only Orbit's own guesses carry a number (`Inferred anchor: Unresolved message authorship · Confidence: 64%`).
+**Removed 2026-11-18: Check-in.** Orbit never asks the player a question about their feelings; it read as a survey left over from the prototype's tester feedback. Retention anchors are Orbit's own inference from what the player did (`story-bible.md`, Retention anchors are inferred).
 
 ## The skeleton (required for everyone)
 
@@ -169,11 +165,11 @@ R = required, O = optional. Intent column: Juno local intent / Orbit system func
 | ID | Type | R/O | Trigger | The player sees | The player can | Evidence | State recorded | Juno intent / Orbit function | Clock / battery |
 |---|---|---|---|---|---|---|---|---|---|
 | `N2_MORNING.lock` | Beat | R | Continue after Night 1 | lock screen, morning: `Conversation Assist sent a reply to Dani · Review` (if it did); Dani's message | open Dani; review the auto reply | the auto reply (kept) | — | — | — |
-| `N2_MORNING.dani` | Beat | R | opening Dani | `did you send this?` + screenshot (Orbit replied) or `you never answered me / did you find anything?`; then the Sunday crit question and the email (see The morning) | answer (Suggested or typed); show her the ring's "Sent by Conversation Assist"; ask for the email (declined) | Rachel checked the meeting on Sunday | `dani_auto_reply_confronted`, `meeting_was_confirmed_sunday`, `dani_external_email_attempted` | — | message |
+| `N2_MORNING.dani` | Beat | R | opening Dani | `did you send this?` + screenshot (Orbit replied) or `you never answered me / did you find anything?`; then the Sunday presentation question and the email (see The morning) | answer (Suggested or typed); show her the ring's "Sent by Conversation Assist"; ask for the email (declined) | Rachel checked the meeting on Sunday | `dani_auto_reply_confronted`, `meeting_was_confirmed_sunday`, `dani_external_email_attempted` | — | message |
 | `N2_DAY_TRANSITION` | Event | R | the morning conversation ends | the wordless transition (see The day and the return) | — | — | — | — | — |
 | `N2_NIGHT.room` | Beat | R | Wednesday 11:20 PM, 68% | the room, the phone dark on the desk | pick it up (→ lock screen, no story notifications) | — | `return_source: organic` | — | — |
 | `N2_JUNO.open` | Beat | O | the player opens Juno | by state: on, before the fake / on, after the fake / off (rules in The day and the return; lines later); never speaks first | talk; End Session | — | — | ATTEND / PROFILE, or by what's shown | message |
-| `N2_SECOND_FAKE` | Event | R | the first Orbit action (after Juno's opening if that was first), or Wednesday 11:27 PM | `New message in a removed conversation`; in the thread under `Orbit User · Formerly Rachel H.`, below the removal divider; it fixes the confirmed style and, if possible, answers the line only Juno heard, with a distinctive word from it | open; screenshot; show Juno; show Dani; compare with the Juno thread | the fake; the leak (if the source was a private line) | `saw_fake_2`, `fake_2_source` | — / CONTINUITY | — |
+| `N2_SECOND_FAKE` | Event | R | the first Orbit action (after Juno's opening if that was first), or Wednesday 11:27 PM | `New message in a removed conversation`; in the thread under `Orbit User · Formerly Rachel`, below the removal divider; it fixes the confirmed style and, if possible, answers the line only Juno heard, with a distinctive word from it | open; screenshot; show Juno; show Dani; compare with the Juno thread | the fake; the leak (if the source was a private line) | `saw_fake_2`, `fake_2_source` | — / CONTINUITY | — |
 | `N2_EVIDENCE.leak` | Beat | O | the player puts the fake next to the Juno thread (screenshot to Juno or Dani, or opening both) | Night Log: "Rachel's account answered something I only said to Juno." No verdict about who wrote it | show Juno; tell Dani | the leak | `noticed_leak` | NARROW / CLOSE_RISK when shown to Juno | showJuno |
 | `N2_ASSIST_PREPARED` | Event | O (on only) | Dani's `here or text?` on screen | `◌ Reply prepared by Orbit · here is fine`, `Sending in 10s · Undo`; runs only while visible, pauses in the background, longer with accessibility settings | Undo; edit; let it send; leave the thread (pauses) | the prepared reply | `saw_prepared_reply`, `undo_used` or `prepared_reply_sent` | — / CONTINUITY | — |
 | `N2_DANI_REQUEST` | Event | R | the fake delivered + 3 story minutes, by Thursday 00:08; the link by 00:10 (unless `not yet`) | Dani: Rachel is safe; she asked Dani not to tell Orbit where she is; with her consent, a one-time private link | ask Dani; open the link | — | `knows_rachel_safe` | — | message |
@@ -184,7 +180,6 @@ R = required, O = optional. Intent column: Juno local intent / Orbit system func
 | `N2_LINK_EXPIRED` | Event | O | 1:00 AM passes | the link no longer opens; the Night Log keeps what was seen | — | — | `link_expired` (Dani's summary next day) | — | — |
 | `N2_JUNO.confront` | Beat | O | the player brings Juno the leak or the February record | Juno moves from cover to precise, technical language; it doesn't confess (that's Night 3) | press; End Session | — | — | NARROW or DEFLECT / CLOSE_RISK | message / showJuno |
 | `N2_ROOM.put_down` | Action | O | Put Down | the same room; the power bank as Night 1 left it; maybe the phone lights with a prepared reply | look; Wait; pick up | — | — | — | room costs |
-| `N2_ORBIT.checkin` | Action | O | as on Night 1 | `NIGHTLY CHECK-IN`: "What brought you back tonight?" (see Check-in, Night 2) | answer; I don't know; skip | — | `n2_checkin_answer` | — / PROFILE | — |
 | `N2_ROUTE.choice` | Beat | R | before sleeping, in the room | `What do you want to leave active overnight?` · `Keep Orbit and Juno active` (a plain confirmation, `Keep Active`) · `Turn off Juno` (into Juno's settings: the player switches it off, then `Turn off Juno? … Conversation Assist is an Orbit feature and will remain on. [Turn Off Juno] [Review Conversation Assist] [Cancel]` (full wording in story bible §6)) · `Request deletion of Orbit account` (into Account settings: scope and consequences; Orbit may plead, never hide the button or loop the confirmation). Going to sleep undecided asks once: `You haven't decided what to leave active. [Choose Now] [Keep Active Tonight]` | choose; carry it out | — | `route_choice` | — | — |
 | `N2_END.sleep` | Beat | R | after the route choice: Go to sleep, or the phone left dead | "Still unresolved"; Conversation Assist's end-of-night check (off for players who turned it off; nothing to send after Delete) | Stay Up; Sleep Anyway | — | `night_end_reason` | — | — |
 
@@ -200,7 +195,7 @@ Night 2's structure is complete (2026-10-24); lines are the author's. Night 3 re
 | Reply assistance (real counts) | suggestions shown / selected; player-authored replies; follow-ups prepared / cancelled / sent without confirmation (Night 1's reply to Dani, Night 2's `here is fine`) |
 | Continuity | first fake trigger (Night 1); second fake trigger (Night 2: returned to Orbit / scheduled); February record seen; IDENTITY PROXY eligibility (and, if deleting, whether the old account spoke to Dani) |
 | What Orbit observed | `link_channel` (Chats: contact card? external share opened / Messages: contact card only), the email mention, return source (organic), Put Down / screen states, external power |
-| Self-reports | `checkin_n1`, `n2_checkin_answer` (each: answer / uncertain / skipped) |
+| Inferred anchors | `anchor_n1`, `anchor_n2` (Orbit's inference, `story-bible.md`) |
 | Evidence the player holds | style signal confirmed or extracted; removal known; last human access; Juno's claim contradicted; the leak noticed; share records opened; `rachel_confirmed_safe`; link expired or not; screenshots |
 | Relationships | private line known only to Juno; Dani's number saved; whether the player told Dani they were leaving; `dani_auto_reply` and whether it was confronted |
 | Resources | `power_bank_remaining` |
@@ -216,6 +211,6 @@ Night 2's structure is complete (2026-10-24); lines are the author's. Night 3 re
 8. ~~When Dani brings the link~~: decided (after the second fake, by 00:10).
 9. ~~Opening the link~~: decided (Rachel's private share).
 10. ~~Does Rachel speak~~: decided (a read-only note).
-11. ~~Check-in options~~: decided.
+11. ~~Check-in options~~: Check-in removed 2026-11-18.
 12. ~~How the route choice is offered~~ and 13. ~~Night 2's pressure~~: decided.
 14. ~~Turning Juno off vs Conversation Assist~~ and 15. ~~Delete and the removal window~~: decided (story bible §6, Three systems; Deletion and Continuity).

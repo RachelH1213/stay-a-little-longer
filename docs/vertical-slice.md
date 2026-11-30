@@ -20,7 +20,7 @@ From the title screen to the end of the held-back line, about 10–15 minutes:
 2. The room, at the desk, 11:31 PM. The phone on the desk lights up with Juno's notification (`still awake?`), nothing else. The player picks it up (lock screen, Tuesday 20 October).
 3. Juno's opening: the first reply, Juno's answer.
 4. Rachel's thread: the player's own 9 PM messages (`Delivered`), her Sunday messages, a year of history; a new message to her shows `Delivered`.
-5. The plan: the Plans tab or her chat info (Shared plans) → Saturday, Change History, the hidden email, `Handled by Conversation Assist` → Settings (Auto-Coordinate). Found alone or with Juno's help.
+5. The plan: Activity → Plans, or her profile → Shared Plans → Saturday, Change history, the hidden email, `Handled by Conversation Assist` → Me → Settings (Auto-Coordinate). Found alone or with Juno's help.
 6. Her profile: the cached version, the refresh that replaces it with `Unavailable`, `Leaving Orbit · Account closes Wed 12:40 AM` and the countdown, `Last active · 5:12 PM`.
 7. Dani: she hasn't heard from Rachel; she emails her tonight.
 8. The first fake arrives (the one eligibility rule), version A or B by what the player wrote in Rachel's thread.
@@ -34,7 +34,7 @@ The order between 4 and 10 is free, as in the full game; `docs/night1-routes.md`
 
 | In | Out (later) |
 |---|---|
-| `N1_ROOM.put_down` (put down, look around, pick up), `N1_LANDING.lock`, `N1_JUNO_OPENING.*`, `N1_RACHEL.thread_open`, `N1_RACHEL.contact`, `N1_PLANS.history`, `N1_JUNO.reschedule`, `N1_JUNO.read_status`, `N1_JUNO.dani`, `N1_DANI.ask`, `N1_DANI.email`, `N1_VERIFY.profile_cache`, `N1_VERIFY.refresh`, `N1_FIRST_FAKE` (A/B), `N1_RACHEL.reply_after_fake`, `N1_JUNO.bring_fake`, `N1_JUNO.held_back`, `N1_EVIDENCE.style`, `N1_EVIDENCE.last_active`, Auto-Coordinate in Settings | `N1_ROOM.card`, the power bank and Waiting, Battery Saver, the erase warning and the erase, Check-in, End Session, shutdown, `N1_END.sleep`, Settings beyond the quick settings and Auto-Coordinate |
+| `N1_ROOM.put_down` (put down, look around, pick up), `N1_LANDING.lock`, `N1_JUNO_OPENING.*`, `N1_RACHEL.thread_open`, `N1_RACHEL.contact`, `N1_PLANS.history`, `N1_JUNO.reschedule`, `N1_JUNO.read_status`, `N1_JUNO.dani`, `N1_DANI.ask`, `N1_DANI.email`, `N1_VERIFY.profile_cache`, `N1_VERIFY.refresh`, `N1_FIRST_FAKE` (A/B), `N1_RACHEL.reply_after_fake`, `N1_JUNO.bring_fake`, `N1_JUNO.held_back`, `N1_EVIDENCE.style`, `N1_EVIDENCE.last_active`, Auto-Coordinate in Settings | the power bank and Waiting, Battery Saver, the erase warning and the erase, End Session, shutdown, `N1_END.sleep`, Settings beyond the quick settings and Auto-Coordinate |
 
 Systems the slice needs: the room (one view at the desk, a few things to look at, the lamp and the screen as light sources, the phone as an object that lights up and buzzes); picking up and putting down; the phone shell (status bar, home screen, Orbit Chats, home bar); Rachel's thread, the plan and its history, her profile, Dani's thread; Forward (long-press) and Juno's look-at-it consent; screenshots to Photos (they keep how a screen looked; they never give Juno a message's source); facts, Juno's knowledge records and the one fixed line; the MSG_1048 A/B rule; time and battery costs; Suggested replies with the Orbit ring (`◌ Suggested replies`) and the first-time line; typing with the classifier; the model through the new intents; autosave and resume at every beat; the quick settings (text size, Reduce Motion, sound).
 
@@ -82,7 +82,7 @@ The slice is done when every item below is true. Nothing outside this list needs
 | Lock screen | Juno's notification |
 | Juno's opening | the 4 Suggested replies; a fallback for Juno's answer to each |
 | Rachel's thread | the year of history (from the prototype, moved to the final timeline: Tuesday 9 PM, February, Sunday); the Suggested replies for messaging her |
-| The plan | the card, Change History, Rachel's note |
+| The plan | the card, Change history, Rachel's note |
 | Juno on the plan | the explanation, the email, read status, suggesting Dani |
 | Dani | her Night 1 conversation and both emails |
 | Her profile | cached blocks, `Unavailable`, removal, Last active |

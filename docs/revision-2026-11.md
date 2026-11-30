@@ -394,13 +394,15 @@ From the playtest with classmates and Ernesto Klar, and `review/2026-11-fable-pl
 - **A café prologue, without the phone.** Before the room: the café table, the phone face down, the chair opposite empty. The player chooses quiet lines under the picture, like `Go to sleep` and Saturday's three: 9:02 `Text her` (the phone lights for a moment with `here` sent, then dims); 9:27 `Text her again` or `Keep waiting` (waiting changes nothing); 9:41 `Go home` (`heading home`, `message me when you can`). Then black, 11:31, the room. The player never sees Plans or Juno there, so nothing leaks; the messages are the ones already in her thread. Wording is a draft. It shares code with Saturday's scene. One new picture. The opening order becomes Title → Before You Begin → Name → café → the room.
 - **The café prologue, decided in detail (2026-11-30, the author: build it now, before Dec 3).** The picture is the approved one (`StayALittleLonger_Rebuild`, `ArtSource/cafe/`, review `2026-11-29-cafe-art`), its six states stacked as its README says. No phone screen, no Orbit, no Juno, no status bar: only the picture, a small time caption at the bottom left (Secondary style of the room, like `Put down`), and the choices at the bottom right where `Go to sleep` sits. One choice at a time unless two are listed. Nothing costs battery.
 
-  | Time | Picture | Choices | What happens |
+  **How the player acts (changed 2026-12-01, the author: the words at the bottom right went unnoticed).** No choice words. The cup and the phone on the table are hotspots like the room's (the four corner marks and the name on hover, click to act); nothing else is. When a beat starts, the active objects' corner marks blink once, and again after 6 s without input. The time stays at the bottom left; what was sent shows at the bottom right as `<text> · Delivered`, as feedback.
+
+  | Time | Picture | Active (label on hover) | What happens |
   |---|---|---|---|
   | — | black | — | `Tuesday, October 20` · `Halfway Café`, centred, 2 s, then the picture fades in |
-  | 8:51 PM | cup full, phone face down, the next table taken | `Wait` | the caption becomes 9:02 PM |
-  | 9:02 PM | same | `Text her` | the phone turns over, lit, and `here` appears in a small line above the choices for 2 s; the phone goes face down again |
-  | 9:27 PM | cup empty, the next table still taken | `Text her again` · `Keep waiting` | `Text her again`: the phone lights with `you ok?`, as above. `Keep waiting`: nothing is sent; the next table empties while the player watches (a 1 s cross-fade) |
-  | 9:41 PM | closing: every light in the café goes off at once (a cut, no fade), the next table cleared; the street outside stays lit (the author's change, 2026-11-30, replacing the stools on the counter) | `Go home` | the phone lights with `heading home` then `message me when you can`; then the phone is gone from the table; 2 s; black |
+  | 8:51 PM | cup full, phone face down, the next table taken | cup (`Drink`) | a sip; the time becomes 9:02 PM |
+  | 9:02 PM | same | phone (`Text her`) | the phone turns over, lit; `here · Delivered` for 2 s; it goes face down again; the time becomes 9:27 PM and the cup is empty |
+  | 9:27 PM | cup empty, the next table still taken | phone (`Text her again`) · cup (`Keep waiting`) | phone: `you ok? · Delivered`, as above. Cup: nothing is sent; the next table empties while the player watches (a 1 s cross-fade). Either way the time becomes 9:41 PM |
+  | 9:41 PM | every light in the café goes off at once (a cut), the next table cleared; the street stays lit (the author's change, 2026-11-30) | phone (`Go home`) | the phone lights, with no warm halo (the lights are off), `heading home · Delivered` then `message me when you can · Delivered`; the phone is gone from the table; 2 s; black |
   | — | black | — | `11:31 PM`, 2 s, then the room and Juno's `still awake?` as now |
 
   - **Rachel's thread follows what was sent:** `here` 9:02, `you ok?` 9:27 only if the player chose `Text her again`, `heading home` and `message me when you can` 9:41, all `Delivered`. Never a message the player didn't send. Recorded: `cafe_texted_again` (true/false).

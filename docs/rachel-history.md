@@ -2,7 +2,7 @@
 
 **作者 2026-11-19 采纳结构**（`docs/revision-2026-11.md`）。来源是 `docs/review/2026-11-fable-scenes.md` 第一节，按采纳时的决定删掉了三处埋得太明显的伏笔（她第一条消息里的 `no pressure`、`a friend in my phone`、`are you actually real`）。
 
-- **她的声音由作者来写。** 这里的玩笑是按规则搭的骨架：她的工作和她的猫还没定（H1、H2），几乎每个玩笑都靠这两点。改玩笑不改结构：日期、谁先说话、哪里没有回复、哪几句后面会被重读。
+- **她的声音由作者来写。** 这里的玩笑是按规则搭的骨架。**她的工作和她的猫（2026-11-30 作者定）：她在一家电影院上班（检票、卖爆米花，常上最后一场的晚班，有盘点）；她的猫叫 Judge（相册 `cat, various crimes` 就是它）。** 下面的玩笑已经按这两点改写，作者可以再改。改玩笑不改结构：日期、谁先说话、哪里没有回复、哪几句后面会被重读。
 - **必须保留的几处（剧情靠它们）：** 最上面的系统行 `Juno introduced you and Rachel`；三月的地址分享和提袋；六月玩家自己说的 `i said yes to everything`；七月玩家的 `noticed`；二月 10 日她的 `is that dumb` 没有被回答；周日玩家的 `yeah i remember that night` 和 `see you there`。
 - **写法：** Rachel 全小写，没有句号，没有问号，坏事用一个具体的玩笑带过，每一段最后一句问回来。玩家全小写，没有句号，可以用问号，话少，回得慢。
 - **二月的那条消息不在这里：** 它只在 Rachel 那一侧（`revision-2026-11.md` §1.3）。
@@ -41,7 +41,8 @@ so far so good
 
 ```text
 Rachel  1:05 PM
-i got a parking ticket in the lot i work at
+i got a parking ticket outside the theater
+while i was inside selling the tickets
 i'm framing it
 what's the worst thing you've ever paid for
 
@@ -72,6 +73,26 @@ Rachel  7:30 PM
 correct
 do you know how to lie
 ```
+
+### 2025 年 10 月 4 日，周六
+
+```text
+Rachel  12:52 AM
+cleaned up after the 11:40 horror movie
+someone left one shoe
+how do you leave a movie with one shoe
+what did you do tonight
+
+You  1:30 AM
+nothing
+fell asleep at my desk
+
+Rachel  1:31 AM
+so you also left something behind
+was it your dignity
+```
+
+- 2026-11-30 加的：让她的工作在一段里就立住。深夜的时间、她先找玩家、最后问回来，都和别的段落一样。
 
 ### 2025 年 11 月 27 日，周四
 
@@ -121,8 +142,8 @@ are you somewhere loud
 
 ```text
 Rachel  9:10 PM
-work moved me to closing all week
-i now only exist between 4 and midnight like a cursed vending machine
+work put me on the last showing all week
+i now only exist between 4 and 1am like the popcorn machine
 are you around later
 
 You  Sat 11:12 AM
@@ -130,7 +151,7 @@ sorry fell asleep
 presentation prep
 
 Rachel  Sat 11:30 AM
-it's fine the vending machine understands
+it's fine the popcorn machine understands
 did they like it
 ```
 
@@ -260,7 +281,7 @@ no
 Rachel  12:30 PM
 sorry about last night
 inventory
-i counted 400 of the same thing
+i counted 400 of the same cup
 did you notice i was gone or did dani just win for once
 
 You  1:05 PM
@@ -288,7 +309,7 @@ what did you play
 — Rachel added 6 photos to a shared album: "cat, various crimes" —
 
 Rachel  4:10 PM
-she knocked a plant off the shelf while looking at me
+judge knocked a plant off the shelf while looking at me
 i respect it
 do you have anything alive in your apartment
 

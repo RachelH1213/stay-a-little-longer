@@ -446,5 +446,17 @@ Quiet and close: a small room at night, a phone in the hand. Nothing loud, no mu
 | Screenshot / a card taken out | a small paper slide |
 | The notebook | a page turn when it opens; a pen scratch when a line is written or struck |
 | The lamp | a click |
-| 12:40 | nothing: her leaving is silent |
+| 12:40 | no sound at all (the banner and the lit desk phone of §2.5 / scenes 5.3 still appear; only the sound is left out) |
 | Going to sleep | the rain stays a moment after the picture goes black, then fades |
+
+### 8.9 Rachel's album and the last image, after round 12 (decided 2026-11-30)
+
+- **Her album** `cat, various crimes · 6 photos` opens a grid of the six approved photos (`ArtSource/photos/rachel-cat/`, review `2026-11-30-cat-photos`); tapping one shows it large with Rachel's caption under it, in her voice (lowercase, no full stops), and `Added Sep 13`. A photo can be taken out as a desk card like anything else; as a card it uses the new print frame. No print sits on the desk by default. Captions, in order:
+  1. `vandalism, 3rd plant this month`
+  2. `trespassing on clean laundry`
+  3. `fraud (claimed to fit)`
+  4. `theft of an entire roll`
+  5. `contaminating evidence (my water)`
+  6. `loitering, aggravated`
+- **The fake always comes before 12:40.** A message from her account can never arrive after `Rachel left Orbit`. If the player waits through its time, it arrives during the wait, at its own time, and the wait stops there like any notification.
+- **The last image** is the room itself, not a cut-out: the whole room drops to near black (lamp off, window dark), and only the desk phone's lit layer and its glow stay, at their real place and size. The lock-screen line `ORBIT · 1:12 AM` / `Conversation Assist sent a reply to Dani · Review` sits centred above the phone, small. Three seconds, the phone goes dark, then the date card.

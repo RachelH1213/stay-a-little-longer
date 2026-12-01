@@ -382,6 +382,8 @@ when i see you
 still on for tuesday right
 
 You  11:05 PM
-yeah
+9 at halfway
 see you there
 ```
+
+- 2026-12-02 改：玩家这句从 `yeah` 改成 `9 at halfway`，让咖啡店和房间里露出的最后一来一回里看得到约的时间（三个气泡的上限内）。

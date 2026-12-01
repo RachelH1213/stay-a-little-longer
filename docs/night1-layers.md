@@ -1300,7 +1300,7 @@ Delete account                              ›
 - **修改：** 写法那一问的错误选项是 `she writes in lowercase` → `so does this one`（不用 `she writes a lot`）。风格信号只有三种：不用句号、问回来、说出发生了什么（最后一种只能打字）。
 - 给 Dani 看不需要这一步。
 
-### 10.2 纸上的十个问题
+### 10.2 纸上的十个问题（2026-12-02 被 `desk-cards-notebook.md` 第 10 节替换：只留七个问题，一次只展开一处）
 
 - **采纳：** `pointing-and-notes.md` §12 的问题表和出现、划掉的条件，写在笔记本那一页上（`desk-cards-notebook.md`），用 `desk-cards-notebook.md` 2.3 的短写法（`why didn't she come`、`saturday??`、`who said yes`、`when did i agree to that`、`her email?`、`will she answer dani`、`why is she leaving`、`who wrote that`、`february?`、`what can't juno say`）。解开时当场划掉，解开它的那一行写在下面。
 - **删掉：** 现在 Still unresolved 下面的几句（包括 `A message came from her account. I didn't ask Juno about it.`），由这十个问题取代。
@@ -1361,3 +1361,5 @@ Delete account                              ›
 **展示之前（12 月 3 日前）只做这一步：** 咖啡店和房间里的每个对话，开局都只露最近一次的最后两句，顶上是 `Showing recent messages.`（展示版里可以点，去 Privacy & Data）；更早的日子暂时都不显示。检查有没有台词、提示或测试要求玩家往上翻到某一天（比如第 6 层的「往上翻就在」、Juno 第一天那条空着的回复）：展示版里没有任何东西叫玩家去翻。
 
 **怎么摆在纸上（2026-12-02，照构建记下）：** 每个对话开局露的是最近一次的最后一来一回：对方最后一句、你的回复，到那天结束，最多三个气泡，从不只剩你自己的话（Rachel：`still on for tuesday right` · `yeah` · `see you there`）。刚想起的那一段整张贴在纸上，日期由笔写，两到四句都看得见，你的话靠右；右上角一个小 `↗`，点了在手机上打开那一整天。下一段来时，前一段折成下面一排里带日期的小标签；点标签在纸上重新展开（同时折起正开着的那一段）；标签和展开的纸片都能拖到桌上成为卡片。一排里给主线还没来的每一段留一格空胶带。开局时周日那一段是展开的。
+
+**2026-12-02 改：** 上面「怎么摆在纸上」里的纸片、标签、空胶带作废。想起来的那一句写在展开的问题下面第二行，见 `desk-cards-notebook.md` 第 10 节。

@@ -465,3 +465,9 @@ Quiet and close: a small room at night, a phone in the hand. Nothing loud, no mu
   6. `loitering, aggravated`
 - **The fake always comes before 12:40.** A message from her account can never arrive after `Rachel left Orbit`. If the player waits through its time, it arrives during the wait, at its own time, and the wait stops there like any notification.
 - **The last image** is the room itself, not a cut-out: the whole room drops to near black (lamp off, window dark), and only the desk phone's lit layer and its glow stay, at their real place and size. The lock-screen line `ORBIT · 1:12 AM` / `Conversation Assist sent a reply to Dani · Review` sits centred above the phone, small. Three seconds, the phone goes dark, then the date card.
+
+### 8.10 The café phone, after the author's play (decided 2026-12-01)
+
+- The empty space above the thread holds Rachel's profile header, as a real thread shows at its very top: her avatar large, `Rachel`, and one small line `Juno introduced you · March 2025`; then the date line and the last exchange. No `Showing recent messages.` in the café (in the room it stays, under the same header).
+- Suggested replies one at a time: `here` from 9:00; `you ok?` only once `here` has been sent and it is 9:15 or later; at 9:41 `heading home`, then `message me when you can`.
+- The phone's status bar is shown in the café: the story time on the left, the battery on the right (31%), in the room's style.

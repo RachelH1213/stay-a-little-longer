@@ -481,3 +481,18 @@ Toys with no words: they answer with movement, sound and the picture, like the r
 - **The empty chair opposite:** pull it out a little, or push it back; the scrape on the floor. No words (the chair as its own layer).
 - **Sugar and spoon:** tear the packet, pour it in, stir with a circling mouse; paper, sugar, spoon on the cup (packet and spoon).
 - From `review/2026-12-fable-opening-wait.md`: the notebook on the café table writing three lines by itself (`9. halfway café.` → `she's late` → `why didn't she come`, the last becoming the room's first question); and three opening lines the player wrote to say to her, of which they circle one, so that Night 2's `i practiced what to say on the train` is true.
+
+### 8.12 Conversation rules, from the transcript review (2026-12-02)
+
+Found by reading the nine exported routes (`review/2026-12-02-transcripts/`). These hold for every thread and every order of play.
+1. **One open question at a time.** No one (Juno, Dani) asks a new question while their last one is unanswered; their next lines wait until the player answers or leaves the thread.
+2. **Suggested replies answer the other person's last line only.** A reply that opens another topic (`rachel answered`, `what does "accepted for you" mean?`, `wasn't it tuesday?`) is offered only when the other person has no open question.
+3. **No reply asks for what was just said** (no `when?` right after `it was changed at 5:12`).
+4. **No one repeats a line they already said tonight** in answer to a different question; each question gets its own answer.
+5. **Juno's bedtime line (`juno-past-and-retention.md` 2.6)** never comes while one of its questions is open, and only when 2.6's conditions are really met.
+
+Fixes for Night 1's lines:
+- After `rachel, we were supposed to meet at 9`, Juno doesn't ask `rachel?` · `you had a plan with her tonight, right?`; it goes straight to `want me to check it?`. Those two lines stay for the bare `rachel`.
+- After `it says you accepted`, the replies are `i didn't` · `how?` (not `when?`).
+- Juno's question `what were you going to say to her? tonight, i mean` offers only `i practiced what to say on the train` · `i'd rather not say` (`i never said yes to saturday` is not an answer to it). Juno's `show you what` is cut; after `the message doesn't say anything about that` it waits.
+- `so who wrote it?` gets its own answer, not `it came through her account` again (draft: `i only see what comes through`).

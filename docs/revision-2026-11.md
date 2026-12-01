@@ -496,3 +496,7 @@ Fixes for Night 1's lines:
 - After `it says you accepted`, the replies are `i didn't` · `how?` (not `when?`).
 - Juno's question `what were you going to say to her? tonight, i mean` offers only `i practiced what to say on the train` · `i'd rather not say` (`i never said yes to saturday` is not an answer to it). Juno's `show you what` is cut; after `the message doesn't say anything about that` it waits.
 - `so who wrote it?` gets its own answer, not `it came through her account` again (draft: `i only see what comes through`).
+
+**Second pass (2026-12-02, transcripts-2):**
+6. **An open question always has an answer offered.** While someone's question is open (Juno, Dani), at least one Suggested reply answers it, whatever else has happened (in routes 05 and 08 Juno's `who was it?` was left with nothing to tap once her message had arrived).
+- After `rachel answered`, Juno's `she did?` becomes `she wrote back` (no question), then `want me to look at it?`: one question, not two.

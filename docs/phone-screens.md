@@ -21,6 +21,8 @@ Every phone screen, element by element. Sizes are in the 280 × 512 layout units
 - One card holds at most two Inter styles and one Label.
 - Text in lists, rows and buttons is left-aligned and short enough for one line at Extra Large. Body text in messages and sheets may wrap; system text is laid out as label / value rows instead of wrapping.
 
+**Message times in a thread (decided 2026-12-01):** today's show the time only (`9:15 PM`); within the past week, the weekday first (`Sun 11:03 PM`); earlier this year, the date (`Oct 13 9:12 PM`); an earlier year, with the year (`Mar 15, 2025 8:14 PM`). Notifications keep their own format.
+
 ## 2. Colours
 
 | Token | Hex | Use |

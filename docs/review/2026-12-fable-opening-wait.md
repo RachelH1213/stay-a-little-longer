@@ -65,9 +65,11 @@ Rachel
 still on for tuesday right
 
 You
-yeah
-9 at halfway. see you there
+9 at halfway
+see you there
 ```
+
+（2026-12-02 改：我原来写的是 `9 at halfway. see you there`，里面有句号，而玩家的消息不用句号，设计窗口指出来了。拆成两条。同时去掉了 `yeah`：对话顶上最近一次最多露三个气泡（已定），她一句加玩家两句正好；`9 at halfway` 本身就是在回答她。）
 
 - 她的话一个字不动。
 - 玩家看到手机顶上是 8:51，对话里是 9。不用任何人说，就知道自己早到了九分钟，也知道 9 点过了以后每一分钟都是她迟到的一分钟。
@@ -158,7 +160,7 @@ i almost didn't come
 
 | # | 做什么 | 多大 |
 |---|---|---|
-| 1 | 玩家周日那一句改成 `9 at halfway. see you there` | 一行字 |
+| 1 | 玩家周日的回复改成 `9 at halfway` · `see you there` 两条 | 两行字 |
 | 2 | Juno 的开场不提 presentation；第一排回复换成 `someone didn't show up` · `can't sleep` · `rather not say` | 几行字，去掉一句 |
 | 3 | 咖啡店的钟不自己走；喝一口、往外看、发消息各走一步；数字滚过去（第 3 节） | 中。主要是把「按时间」换成「按步」，画面的几个状态已经有了。 |
 
@@ -170,7 +172,7 @@ i almost didn't come
 
 | 已定的 | 这一份 | 出处 |
 |---|---|---|
-| 周日玩家的回复是 `yeah` · `see you there` | `yeah` · `9 at halfway. see you there` | `rachel-history.md` |
+| 周日玩家的回复是 `yeah` · `see you there` | `9 at halfway` · `see you there` | `rachel-history.md` |
 | 开场：`still awake?` → 三个回复 → `how was the presentation?` → `bad` · `fine` · `someone didn't show up` | 去掉 presentation 那一问 | `revision-2026-11.md` §8.2 |
 | 咖啡店的钟自己走，一个故事分钟两秒 | 按步走，玩家做一件事走一步 | §8.5（12 月 1 日） |
 | 杯子不改变时间，一直是满的 | 三口，满、半杯、空 | 同上 |

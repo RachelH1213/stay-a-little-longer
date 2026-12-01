@@ -471,3 +471,12 @@ Quiet and close: a small room at night, a phone in the hand. Nothing loud, no mu
 - The empty space above the thread holds Rachel's profile header, as a real thread shows at its very top: her avatar large, `Rachel`, and one small line `Juno introduced you · March 2025`; then the date line and the last exchange. No `Showing recent messages.` in the café (in the room it stays, under the same header).
 - Suggested replies one at a time: `here` from 9:00; `you ok?` only once `here` has been sent and it is 9:15 or later; at 9:41 `heading home`, then `message me when you can`.
 - The phone's status bar is shown in the café: the story time on the left, the battery on the right (31%), in the room's style.
+
+### 8.11 Later: things to play with in the café (kept 2026-12-02, the author: keep, not now)
+
+Toys with no words: they answer with movement, sound and the picture, like the room's lamp. They don't move the story. Art needed in brackets.
+- **The fogged window:** drag on the glass to wipe the fog; the street shows through, the wiped marks slowly fog over again (a fog layer).
+- **The hanging lamp:** click and it sways a few times; the light on the table swings with it; the chain creaks (the lamp as its own layer).
+- **The empty chair opposite:** pull it out a little, or push it back; the scrape on the floor. No words (the chair as its own layer).
+- **Sugar and spoon:** tear the packet, pour it in, stir with a circling mouse; paper, sugar, spoon on the cup (packet and spoon).
+- From `review/2026-12-fable-opening-wait.md`: the notebook on the café table writing three lines by itself (`9. halfway café.` → `she's late` → `why didn't she come`, the last becoming the room's first question); and three opening lines the player wrote to say to her, of which they circle one, so that Night 2's `i practiced what to say on the train` is true.

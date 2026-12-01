@@ -559,3 +559,14 @@ Photos 页面不用大改：
 - **想起来的旧对话**（`night1-layers.md`「想起」）不再是纸片：它就是展开那两行里的第二行。解锁的时机照旧。
 - **纸：** 写字那块区域要干净，污渍和撕边放在四周；不要透过来的反字；字要比纸深得多。
 - **整个画面的规矩：手机以外，同一时刻只有一样东西在动。** 笔记本划掉时别的不动；横幅到的时候，笔记本等它落定再变。
+
+**2026-12-02 第二次调（作者看了截图后）：**
+- **顺序：** 划掉的问题按解开的先后排在上面，没解开的排在下面。页面分成「弄明白了的」和「还欠着的」两块。
+- **展开的两行用和问题一样深的墨色**，只是字小一档；写法是玩家自己的口吻，一行一句，不用引号对话体。第一晚三组（草稿，作者可改）：
+  - `why didn't she come` → `she moved it. 5:12. it says i accepted` / `june: i told her i said yes to everything ›`
+  - `who said yes` → `orbit did. accepted for me` / `june: juno offered to turn it on. i said sure ›`
+  - `when did i agree to that` → `june. it's been on since` / `oct 13: i said i wouldn't back out ›`
+- **没解开的问题也可以带一条想起来的话**（是线头，不是答案）；带上时算一次变动，照样一次只展开一处：
+  - 想起 2 月 10 日：`february?` 下面 `feb 10: she wanted a break. i said no pressure ›`
+  - 想起 9 月 13 日：`who wrote that` 下面 `sep: she'd make a joke out of anything ›`
+  - 其余几段（3 月 14 日、9 月 27 日、Juno 的 10 月 13 日）照旧只记录，不上纸。

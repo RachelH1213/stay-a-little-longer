@@ -575,3 +575,7 @@ Photos 页面不用大改：
 - `why didn't she come` → `she changed it to saturday. it says i said yes` / `june: orbit asked to handle my plans. i said yes ›`
 - `who said yes` → `not me. orbit said yes for me` / `june: juno offered to set it up. i said sure ›`
 - `when did i agree to that` → `in june. it's been on ever since` / `oct 13: i promised her i'd come ›`
+
+**2026-12-02 第四次调（开场可见的话要自己读得懂）：**
+- 问题 `february?` 写成 `what happened in february?`（它下面那行回忆不变）。
+- 两处没说清的「it」写明：`in june. auto-coordinate's been on ever since`；`june: juno offered to set up auto-coordinate. i said sure ›`。

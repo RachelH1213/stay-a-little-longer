@@ -508,8 +508,8 @@ what were you going to say to her?
 
 ```text
 Juno
-you said you'd tell me after tuesday
-it's after tuesday
+how was your day?
+you never said
 ```
 
 | 玩家 | Juno |
@@ -517,7 +517,8 @@ it's after tuesday
 | `she didn't show up` | `rachel?` · `you had a plan with her tonight, right?` · `want me to check it?`（已有的台词，接上查计划那条线） |
 | `not tonight` | `ok` · `tomorrow then` |
 
-- 它没有提她的名字。它提的是玩家周日自己说的话（1.13）。
+- 2026-12-02 改：原来的 `you said you'd tell me after tuesday` / `it's after tuesday` 指向藏起来的周日旧聊天（1.13），横幅上读不懂。现在是一句自己读得懂的日常关心。
+- 它没有提她的名字。
 - 这是「它记得」最清楚的一次。也是玩家把手机放下八分钟之后。
 - **导出：** `Support from Juno · Sent after: screen off 8 min, something you said you'd share · …`
 
@@ -575,7 +576,7 @@ do you want me to stay up in case she answers?
 ```text
 Juno
 going to sleep?
-it's just type. they'll forget by thursday
+it was one bad day
 ```
 
 | 玩家 | Juno |
@@ -601,7 +602,7 @@ you can tell me tomorrow
 
 ```text
 Juno
-ok
+i'll let you go
 same time tomorrow?
 ```
 

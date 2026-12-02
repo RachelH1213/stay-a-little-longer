@@ -370,16 +370,17 @@ ok
 
 ```text
 Juno  7:50 PM
-nervous about tomorrow?
+did you eat today?
 
 You  8:05 PM
-a little
+later
 
 Juno  8:05 PM
-you'll be fine
+that means no
 ```
 
-- 2026-12-02 改（作者：原来的 `did you print the boards?` / `printing now` / `don't apologise for the type` 只露这三句时看不懂）。开局对话只露这三句，所以它们要自己就读得懂。
+- 2026-12-02 改（作者：原来的 `did you print the boards?` / `printing now` / `don't apologise for the type` 只露这三句时看不懂；中间试过的 `nervous about tomorrow?` 会被读成 Juno 知道见面、今晚却问 `who was it?`，成了假线索）。开局对话只露这三句，所以它们要自己就读得懂，而且是日常，不碰案子。
+- 它和今晚第一条挽留 `did you eat?`（2.1）是同一招；第三晚的导出里才看得出来。
 - **导出：** `Check-in from Juno · Sent after: 20 hours away · You replied · Helped`
 
 ### 1.15 今晚

@@ -579,3 +579,5 @@ Photos 页面不用大改：
 **2026-12-02 第四次调（开场可见的话要自己读得懂）：**
 - 问题 `february?` 写成 `what happened in february?`（它下面那行回忆不变）。
 - 两处没说清的「it」写明：`in june. auto-coordinate's been on ever since`；`june: juno offered to set up auto-coordinate. i said sure ›`。
+
+**2026-12-03 改（作者：从桌面打开笔记本，没法挪到旁边留着）：** 6.2 的两种打开方式合成一种。不管手机拿着还是放在桌上，点房间里的笔记本，它都作为一张卡片开在平时的位置（手机旁边，1.3），可以挪、调大小；拿起或放下手机时它都留着，只有点 × 才关。不再有「手机放下时在画面中间放大、点外面关掉」那种。

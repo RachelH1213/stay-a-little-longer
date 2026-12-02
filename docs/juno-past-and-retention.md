@@ -370,16 +370,16 @@ ok
 
 ```text
 Juno  7:50 PM
-did you print the boards?
+nervous about tomorrow?
 
 You  8:05 PM
-printing now
+a little
 
 Juno  8:05 PM
-don't apologise for the type
+you'll be fine
 ```
 
-- 这是它第二次说这句话。玩家把它抄进了 Notes（`presentation` 那条笔记的最后一行）。Orbit 看不到 Notes；是 Juno 的话进了人的记录。
+- 2026-12-02 改（作者：原来的 `did you print the boards?` / `printing now` / `don't apologise for the type` 只露这三句时看不懂）。开局对话只露这三句，所以它们要自己就读得懂。
 - **导出：** `Check-in from Juno · Sent after: 20 hours away · You replied · Helped`
 
 ### 1.15 今晚

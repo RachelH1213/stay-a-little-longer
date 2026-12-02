@@ -53,7 +53,7 @@ This is the only place the title appears in the game. Juno never says it. Replac
 - **Game night (L2):** a party game joined with a room code, posted in an Orbit group. No server outside Orbit. Dani's history: `same code?` · `new code. it's in the group`.
 - **Dani's email for Rachel (L3):** Rachel once paid Dani her share of a game pack; the payment receipt has her email. Replaces "game night at Rachel's old place".
 - **Sunday (L5):** the player answered: `yeah` · `see you there` (11:05 PM).
-- **The presentation (L6; called "crit" until 2026-11-20, see §8.2):** Tuesday 2 PM, all afternoon. Notes: `presentation tues 2pm` / `print boards by noon` / `don't apologise for the type`. The last line is Juno's words, copied down by the player (`juno-past-and-retention.md` 1.14).
+- **The presentation (L6; called "crit" until 2026-11-20, see §8.2):** Tuesday 2 PM, all afternoon. Notes: `presentation tues 2pm` / `print boards by noon` (the copied `don't apologise for the type` removed 2026-12-02).
 - **Continuity's eligibility (L11)** reads activity signals, never content: an unanswered message, an account pending removal, the other person active in Orbit again tonight. It knows the player messaged Dani; it never knows what they said.
 
 ---
@@ -501,3 +501,5 @@ Fixes for Night 1's lines:
 6. **An open question always has an answer offered.** While someone's question is open (Juno, Dani), at least one Suggested reply answers it, whatever else has happened (in routes 05 and 08 Juno's `who was it?` was left with nothing to tap once her message had arrived).
 - After `rachel answered`, Juno's `she did?` becomes `she wrote back` (no question), then `want me to look at it?`: one question, not two.
 - Dani's `wait you were finally meeting??` is answered by `yeah, first time` (it echoes the plan's title `First time, finally`); her game-night invitation follows. Juno's `did you two move it?` replies (`no` · `saturday??`) come before any topic-changing reply. (Third pass, transcripts-3: the check flags nothing in any of the ten routes.)
+
+- **Rule (2026-12-02, the author):** any line a player can see without opening anything (the visible last exchange of each thread, notifications, the notebook) must read on its own. No callbacks, in-jokes or references to something hidden.

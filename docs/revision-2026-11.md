@@ -504,3 +504,15 @@ Fixes for Night 1's lines:
 
 - **Rule (2026-12-02, the author):** any line a player can see without opening anything (the visible last exchange of each thread, notifications, the notebook) must read on its own. No callbacks, in-jokes or references to something hidden.
 - **What each thread shows at the start (2026-12-02, the author):** only Rachel's visible exchange is about the case (`still on for tuesday right` · `9 at halfway` · `see you there`). Juno's (`did you eat today?` · `later` · `that means no`) and Dani's (`are we still doing game nights or did everyone get busy` · `i think everyone got busy` · `ok. ping me when you're alive again`) are everyday: they never touch Rachel, the plan, the time, Orbit's settings or "tomorrow", so no one reads them as evidence. Everyday lines may pay off later (Juno's `did you eat` on Night 3), but must read as plain talk at the start.
+
+### 8.13 Free talk comes back to the story; Orbit's nudge waits while the player talks (2026-12-02, the author's play)
+
+- **Juno talks a little, then brings the player back.** When two messages the player typed in a row don't move the story, Juno answers the second as usual and then adds one fixed line (never model-written) pointing at the player's next step. By stage:
+  - the plan not seen yet: `want me to check your plans for tonight?` (yes → the plan, as in its existing check);
+  - the plan seen, History not: `want to see who changed it?`;
+  - `Accepted for you.` not seen: `there's something odd in that history`;
+  - her message arrived and not answered: `are you going to answer her?`;
+  - nothing left tonight: Juno's bedtime line when 2.6 allows, else nothing.
+  The steer counts as Juno's open question (§8.12 rule 1).
+- **The model:** replies stay short (as `api/_persona.js`), and sexual content is never expanded on: one plain line, then the steer.
+- **Orbit's "stuck" nudges** (`night1-layers.md` 附 B) don't fire while the player is exchanging messages with Juno: talking is not being stuck. The plan nudge opens the plan's details, never History.

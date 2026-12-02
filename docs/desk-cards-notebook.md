@@ -570,3 +570,8 @@ Photos 页面不用大改：
   - 想起 2 月 10 日：`february?` 下面 `feb 10: she wanted a break. i said no pressure ›`
   - 想起 9 月 13 日：`who wrote that` 下面 `sep: she'd make a joke out of anything ›`
   - 其余几段（3 月 14 日、9 月 27 日、Juno 的 10 月 13 日）照旧只记录，不上纸。
+
+**2026-12-02 第三次调（作者：答案写得太省，看不懂）：** 展开的两行改成完整的意思（替换上一段的三组）：
+- `why didn't she come` → `she changed it to saturday. it says i said yes` / `june: orbit asked to handle my plans. i said yes ›`
+- `who said yes` → `not me. orbit said yes for me` / `june: juno offered to set it up. i said sure ›`
+- `when did i agree to that` → `in june. it's been on ever since` / `oct 13: i promised her i'd come ›`

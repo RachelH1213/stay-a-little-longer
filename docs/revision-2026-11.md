@@ -500,3 +500,4 @@ Fixes for Night 1's lines:
 **Second pass (2026-12-02, transcripts-2):**
 6. **An open question always has an answer offered.** While someone's question is open (Juno, Dani), at least one Suggested reply answers it, whatever else has happened (in routes 05 and 08 Juno's `who was it?` was left with nothing to tap once her message had arrived).
 - After `rachel answered`, Juno's `she did?` becomes `she wrote back` (no question), then `want me to look at it?`: one question, not two.
+- Dani's `wait you were finally meeting??` is answered by `yeah, first time` (it echoes the plan's title `First time, finally`); her game-night invitation follows. Juno's `did you two move it?` replies (`no` · `saturday??`) come before any topic-changing reply. (Third pass, transcripts-3: the check flags nothing in any of the ten routes.)

@@ -545,3 +545,31 @@ In short:
 **§8.13's plan suggestion, changed 2026-12-03 (the author: in Juno's thread it repeats what Juno does next, and as a small line nobody sees it):** it never appears in Juno's thread, where Juno itself offers `want me to check it?` and sends the plan card. It appears only in Rachel's and Dani's threads, under the player's first message about tonight, and as a card, not a line: the same card as the plan card Juno sends (`First time, finally` · `Sat, Oct 24` · `›`), with Orbit's ring before the title. Tapping it opens the plan's details. Once a night, only if the plan hasn't been opened yet; the timed fallback banner stays as it was.
 - **The suggestion card sits in the middle of the thread** (2026-12-03), like Orbit's centred system lines, not on the player's side: on the right it reads as if the player had sent it.
 - **Plan cards in threads look tappable (2026-12-03, the author: testers didn't realise the card could be tapped).** Every plan card in a thread (the one Juno sends, Orbit's suggestion card, any other) gets a bottom row under a thin divider: `View plan ›`, in the phone's button colour, the whole row and card tappable; on hover the card's background lightens one step and the cursor becomes a pointer; the first time a card appears its border brightens once (no repeating pulse; Reduce motion: none). Orbit's card keeps its ring and stays centred. The title and date keep their current look.
+
+### 8.17 The other four staged moments (decided 2026-12-03, the author)
+
+Built on §8.16's pattern (`review/2026-12-fable-profile-refresh.md` §6): take away or hold, a beat, then give; only the one thing that matters fades, everything else cuts; one sound per voice; skippable after 1 s; clues get no emphasis; something stays on screen afterwards. Common rules: one staged moment at a time (a second one waits until the first has finished, plus 1 s); during one, banners, notebook changes and new messages wait; Reduce motion shows the end state at once with the sound.
+
+**1. Her "reply" arrives (MSG_1048). Voice: people.**
+- Wherever the player is, everything else stops for 0.4 s (no banner, no typing, no notebook).
+- Then, in her thread: the three lines appear together, whole, no typing (as decided). Elsewhere on the phone: the banner slides in (the one movement) with the people's message sound, `Rachel` and her first line, and stays until tapped or swiped. Phone down: the desk phone lights and buzzes, its lock screen showing the same.
+- Nothing about the message itself is emphasised (its full stops, its closing).
+- Afterwards: her row in Chats unread with the new preview.
+
+**2. 12:30. Voice: Orbit.**
+- Everything stops for 0.4 s; then Orbit's banner fades in (the one fade) with `orbit-low`: `ORBIT · 12:30 AM` / `Rachel leaves Orbit in 10 minutes.` / `Her profile, her albums and your plans with her won't be available after that.` / `Say goodbye?`. It stays until tapped or swiped; tapping opens her thread. Phone down: the desk phone lights with the same on its lock screen.
+- Afterwards: `Leaving Orbit · 12:40 AM` stays as it is (no countdown).
+
+**3. 12:40. Voice: Orbit, but silent (no sound at all, as decided).**
+- Wherever the player is, input is held for up to 2 s (skippable after 1 s).
+- In her thread: 0.6 s still; the avatar cuts to the default silhouette; then her name fades to `Orbit User` (the one fade); the divider `Rachel left Orbit · Wed 12:40 AM` appears; the composer's placeholder becomes `Message...`. Every earlier message stays.
+- On her profile: what is still there cuts to `Unavailable` block by block, 0.35 s apart, then the picture cuts to the silhouette and the name fades to `Orbit User`.
+- Elsewhere on the phone: the banner `Rachel has left Orbit.`, staying until tapped or swiped; her row in Chats becomes `Orbit User` with the silhouette.
+- Phone down: the desk phone lights; on pick-up the lock screen shows `Rachel has left Orbit.`
+- Afterwards: `Orbit User` everywhere; `Leaving Orbit · 12:40 AM` is gone. Cards on the desk never change.
+
+**4. The player's first win. Voice: the player's own (pen).**
+- Trigger: the first time the player turns Auto-Coordinate off (`Turn off` in its sheet) or declines the moved plan with `Change your response`.
+- The switch cuts to off (or the plan's status to the new answer); 0.3 s still; Orbit's own lines appear as now (`Future changes will wait for you.` · `Plans already accepted stay accepted.`) with no Orbit sound.
+- Then the notebook (opening beside the phone if it was closed) takes the moment: the pen writes a third line under `who said yes`, `i turned it off` (or `i said no to saturday`), with the pen sound. This is the one change to the page for it.
+- Only the first time; turning it on and off again gets the switch and Orbit's lines only. Recorded for the end page (`I turned it off.`).

@@ -667,3 +667,16 @@ The coat is dropped from the room: §8.19 items 4 and 5 are withdrawn. Nothing a
 - **The overnight sheet has no fourth button:** it closes with Esc or a click outside, like the note and the notebook. No `Not now` (Keep talking's `Not now` and Dani's `not yet` are already in the game). `Go to sleep` again then asks `You haven't decided what to leave active.` as built.
 - **1b takes only the first column of the fake's answers** and the four typed cases; the other two columns wait for grey box round 3 with the message's other two versions.
 - **Count shares to Dani:** every time the player gives Dani a card or screenshot on Night 1 leaves a countable record in the save; the next report confirms it.
+
+### 8.26 Events follow the player's steps, not the clock (decided 2026-12-03, the author)
+
+From the author's playtest of the build: things arrived before the player had got there (her reply, `Rachel is leaving Orbit`), Dani answered a forward she had no context for, and after a check-in the player had no next step. The rule, for every night:
+
+1. **Every event waits for the step before it.** No clock fallback. Her fake reply comes only after the player has seen the plan's History and then opened her thread or profile, or messaged her (the 11:45 fallback in `night1-scenes.md` `N1_FIRST_FAKE` is withdrawn).
+2. **Nothing interrupts what the player is in the middle of** (a page being read, an exchange with Juno, a staged moment). An event that becomes due waits for the next pause.
+3. **Waiting can bring Juno, never news.** Phone-down check-ins only speak of what the player already knows: `her profile closes at 12:40` only after the refresh. No check-in reveals anything.
+4. **Only 12:30 and 12:40 keep their times**: they are the account's deadline, part of the story.
+5. **Characters know only what they've been told.** Dani's suggestions start with `have you heard from rachel today?`; forwarding Rachel's reply to her comes only after she knows Rachel didn't show up.
+6. **No dead ends.** If a check-in ends with Juno's main question unanswered, Juno sends `how was your day?` · `you never said` with `[she didn't show up · not tonight]` (existing lines, `juno-past-and-retention.md` §2.2 C).
+
+Changes now: the room's first buzz (`still awake?` as a real notification about 1.5 s after the room appears); the 11:52 Orbit notification `Rachel is leaving Orbit` is removed from Appendix B of `night1-layers.md`, and instead, the first time the player messages her after the fake reply, a tappable system line in her thread reads `Rachel is leaving Orbit.` · `You can still reach her until 12:40 AM.`

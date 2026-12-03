@@ -701,3 +701,12 @@ From the author's playtest: `it says saturday` is confusing to a player who does
 - **The lock screen shows the date under the time,** as a real phone does: `Tuesday, October 20` (and the right date on every later night and morning).
 - **Juno adds one line:** `it says saturday` · `not tonight` · `did you two move it?`
 - **Not changed:** today's time dividers in threads stay a bare time (`11:31 PM`), as a real app shows the current day; older days keep their weekday.
+
+### 8.29 Dani's thread, cleaned up (decided 2026-12-03, the author; changes §8.27)
+
+From the author's playtest: Dani's thread jumped between topics (the game night move test interleaved with Rachel), the reply appeared as an attachment without the player forwarding it, and `screenshot everything` pointed at a mechanic that isn't built.
+- **Three parts only, and a part always finishes before another starts.**
+  1. Always: through `come to game night friday` · `you shouldn't be alone in your room all week` and the invite. Accept → `good`, and the part ends. Decline → `fair` · `next week then`.
+  2. After the hidden contact was opened: the email lines, as before.
+  3. **Only after the player forwards Rachel's reply themselves** (the Forward menu, or dragging its card onto Dani's input); never attached automatically. Held until part 1 is done, as §8.27; `📎 rachel answered` → `she sent you this??` → `yeah, just now` → `ok` · `tell me if she says anything else`.
+- **Turned off for now (code kept):** the game night move test of `night1-layers.md` §10.5 (`can you move it to 10 tho`, `i'm at the studio till 9:30`, `i made it. you do the admin`, `did you move it yet?`, `doing it now`, Dani's 10:30 move), until it has clear guidance; and §8.27's part 4 (`she's leaving orbit` → `screenshot everything` · `before it's gone`) until the last ten minutes are built.

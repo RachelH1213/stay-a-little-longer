@@ -313,7 +313,7 @@ In Messages (`2026-11-fable-scenes.md` 8.2, **draft**): with a denial, `i know` 
 - **Two axes, no named endings.** What the player does with Orbit (keep / Juno off / delete, with its 48-hour grace period), and what they said to Rachel (or didn't).
 - **Cut:** `Her Data` and `Make It Visible` (and the truth flags that gated them); the new account; the new Juno that recognises the player; `CROSS-ACCOUNT PROFILE MATCH`; `After Orbit` as a named ending.
 - **Not decided:** whether the new Juno survives as a 30-second coda (`Three months later`, a welcome screen, its two lines).
-- **Saturday:** after the last choice, whatever it was: `Saturday, October 24` / `8:40 PM`; the room at dusk, the coat still draped where it has been all three nights (§8.19); the phone dark on the desk. Three choices, quiet like the room's other text: `Take the phone` · `Leave it on the desk` · `Stay in`. Then nobody on screen, the door (or not), five seconds, and one last Orbit record in white on black (**draft**, by state), then the credits. The meeting is never shown. Lines for take and leave: `2026-11-fable-scenes.md` 8.7; `Stay in` and its record are to be written.
+- **Saturday:** after the last choice, whatever it was: `Saturday, October 24` / `8:40 PM`; the room at dusk; the phone dark on the desk (no coat: §8.22). Three choices, quiet like the room's other text: `Take the phone` · `Leave it on the desk` · `Stay in`. Then nobody on screen, the door (or not), five seconds, and one last Orbit record in white on black (**draft**, by state), then the credits. The meeting is never shown. Lines for take and leave: `2026-11-fable-scenes.md` 8.7; `Stay in` and its record are to be written.
 - The final gestures of story bible §6 (face down, switch off) fold into these three.
 - A player who declined the change on Night 1 (`Change your response`) never had the plan restored: the last record reads `Plan declined · Not delivered`, not `Plan started`.
 
@@ -640,3 +640,10 @@ Where older documents (`story-bible.md`, `night1-scenes.md`, `evidence-matrix.md
 ### 8.21 Order after batch 1 (decided 2026-12-03, the author)
 
 Batch 1 is built (`36f6b75`). The four staged moments of §8.17 turned out not to be built yet (only §8.16's refresh is). New order, replacing §8.19 item 8: (1) grey box 1a (in progress) → (2) the end page, with §8.20's Night 1 changes; Night 2's end uses the same page → (3) grey box 1b → (4) the room shows the story time at the bottom left while the phone is down, as the café does (batch 1's waiting gave no sign time was passing), then the four staged moments → (5) Dani's email, the last ten minutes, charging.
+
+### 8.22 No coat in the room (decided 2026-12-03, the author)
+
+The coat is dropped from the room: §8.19 items 4 and 5 are withdrawn. Nothing about clothes is drawn, on any night.
+- **Kept:** the two lines. In the café `grey coat, by the window` (they have never met, so the player says how to be recognised; the colour no longer has to match any art), and on Night 3 Rachel's `what are you gonna wear this time`. They work as words alone.
+- **Saturday:** after `Take the phone` or `Leave it on the desk`, the door, then the empty room for five seconds (taken: no phone on the desk). After `Stay in`, no door, five seconds. Then the last record, as §5 says.
+- No coat layer to draw; one less thing for the art list.

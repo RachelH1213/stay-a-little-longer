@@ -803,3 +803,9 @@ From the author's playtests: each thread must speak from what the player already
 - **If the player never writes to her after the History,** the reply still arrives at `Go to sleep`, on the desk phone, unopened (§8.34 item 1). Dani then never opens, and the night ends at 12:40 without the email.
 - **The banner when elsewhere:** if her reply arrives while the player is on another screen (only possible if they left her thread within those seconds), the banner folds into Rachel's unread dot as soon as they act or leave that screen; it never sits over a thread.
 - **The email only uses what was read** (§8.36).
+
+### 8.38 Showing Juno her message; the power bank comes out of the bag (decided 2026-12-03, the author)
+
+- **The player shows Juno her message themselves.** After `she wrote back` · `want me to look at it?`, the suggestions are `📎 her message` and `not now`. The first sends a screenshot of her reply into Juno's thread as the player's image bubble (as giving the card does, §8.31); only then Juno says `ok. i have it` · `what do you want to know?`. The plain `yes` goes. Dragging her card in works the same at any time.
+- **The power bank starts in the bag (changes §8.20's "on the desk from the start"; it is still the player's own, only for charging).** The bag on the desk is the player's tote (Rachel's gift in March, used every day). Opening it the first time takes out both things inside, in one beat: Rachel's note (read as now) and the player's power bank, which then sits on the desk left of the phone, ready to plug in. Before that, no power bank is drawn and nothing can be plugged in.
+- **The player is told where it is:** the notebook's opening lines become `Waited at Halfway Café. She never came.` / `Phone at 20%. My charger's at the studio. The power bank's in my bag.` (draft). If the phone dies before the bag was opened, the room's line reads `Your power bank is in the bag.` (draft) instead of `Connect the power bank`.

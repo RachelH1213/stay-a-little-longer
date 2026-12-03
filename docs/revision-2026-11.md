@@ -660,3 +660,10 @@ The coat is dropped from the room: §8.19 items 4 and 5 are withdrawn. Nothing a
 - **Not built until playtests ask for it.** Sending images from Messages is not built, so nobody can be counted sending one. Count instead: on Night 1, how many give a card or screenshot to Dani (already recorded); in playtests, who tries to drag a card into Messages or asks whether they can send it to her.
 - **Judge's photo to Rachel waits with it** (§8.19 item 6 uses the same feature). Until then, what the player keeps in the last ten minutes has one payoff only: it stays on the desk.
 - **The note can't be photographed or sent.** It is the one thing between them that never passed through Orbit or a phone. A player who wants to tell her types it in their own words.
+
+### 8.25 Order and two fixes (decided 2026-12-03; `review/2026-12-fable-decisions-12-03.md` §4)
+
+- **Order (replaces §8.21 and §8.23's last sentence):** the round in progress (the room clock and the four staged moments) is finished, not interrupted; then the end page round with §8.20's Night 1 changes; then grey box 1b; then Dani's email, the last ten minutes, charging; then grey box rounds 2 and 3. Had the moments not started, they would have come after 1b.
+- **The overnight sheet has no fourth button:** it closes with Esc or a click outside, like the note and the notebook. No `Not now` (Keep talking's `Not now` and Dani's `not yet` are already in the game). `Go to sleep` again then asks `You haven't decided what to leave active.` as built.
+- **1b takes only the first column of the fake's answers** and the four typed cases; the other two columns wait for grey box round 3 with the message's other two versions.
+- **Count shares to Dani:** every time the player gives Dani a card or screenshot on Night 1 leaves a countable record in the save; the next report confirms it.

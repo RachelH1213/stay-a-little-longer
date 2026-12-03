@@ -739,3 +739,12 @@ From the author's playtest: the night ended because Juno said so, after the play
 From the author's playtest:
 - **Giving Juno the card (screenshot) of her reply counts the same as tapping `yes` to `want me to look at it?`:** Juno answers `ok. i have it` and the line goes on as it does after `yes`. `it's a screenshot. i can't see where it came from` · `forward me the message?` is withdrawn (it read as Juno failing to read it; `night1-scenes.md`'s "a screenshot is a picture, not the message" no longer holds for Juno). Other screenshots keep `what do you want me to look at in this?`. Dani already takes the card (§8.29).
 - **Suggested replies take as little room as they need,** in every thread: the chips sit side by side and wrap (at most two rows), compact, directly above the input, with no empty space below them; the `Suggested replies` label goes, leaving only Orbit's small ring at the start of the row. The thread above uses the rest of the screen.
+
+### 8.32 What Juno is asked about her reply follows what the player knows (decided 2026-12-03, the author)
+
+From the author's playtest: after `ok. i have it` · `what do you want to know?`, the suggestions ignored what the player had already found (her profile: leaving Orbit, `Last active · 5:12 PM`). The suggestions there now come from what the player knows, at most three, in this order:
+1. Profile refreshed: `she was last active at 5:12. how did she send this?` (draft wording of the existing connection, `night1-scenes.md` line 130) → Juno's existing fixed answer `last active is when she last had the app open` · `a message can go out without that`.
+2. Knows she is leaving: `did you know she was leaving orbit?` (existing) → `it's been on her profile since monday` · `i didn't think it was mine to tell`.
+3. Always: `did she actually send this?` (existing line).
+4. If there is still room: `she wanted to show me something` (existing).
+The player says the contradiction; Juno only answers it, narrowly.

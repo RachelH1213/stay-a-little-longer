@@ -557,7 +557,7 @@ Built on §8.16's pattern (`review/2026-12-fable-profile-refresh.md` §6): take 
 - Afterwards: her row in Chats unread with the new preview.
 
 **2. 12:30. Voice: Orbit.**
-- Everything stops for 0.4 s; then Orbit's banner fades in (the one fade) with `orbit-low`: `ORBIT · 12:30 AM` / `Rachel leaves Orbit in 10 minutes.` / `Her profile, her albums and your plans with her won't be available after that.` / `Say goodbye?`. It stays until tapped or swiped; tapping opens her thread. Phone down: the desk phone lights with the same on its lock screen.
+- Everything stops for 0.4 s; then Orbit's banner fades in (the one fade) with `orbit-low`: `ORBIT · 12:30 AM` / `Rachel leaves Orbit in 10 minutes.` / `Her profile and her albums won't be available after that.` / `Say goodbye?`. It stays until tapped or swiped; tapping opens her thread. Phone down: the desk phone lights with the same on its lock screen.
 - Afterwards: `Leaving Orbit · 12:40 AM` stays as it is (no countdown).
 
 **3. 12:40. Voice: Orbit, but silent (no sound at all, as decided).**

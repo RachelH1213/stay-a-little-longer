@@ -780,3 +780,26 @@ From the author's playtest: her reply arrived at 12:02 while the player was tell
 - Both orders then hold: reply first, and the email has a reason (`a message came from your account tonight. was it you?` is offered first in the draft); email first, and her reply comes right after, saying nothing about the email the player just sent. The player can notice that for themselves; nothing points it out.
 - **Only what the player has read goes in the email** (added the same day, from the next screenshot): `a message came from your account tonight. was it you?` is offered only if the player has opened her reply in her thread (or as a card), not merely because it arrived; a banner seen in passing doesn't count. If her reply arrived but is unread when the draft opens, the draft doesn't mention it.
 - **The replies row never covers the thread** (bug in the same screenshot): Dani's `sent. i'll tell you if she answers` was cut off under the `thank you` chip. The thread's last bubble must sit fully above the replies, also while a bubble is still growing.
+
+### 8.37 Night 1's order, and why her reply comes when it does (decided 2026-12-03, the author; changes §8.26 item 1, §8.33 item 1, §8.36)
+
+From the author's playtests: each thread must speak from what the player already knows, and each person only after they have the context. The night runs in this order; every step has something that points to the next (Juno's line, a notebook question, Orbit's ring on a row).
+
+| # | Where | The player | Learns | Points on |
+|---|---|---|---|---|
+| 1 | room | the phone buzzes; picks it up | — | Juno's `still awake?` |
+| 2 | Juno | says someone didn't show; Juno checks the plan | it says Saturday | `the plan has a history` · `i'd start there` |
+| 3 | plan → History | opens the two `You accepted` | she moved it at 5:12; Orbit accepted for them; her note asks for an email they can't see | notebook `does she know i never saw it?` (draft); Orbit's ring on Rachel's row |
+| 4 | Rachel's thread | sends `i never saw your note` or `i didn't say yes. orbit did` (drafts; before the History her suggestions stay `are you okay?` · `i waited for you`) | — | her reply, a few seconds later, in this thread |
+| 5 | Rachel's thread | reads it | it doesn't sound like her and ignores what they just said | notebook `who wrote that` and `she wanted an email. who else has it?`; Orbit's ring on Dani's row |
+| 6 | Rachel's thread (optional) | answers it | `Rachel is leaving Orbit` (§8.26) → profile refresh: last active 5:12 | — |
+| 7 | Dani | part 1 with the context: `have you heard from rachel today?` → `no? why` → `she moved our plan and i never saw it` (draft; replaces `she didn't show up tonight` once the History is seen) → `wait you were finally meeting??` · `that's not like her` → `yeah, first time` → the invite | — | part 2 follows |
+| 8 | Dani | `her email is hidden on orbit` → writes the email with Dani → sent | answered her note | `Go to sleep` |
+| 9 | Dani (optional) | forwards her reply | `she sent you this??` | — |
+| 10 | room | sleeps, or waits for 12:30 / 12:40 | — | the last scene, the end page |
+
+- **Dani opens at step 5, not at the History** (changes §8.33 item 1): before the player has read her reply, Dani's thread has only its old messages and no suggestion. Reading the reply is the reason to go around Orbit.
+- **Why her reply comes, and when (changes §8.26 item 1):** it is Orbit's Continuity answering as Rachel. Orbit sees the player open the plan's History (they have found out it accepted for them) and then write to Rachel's inactive account; to keep them from drifting away it answers for her. So it comes only after the History and a message to her, **about 3 seconds** after that message, in her thread, whole, with no typing indicator. No waiting. Messages to her before the History get no answer (Orbit had no reason yet). Continuity reads only the chat, never Plans: so it apologises for `tonight`, closes February from the Sunday chat, and never answers what the player just wrote about the note or Orbit. Nothing points this out.
+- **If the player never writes to her after the History,** the reply still arrives at `Go to sleep`, on the desk phone, unopened (§8.34 item 1). Dani then never opens, and the night ends at 12:40 without the email.
+- **The banner when elsewhere:** if her reply arrives while the player is on another screen (only possible if they left her thread within those seconds), the banner folds into Rachel's unread dot as soon as they act or leave that screen; it never sits over a thread.
+- **The email only uses what was read** (§8.36).

@@ -748,3 +748,11 @@ From the author's playtest: after `ok. i have it` · `what do you want to know?`
 3. Always: `did she actually send this?` (existing line).
 4. If there is still room: `she wanted to show me something` (existing).
 The player says the contradiction; Juno only answers it, narrowly.
+
+### 8.33 No dead ends after the History (decided 2026-12-03, the author)
+
+From the author's playtest at 12:15: no thread offered anything, Juno answered a typed question with `mm` and then off the point, Dani had nothing after a declined invite, and after putting the phone down and picking it up the lock screen didn't open (battery 1%).
+1. **The note's hidden contact leads by itself.** Once the History (with Rachel's note) has been seen, the player knows her note asked for an email that they can't see: `knows_email_hidden` is set then, not only on tapping `[hidden]`; the notebook adds `she wanted an email. who else has it?`; Dani's part 2 opens. `[hidden]` still reads as tappable (it shows the request, as now).
+2. **Typed questions about her reply get the fixed answers.** Any wording that connects her leaving, a deleted or closing account, or `Last active` with the reply (e.g. `why could she reply after she deleted her account`) gets the fixed answer of §8.32 (`last active is when she last had the app open` · `a message can go out without that`). A model line never answers a direct question with a filler alone (`mm`, `ok`, `?`); it answers or uses the step's fallback.
+3. **The phone always comes back.** Picking the phone up again always opens the lock screen to a tap; if the battery is at 0, the screen says so with `Connect the power bank`, never a silent lock screen.
+4. **The battery lasts the night.** A straight playthrough that includes the first win and the email reaches 12:40 with about 5% left, without charging. Tune the costs, not the 20% start.

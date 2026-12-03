@@ -636,3 +636,7 @@ Where older documents (`story-bible.md`, `night1-scenes.md`, `evidence-matrix.md
 - Nights 2 and 3: the power bank stays on the desk as Night 1 left it; nobody mentions it.
 - The end page's `Her power bank is empty now.` becomes `The power bank is empty now.`
 - To change in Unity: the note, the power bank on the desk from the start, the restart line, Juno's old exchange, the end page line.
+
+### 8.21 Order after batch 1 (decided 2026-12-03, the author)
+
+Batch 1 is built (`36f6b75`). The four staged moments of §8.17 turned out not to be built yet (only §8.16's refresh is). New order, replacing §8.19 item 8: (1) grey box 1a (in progress) → (2) the end page, with §8.20's Night 1 changes; Night 2's end uses the same page → (3) grey box 1b → (4) the room shows the story time at the bottom left while the phone is down, as the café does (batch 1's waiting gave no sign time was passing), then the four staged moments → (5) Dani's email, the last ten minutes, charging.

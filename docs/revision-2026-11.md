@@ -772,3 +772,9 @@ From the author's playtest: after `so who wrote it?` → `it came through her ac
 - Juno: `it came through her account` · `you were going to tell her something tonight, weren't you?` · `you can type it. i won't send it anywhere` (kept: it is literally true, and Night 2's `i didn't send it to anyone` echoes it). The turn away from `who wrote it?` should feel like care; only looking back does the player see it dodged.
 - Options: `i practiced what to say the whole train ride` · `i'd rather not say`; typing stays open. The distinctive word stays `practice`.
 - Night 2's leaked line and the export row (`data-export.md`) use the same new words; if the player typed their own, Night 2 uses what they typed.
+
+### 8.36 Her reply never lands inside the email exchange (decided 2026-12-03, the author)
+
+From the author's playtest: her reply arrived at 12:02 while the player was telling Dani about the hidden email, just before the draft opened; writing to Rachel while "Rachel" had just answered made no sense.
+- Dani's whole part 2 is one exchange, from `her email is hidden on orbit` to `sent. i'll tell you if she answers`. Nothing arrives inside it (her reply, Orbit's notices, Juno's check-ins); they wait for the next pause after `sent`.
+- Both orders then hold: reply first, and the email has a reason (`a message came from your account tonight. was it you?` is offered first in the draft); email first, and her reply comes right after, saying nothing about the email the player just sent. The player can notice that for themselves; nothing points it out.

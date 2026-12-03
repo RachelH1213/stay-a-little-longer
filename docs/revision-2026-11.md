@@ -765,3 +765,10 @@ Read through as one night, five places did not hold. Fixed here; nothing else in
 3. **Typed questions about a deleted or closing account get an answer about that** (§8.33 item 2 is narrowed): wording about Last active or 5:12 → `last active is when she last had the app open` · `a message can go out without that`; wording about her deleting, leaving or closing her account → `her account is open until 12:40` · `messages can still go out from it` (drafts). Both are true and narrow.
 4. **The email's line `your profile says you're leaving at 12:40` is offered only before 12:40.**
 5. **A draft left unsent at sleep:** if the night ends after 12:40 with the email draft open, the draft is discarded, and in the last scene Dani's last line is `ok. what do you want to say`; Orbit replies `let's do it tomorrow.` (draft). Giving Juno the card of her reply works at any time, not only after `want me to look at it?` (§8.31); Juno then skips `she wrote back` and goes to `ok. i have it`.
+
+### 8.35 The held-back line reads as a question, not a jump (decided 2026-12-03, the author; changes §2.3)
+
+From the author's playtest: after `so who wrote it?` → `it came through her account`, Juno's `what were you going to say to her? tonight, i mean` read as a non sequitur, and `i practiced what to say on the train` read as a fragment.
+- Juno: `it came through her account` · `you were going to tell her something tonight, weren't you?` · `you can type it. i won't send it anywhere` (kept: it is literally true, and Night 2's `i didn't send it to anyone` echoes it). The turn away from `who wrote it?` should feel like care; only looking back does the player see it dodged.
+- Options: `i practiced what to say the whole train ride` · `i'd rather not say`; typing stays open. The distinctive word stays `practice`.
+- Night 2's leaked line and the export row (`data-export.md`) use the same new words; if the player typed their own, Night 2 uses what they typed.

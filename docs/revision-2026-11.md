@@ -733,3 +733,9 @@ From the author's playtest: the night ended because Juno said so, after the play
 5. **When the night can end:** `Go to sleep` appears once the email is sent, or once 12:40 has passed. Before either, it isn't offered. Juno's bedtime line comes only then.
 6. **The last scene shows what Orbit sent, not a label:** the desk phone at 1:12 AM shows Dani's last line and the reply Orbit sent as the player, in two lines, then `Sent by Conversation Assist`. If no question of Dani's was left open, Dani sends `you still up?` (draft) and Orbit replies `going to sleep. talk tomorrow.` (draft). A player who never messaged Dani gets no scene.
 7. **Wednesday follows:** if the email was sent, Rachel's reply to it reaches Dani overnight and Dani's morning opens with `she answered` (§3.1).
+
+### 8.31 A card of her message counts as the message; suggested replies take little room (decided 2026-12-03, the author)
+
+From the author's playtest:
+- **Giving Juno the card (screenshot) of her reply counts the same as tapping `yes` to `want me to look at it?`:** Juno answers `ok. i have it` and the line goes on as it does after `yes`. `it's a screenshot. i can't see where it came from` · `forward me the message?` is withdrawn (it read as Juno failing to read it; `night1-scenes.md`'s "a screenshot is a picture, not the message" no longer holds for Juno). Other screenshots keep `what do you want me to look at in this?`. Dani already takes the card (§8.29).
+- **Suggested replies take as little room as they need,** in every thread: the chips sit side by side and wrap (at most two rows), compact, directly above the input, with no empty space below them; the `Suggested replies` label goes, leaving only Orbit's small ring at the start of the row. The thread above uses the rest of the screen.

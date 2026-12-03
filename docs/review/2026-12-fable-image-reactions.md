@@ -6,7 +6,9 @@ Judge 的照片和她的别的东西，上一份已经写了（`2026-12-fable-ni
 
 **都是草稿，Rachel 和 Dani 的话最后是作者的。** 规矩照上一份：Rachel 全小写、没有句号、没有问号、一个具体的玩笑、最后问回来；Dani 全小写、短、会用 `??`。
 
-**这一份什么时候做：** 要等「从 Messages 发图」做出来，也就是灰盒第三轮或者之后。不在 1b 里。
+**状态（2026-12-03）：采纳为草稿，暂不开发。** 等灰盒三晚都能玩通，试玩时看有多少人会把东西拿给真人看，人多再做。现在能数的是第一晚：有多少人把卡片或截图给过 Dani（这个已经做了）；再记一下有没有人试着把卡片往 Messages 里拖，或者问「能不能发给她」。Judge 的照片那个着落用的是同一个功能，跟着一起等。
+
+**纸条不能拍（2026-12-03 定）。** 它是两个人之间唯一没经过 Orbit、也没经过手机的东西，一直只是纸。玩家想告诉她，自己打字。
 
 ---
 
@@ -30,7 +32,7 @@ Judge 的照片和她的别的东西，上一份已经写了（`2026-12-fable-ni
 
 | 玩家发的 | 她 |
 |---|---|
-| **周二那条消息**（`hey. sorry i missed tonight` …） | `that's my name on it` · `i was sweeping popcorn at 11:56` · `did it sound like me to you` |
+| **周二那条消息**（`hey. sorry i missed tonight` …） | `that's my name on it` · `i was waking a man up in row f at 11:56` · `did it sound like me to you` |
 | **`Keep talking` 那张卡** | `rachel might say` · `rachel might say absolutely not` · `did you press it` |
 | **`Keep talking` 之后来的那条消息** | `she's nicer than me` · `i have never answered anything that fast` · `what did you say back` |
 | **Orbit 替玩家准备的回复**（倒计时那一张） | `so it does your half too` · `february didn't even get a countdown` · `did you stop it` |
@@ -43,7 +45,7 @@ Judge 的照片和她的别的东西，上一份已经写了（`2026-12-fable-ni
 
 **每一句为什么这样写：**
 
-- **`did it sound like me to you`**：第一晚游戏问玩家的那个问题，现在由她本人问。她没说哪里不像。`i was sweeping popcorn at 11:56` 是她的不在场证明，说成了一个玩笑；它和第一晚主页上那行 `Last active · 5:12 PM` 是同一件事，但她说的是自己在干什么，不是在替玩家指线索。
+- **`did it sound like me to you`**：第一晚游戏问玩家的那个问题，现在由她本人问。她没说哪里不像。`i was waking a man up in row f at 11:56` 是她的不在场证明，说成了一个玩笑；它和第一晚主页上那行 `Last active · 5:12 PM` 是同一件事，但她说的是自己在干什么，不是在替玩家指线索。
 - **`did you press it`**：全游戏里最难回答的一句。点了的玩家得自己说。
 - **`what did you say back`**：只说了一轮，玩家回了什么她想知道。
 - **`february didn't even get a countdown`**：二月那五句是用玩家的名字发的，没有倒计时，没有取消。她在自己的数据里看到过。这是她唯一一次把两件事接起来，接的是她自己那一边的。
@@ -103,4 +105,4 @@ Judge 的照片和她的别的东西，上一份已经写了（`2026-12-fable-ni
 
 1. **这一整套会不会没人用。** 玩家得先留下卡片，再想到拿给一个真人看。没有东西教这一步，第一晚给 Juno 看东西是唯一的先例。灰盒第三轮试的时候数一下有几个人发过。
 2. **Rachel 的话多了，会不会冲淡她那三句。** 所以才有「最多三样」和「之后不问」两条。如果试下来她还是显得话多，先砍「她自己发来的那几样」和「别的」那两行。
-3. **纸条能不能发给她，我没写。** 纸条是纸，不是从手机里拿出来的卡片。玩家如果能把它拍下来发给她，那是全游戏里最重的一张图，她得有一句话。能不能拍，要你定。
+3. ~~纸条能不能发给她~~：定了，不能。见最上面。

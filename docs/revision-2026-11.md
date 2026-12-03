@@ -410,7 +410,7 @@ From the playtest with classmates and Ernesto Klar, and `review/2026-11-fable-pl
   - Reduce motion: the cross-fades become cuts, the steam is still. The café's sound as before.
 
   - **Recorded:** each café message and its time (`cafe_sent`), and when the phone was first picked up (`cafe_first_open`). Never a message the player didn't send.
-  - **The room's first two Night Log lines** become `Waited at Halfway Café. She never came.` and `Phone at 20%. My cable's at the studio.` The notebook isn't open the first time the phone is picked up; it opens itself the first time a new line is written to it that night (`desk-cards-notebook.md` 6.2, changed 2026-11-30).
+  - **The room's first two Night Log lines** become `Waited at Halfway Café. She never came.` and `Phone at 20%. My charger's at the studio.` (charger, not cable: §8.20) The notebook isn't open the first time the phone is picked up; it opens itself the first time a new line is written to it that night (`desk-cards-notebook.md` 6.2, changed 2026-11-30).
   - **Saving:** quitting during the café starts it again from the top on Continue; once the room appears, Continue goes to the room. Esc opens the pause menu as in the room.
   - Reduce motion: every fade is a cut. Sound, if any: rain and a quiet café, the phone's buzz when it lights.
   - Not in it: the barista's line, the subway.
@@ -617,11 +617,22 @@ The power bank's one job is the charging mechanic (§8.15, `2026-12-fable-batter
    i meant to say this in the chat but i chickened out
    you said you'd notice if i left
    me too
-   judge says hi btw. does your window still not close
+   anyway your address looks like a real building
+   is it nice in there
    ```
+
+   No full stop anywhere (her own words never have one: clue 3); nothing in the room named (a named window or object becomes a false lead); the last line follows her March 3 `do you live in a building or a concept`. Draft; the author writes it.
 3. **Night 2:** no cable from Rachel, no knock in the day's transition, Dani's morning loses `also she gave me a thing for you` · `i'll drop it off`. The player's own cable is back from the studio (68%).
 4. **Night 3:** Rachel's message is `saturday` · `9 at halfway` · `what are you gonna wear this time`.
 5. **Saturday:** the desk shows only whether the coat is there.
 6. **Also changes:** Juno's March 12 exchange (`juno-past-and-retention.md` 1.7, `rachel mailed me a power bank`) becomes about her package (`rachel mailed me something` …, to rewrite); the art list's `the blue power bank` becomes the player's own, drawn on the desk from the start. The export's `External power connected` stays (it is the mechanic).
 
 Where older documents (`story-bible.md`, `night1-scenes.md`, `evidence-matrix.md`, `art-direction.md`, the grey box and its reply) still call it Rachel's, this section wins.
+
+**Checked 2026-12-03** (`review/2026-12-fable-check-8-19-8-20.md`, adopted):
+- The Night Log reads `My charger's at the studio.`: the power bank comes with its own cable, so what's missing is the wall charger.
+- Juno's March 12 exchange no longer mentions Rachel's package: the player opens with `my phone died on the train again`; Juno's three lines after it stay (`your phone does die a lot` · `11 times last month` …). Already built in Unity; change it there.
+- Nothing leads the player to the tote bag now. Don't add a pointer; count at the next test how many open it. It stays on the desk all three nights.
+- Nights 2 and 3: the power bank stays on the desk as Night 1 left it; nobody mentions it.
+- The end page's `Her power bank is empty now.` becomes `The power bank is empty now.`
+- To change in Unity: the note, the power bank on the desk from the start, the restart line, Juno's old exchange, the end page line.

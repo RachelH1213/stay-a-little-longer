@@ -49,7 +49,7 @@ This is the only place the title appears in the game. Juno never says it. Replac
 
 ### 1.4 Small facts (the review's L1–L6, L11)
 
-- **The power bank's address (L1):** in March Rachel asked for an address; the player shared it with Orbit's one-day address share. The thread keeps only `You shared an address with Rachel · Expired`. The parcel had no return address. The player has never had hers.
+- **Her package's address (L1; it held her note, §8.20):** in March Rachel asked for an address; the player shared it with Orbit's one-day address share. The thread keeps only `You shared an address with Rachel · Expired`. The parcel had no return address. The player has never had hers.
 - **Game night (L2):** a party game joined with a room code, posted in an Orbit group. No server outside Orbit. Dani's history: `same code?` · `new code. it's in the group`.
 - **Dani's email for Rachel (L3):** Rachel once paid Dani her share of a game pack; the payment receipt has her email. Replaces "game night at Rachel's old place".
 - **Sunday (L5):** the player answered: `yeah` · `see you there` (11:05 PM).
@@ -304,7 +304,7 @@ If the player cancels: `ok`. If they confirm: nothing.
 
 ### 4.5 Rachel's answer
 
-In Messages (`2026-11-fable-scenes.md` 8.2, **draft**): with a denial, `i know` · `i knew when i saw the file` · `i wanted you to say it anyway` · `would you have though`; without one, `ok` · `i read that four times` · `i still can't tell which parts of this year were you` · `is that a terrible thing to say`. Then for both: `saturday` · `9` · `bring the power bank` · `i want to see if you ever charged it` · `what are you gonna wear this time`. A player who sent nothing gets nothing.
+In Messages (`2026-11-fable-scenes.md` 8.2, **draft**): with a denial, `i know` · `i knew when i saw the file` · `i wanted you to say it anyway` · `would you have though`; without one, `ok` · `i read that four times` · `i still can't tell which parts of this year were you` · `is that a terrible thing to say`. Then for both: `saturday` · `9 at halfway` · `what are you gonna wear this time` (revised 2026-12-03, §8.20: no power bank). A player who sent nothing gets nothing.
 
 ---
 
@@ -605,3 +605,23 @@ Built on §8.16's pattern (`review/2026-12-fable-profile-refresh.md` §6): take 
 7. **Smaller fixes:** Activity reads `Auto-Coordinate handled 1 plan update for you.`; a player whose phone died on Night 1 has no morning (Dani's words wait on the evening lock screen); Night 3 starts 11:20 PM; a player who asked for deletion sees one Orbit page on Night 3 (`Your account closes …` · `Your data ›` · `Keep my account`); the old account speaking to Dani after deletion is not staged, only the export's sentence; count from Night 1 how many suggested replies were shown.
 8. **Build order (replaces §8.18 item 12):** (1) §8.18 batch 1 → (2) the end page → (3) grey box 1a: Wednesday, from Night 1's sleep to the `Thursday, October 22` date card → (4) grey box 1b: Night 3, Saturday, credits → (5) Dani's email, the last ten minutes, charging. Rounds 2 and 3 of the grey box (countdowns, pairing, the notebook over three nights; then what differs per player) follow. While 1b isn't built, the game returns to the title at the Thursday date card.
 9. **After round 1, test with fresh players** on the grey box's five questions, plus: "on the last night, did you know you could turn Juno off or delete your account?"
+
+### 8.20 The power bank is only for charging (decided 2026-12-03, the author)
+
+The power bank's one job is the charging mechanic (§8.15, `2026-12-fable-battery.md`). It has no story.
+
+1. **It is the player's own,** on the desk from the start, left of the phone, visible and clickable (`Power bank`); not in the tote bag, not from Rachel, no colour or history anyone mentions. Plug it in, the phone charges; that's all. A dead phone's restart reads `Connect the power bank`.
+2. **The tote bag is still Rachel's March package and holds only her note.** The note stays the room's one clue (E02b, `you said you'd notice if i left`) but loses its power-bank lines. Draft (the author writes Rachel's words):
+
+   ```text
+   i meant to say this in the chat but i chickened out
+   you said you'd notice if i left
+   me too
+   judge says hi btw. does your window still not close
+   ```
+3. **Night 2:** no cable from Rachel, no knock in the day's transition, Dani's morning loses `also she gave me a thing for you` · `i'll drop it off`. The player's own cable is back from the studio (68%).
+4. **Night 3:** Rachel's message is `saturday` · `9 at halfway` · `what are you gonna wear this time`.
+5. **Saturday:** the desk shows only whether the coat is there.
+6. **Also changes:** Juno's March 12 exchange (`juno-past-and-retention.md` 1.7, `rachel mailed me a power bank`) becomes about her package (`rachel mailed me something` …, to rewrite); the art list's `the blue power bank` becomes the player's own, drawn on the desk from the start. The export's `External power connected` stays (it is the mechanic).
+
+Where older documents (`story-bible.md`, `night1-scenes.md`, `evidence-matrix.md`, `art-direction.md`, the grey box and its reply) still call it Rachel's, this section wins.

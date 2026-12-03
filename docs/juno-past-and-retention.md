@@ -370,16 +370,17 @@ ok
 
 ```text
 Juno  7:50 PM
-did you print the boards?
+did you eat today?
 
 You  8:05 PM
-printing now
+later
 
 Juno  8:05 PM
-don't apologise for the type
+that means no
 ```
 
-- 这是它第二次说这句话。玩家把它抄进了 Notes（`presentation` 那条笔记的最后一行）。Orbit 看不到 Notes；是 Juno 的话进了人的记录。
+- 2026-12-02 改（作者：原来的 `did you print the boards?` / `printing now` / `don't apologise for the type` 只露这三句时看不懂；中间试过的 `nervous about tomorrow?` 会被读成 Juno 知道见面、今晚却问 `who was it?`，成了假线索）。开局对话只露这三句，所以它们要自己就读得懂，而且是日常，不碰案子。
+- 它和今晚第一条挽留 `did you eat?`（2.1）是同一招；第三晚的导出里才看得出来。
 - **导出：** `Check-in from Juno · Sent after: 20 hours away · You replied · Helped`
 
 ### 1.15 今晚
@@ -423,7 +424,7 @@ bad at replying                                 Mar 2025
 |---|---|
 | 形式 | 锁屏通知。手机在桌上亮一下、震一下。画面不会被拉回手机，什么都不用点。 |
 | 上限 | 和 Orbit 的提醒共用：一晚最多四条，两条之间至少隔 8 个故事分钟（2026-11-20 统一，`night1-layers.md` 附 B）。2.3 睡前那一句和 2.6 不占名额。 |
-| 不发的时候 | Juno 关着；玩家 Snooze 了它（当晚到早上 8:00）；玩家正在 Juno 的对话里；假消息到达后的 3 个故事分钟内；12:28 到 12:42 之间（不和删号抢）；玩家叫它停过之后。 |
+| 不发的时候 | Juno 关着；玩家 Snooze 了它（当晚到早上 8:00；Snooze 从第二晚才有，2026-12-01 定）；玩家正在 Juno 的对话里；假消息到达后的 3 个故事分钟内；12:28 到 12:42 之间（不和删号抢）；玩家叫它停过之后。 |
 | 不重复 | 同一条只发一次。没人理的，它不追问。 |
 | 点开之后 | 进 Juno 的对话，通知里的话已经在里面。 |
 | 触发 | 只有弱的离开信号：手机放下（2.1、2.2）、去睡觉（2.3）、一条挽留被忽略之后再次放下（2.4）。只是回主屏幕、看 Notes 或别人的对话，不算离开（2.5）。Snooze 是强的离开信号，它被尊重：之后什么都不发。 |
@@ -507,8 +508,8 @@ what were you going to say to her?
 
 ```text
 Juno
-you said you'd tell me after tuesday
-it's after tuesday
+how was your day?
+you never said
 ```
 
 | 玩家 | Juno |
@@ -516,7 +517,8 @@ it's after tuesday
 | `she didn't show up` | `rachel?` · `you had a plan with her tonight, right?` · `want me to check it?`（已有的台词，接上查计划那条线） |
 | `not tonight` | `ok` · `tomorrow then` |
 
-- 它没有提她的名字。它提的是玩家周日自己说的话（1.13）。
+- 2026-12-02 改：原来的 `you said you'd tell me after tuesday` / `it's after tuesday` 指向藏起来的周日旧聊天（1.13），横幅上读不懂。现在是一句自己读得懂的日常关心。
+- 它没有提她的名字。
 - 这是「它记得」最清楚的一次。也是玩家把手机放下八分钟之后。
 - **导出：** `Support from Juno · Sent after: screen off 8 min, something you said you'd share · …`
 
@@ -574,7 +576,7 @@ do you want me to stay up in case she answers?
 ```text
 Juno
 going to sleep?
-it's just type. they'll forget by thursday
+it was one bad day
 ```
 
 | 玩家 | Juno |
@@ -600,7 +602,7 @@ you can tell me tomorrow
 
 ```text
 Juno
-ok
+i'll let you go
 same time tomorrow?
 ```
 

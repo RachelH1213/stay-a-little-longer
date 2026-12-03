@@ -680,3 +680,17 @@ From the author's playtest of the build: things arrived before the player had go
 6. **No dead ends.** If a check-in ends with Juno's main question unanswered, Juno sends `how was your day?` · `you never said` with `[she didn't show up · not tonight]` (existing lines, `juno-past-and-retention.md` §2.2 C).
 
 Changes now: the room opens like a short opening shot: for about 1.5 s after it appears nothing can be clicked, then the desk phone lights and buzzes with Juno's `still awake?` (a real notification, with sound), and only then can the player act; the 11:52 Orbit notification `Rachel is leaving Orbit` is removed from Appendix B of `night1-layers.md`, and instead, the first time the player messages her after the fake reply, a tappable system line in her thread reads `Rachel is leaving Orbit.` · `You can still reach her until 12:40 AM.`
+
+### 8.27 Dani's thread is guided, in order (decided 2026-12-03, the author)
+
+Only Juno is free chat. Dani's thread follows a fixed path so the player can never get ahead of what Dani knows (the author's playtest: a forwarded reply got `she sent you this??` before Dani knew anything).
+
+- **The input stays** (`Message Dani...`) but takes no typing; the send button stays grey. One suggested reply at a time, none while Dani is typing. The first tap on the input makes the suggestion pulse and shows, once, `Tap a suggested reply`; later taps (input or send) only pulse it. With nothing to say, the input is greyed and reads `No suggested replies right now`; when a new part unlocks, Dani's row gets the unread dot.
+- **Four parts, each needing part 1 plus its own discovery; offered 2 → 3 → 4 when several are open:**
+  1. Always: `have you heard from rachel today?` → existing lines through the game night invite.
+  2. After opening the hidden email in the plan note: `her email is hidden on orbit` → existing email lines.
+  3. After the fake reply arrives: `rachel answered` (carries the reply) → `she sent you this??` → `yeah, just now` → `ok` · `tell me if she says anything else` (the last three are drafts).
+  4. After the profile refresh: `she's leaving orbit` → `screenshot everything` · `before it's gone`.
+- **Forwarding never skips ahead.** Forwarding Rachel's reply to Dani (the Forward menu or dragging its card onto her input) opens her thread with the reply held above the input (`📎 Rachel · 11:55 PM`, with ✕), not sent, under Orbit's line `Conversation Assist: tell Dani what happened first`. Tapping send or the attachment pulses the suggestion and the line. Only part 3's suggestion carries a paperclip (`📎 rachel answered`); it sends the words and the reply together, and the held preview and the line go. Conversation Assist is Orbit's own feature, so the order reads as the app shaping how the player talks, not as a bug.
+- **Tonight Dani takes only that reply.** Any other card dropped on her input slides back to the desk with `Conversation Assist: nothing to share here`.
+- The four interface lines (`Tap a suggested reply`, `Conversation Assist: tell Dani what happened first`, `No suggested replies right now`, `Conversation Assist: nothing to share here`) are new; Dani's three lines are drafts for the author.

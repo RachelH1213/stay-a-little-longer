@@ -817,3 +817,16 @@ From the author's playtest: after the email was sent (12:05) nothing happened un
 - **Juno's bedtime line follows the goal:** it comes at the first pause after Dani's `sent` (the email is the night's goal), wherever the player is (a banner if not in Juno's thread). Without the email, it comes at the first pause after 12:40. The `ItsLateFrom` and 10-minute rules go.
 - **`Go to sleep` is noticed when it appears:** it fades in with one soft pulse the moment the night can end, once only.
 - The player can still stay up (refresh her profile, forward her reply, wait for 12:30 and 12:40); nothing else changes.
+
+### 8.40 The first time showing evidence is guided; the last scene keeps its secret (decided 2026-12-03, the author; changes §8.38's first point and §8.30 item 6)
+
+**Showing Juno her message is done by hand, and guided once.**
+- After `she wrote back` · `want me to look at it?`, the suggestions are `i'll show you` · `not now` (draft; replaces `📎 her message`, which sent it for the player). `i'll show you` doesn't send anything; it starts the guide.
+- **The guide, first time only, a thin hint bar at the top of the phone (the game's, not Orbit's), one step at a time:**
+  1. `Go to Rachel's chat.` (Rachel's row pulses.)
+  2. `Hold her message and drag it out of the phone.` (her reply pulses; taking it out makes it a card on the desk, as cards already work: that is the player's screenshot.)
+  3. `Now drag it into Juno's chat.` (Juno's input pulses.)
+  Dropped there, the card goes in as the player's image bubble, and Juno says `ok. i have it` · `what do you want to know?`. If the player already has her card on the desk, the guide starts at step 3. Each step's hint goes when the step is done; Back or leaving keeps the guide where it was.
+- After the first time there is no guide: dragging a card in is how evidence is shown, to Juno and to Dani.
+
+**The last scene shows no words.** As the room goes dark at sleep, the desk phone lights once and buzzes, silently, with nothing written, and goes dark; then the end page. Orbit still replies to Dani as the player by §8.30's rules; the player finds out on Wednesday morning from Dani's `did you send this?` and its screenshot. (Also keeps §2.2's rule that `Conversation Assist` isn't shown on Night 1's last scene; §8.27's composer lines stay.)

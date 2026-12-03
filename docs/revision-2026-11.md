@@ -694,3 +694,10 @@ Only Juno is free chat. Dani's thread follows a fixed path so the player can nev
 - **Forwarding never skips ahead.** Forwarding Rachel's reply to Dani (the Forward menu or dragging its card onto her input) opens her thread with the reply held above the input (`📎 Rachel · 11:55 PM`, with ✕), not sent, under Orbit's line `Conversation Assist: tell Dani what happened first`. Tapping send or the attachment pulses the suggestion and the line. Only part 3's suggestion carries a paperclip (`📎 rachel answered`); it sends the words and the reply together, and the held preview and the line go. Conversation Assist is Orbit's own feature, so the order reads as the app shaping how the player talks, not as a bug.
 - **Tonight Dani takes only that reply.** Any other card dropped on her input slides back to the desk with `Conversation Assist: nothing to share here`.
 - The four interface lines (`Tap a suggested reply`, `Conversation Assist: tell Dani what happened first`, `No suggested replies right now`, `Conversation Assist: nothing to share here`) are new; Dani's three lines are drafts for the author.
+
+### 8.28 Tonight is Tuesday (decided 2026-12-03, the author)
+
+From the author's playtest: `it says saturday` is confusing to a player who doesn't know what day tonight is.
+- **The lock screen shows the date under the time,** as a real phone does: `Tuesday, October 20` (and the right date on every later night and morning).
+- **Juno adds one line:** `it says saturday` · `not tonight` · `did you two move it?`
+- **Not changed:** today's time dividers in threads stay a bare time (`11:31 PM`), as a real app shows the current day; older days keep their weekday.

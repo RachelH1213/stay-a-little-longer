@@ -573,3 +573,21 @@ Built on §8.16's pattern (`review/2026-12-fable-profile-refresh.md` §6): take 
 - The switch cuts to off (or the plan's status to the new answer); 0.3 s still; Orbit's own lines appear as now (`Future changes will wait for you.` · `Plans already accepted stay accepted.`) with no Orbit sound.
 - Then the notebook (opening beside the phone if it was closed) takes the moment: the pen writes a third line under `who said yes`, `i turned it off` (or `i said no to saturday`), with the pen sound. This is the one change to the page for it.
 - Only the first time; turning it on and off again gets the switch and Orbit's lines only. Recorded for the end page (`I turned it off.`).
+
+### 8.18 From the critical audit (decided 2026-12-03)
+
+**Adopted:** `review/2026-12-fable-critical-audit.md` §8 items 1–7, as amended by `review/2026-12-fable-critical-audit-reply.md` (items 1–4 all yes) and the design window's reply. In short:
+
+1. **Rachel's thread in the room opens on the whole of Sunday** (Oct 18: February, `there's something i wanna show you`, `still on for tuesday right`, `9 at halfway`, `see you there`), scrolled to the bottom so the first sight is as now; the rest is a scroll up. This replaces the "last exchange" rule for Rachel only (Juno and Dani keep it).
+2. **Above `SUN`, in the café and the room, the tail of the exchange before it shows:** Rachel's Oct 13 `what are you gonna wear so i can spot you`. It says they have never met, and it has never been answered.
+3. **In the café, after `here`, one more Suggested reply answers it:** `grey coat, by the window` (draft; the author sets the colour from the art). Sent, `Delivered`, no answer. Night 3's `what are you gonna wear this time` answers to it.
+4. **Juno's opening guesses:** after `someone didn't show up`, Juno says `rachel?` · `you had a plan with her tonight, right?` (existing lines) instead of `who was it?`; it knew about tonight from Oct 13 and 18.
+5. **Juno doesn't read out the answer:** instead of `it says you accepted`, Juno says `the plan has a history` · `i'd start there`. The player opens History and sees it for themselves.
+6. **When pointing at the fake, the player says the second half** of the contradiction (the Suggested reply carries it), not Juno.
+7. **`what happened in february?`'s replies lose `i don't know`:** on Sunday the player said `yeah i remember that night`; what they don't know is why she asks now.
+8. **Waiting is an action, not a menu:** putting the phone down lets the clock run on its own (about 2 s a story minute) until something happens (a buzz, Juno, a banner); `Sit for a while`, its menu and its `Rachel's account closes at 12:40 AM` line are removed. While it runs, every story minute is checked for what should happen; the phone down 8 minutes is itself a reason for Juno to write (`you went quiet` · `did i say something wrong?`).
+9. **After 12:40 her thread offers no Suggested replies;** `Delivered` stays under what the player sends.
+10. **Suggested replies stack vertically,** at most three, one per row, fixed height; never cut off at the screen's edge, never wrapped.
+11. **The notebook's text one size larger and darker; Juno's typing can be skipped with a click.**
+12. **Build order (replaces §8.15's):** (1) items 1–11; (2) the end page and the morning; (3) Dani's email; (4) the last ten minutes; (5) charging; (6) then grey-box Nights 2 and 3 end to end before polishing Night 1 further. The four staged moments (§8.17) are being built now; after item 8 their timing is checked again.
+13. **After batch (1), one fresh tester, three questions only:** leaving the café, do they know the two have never met; do they open History on their own; untaught, do they put the phone down.

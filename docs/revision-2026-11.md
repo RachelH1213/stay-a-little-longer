@@ -710,3 +710,26 @@ From the author's playtest: Dani's thread jumped between topics (the game night 
   2. After the hidden contact was opened: the email lines, as before.
   3. **Only after the player forwards Rachel's reply themselves** (the Forward menu, or dragging its card onto Dani's input); never attached automatically. Held until part 1 is done, as §8.27; `📎 rachel answered` → `she sent you this??` → `yeah, just now` → `ok` · `tell me if she says anything else`.
 - **Turned off for now (code kept):** the game night move test of `night1-layers.md` §10.5 (`can you move it to 10 tho`, `i'm at the studio till 9:30`, `i made it. you do the admin`, `did you move it yet?`, `doing it now`, Dani's 10:30 move), until it has clear guidance; and §8.27's part 4 (`she's leaving orbit` → `screenshot everything` · `before it's gone`) until the last ten minutes are built.
+
+### 8.30 Night 1's main line: answer her note (decided 2026-12-03, the author)
+
+From the author's playtest: the night ended because Juno said so, after the player had only followed Juno. Night 1 now asks the player to do two things with their own hands; the night can end once one of them is done or once she has left.
+
+**Why it holds together:** Rachel's note on the plan says `email me if that works: [hidden]`. She was waiting for an email. The player never saw the address because Orbit hid it. So the night's goal is to answer her note: find a way to email her and say Saturday works. Dani has her email (the game pack payment, L3). Juno, part of Orbit, can't help with the hidden contact (`it needs her`), so the player goes outside Juno.
+
+1. **Juno steps back after the History.** Its steering lines stop at `there's something odd in that history`; after the player has seen the History it never pushes the story again (no `are you going to answer her?`). It still answers whatever the player types, and its check-ins follow §8.26.
+2. **The notebook carries the next step,** as questions (drafts):
+   - after `when did i agree to that` is answered: `can i turn it off?`
+   - after the hidden contact is opened: `she wanted an email. who else has it?`
+3. **First win, staged (§8.17's fifth moment):** in Settings › Plans the player turns Auto-Coordinate off: the switch moves, 0.3 s pause, Orbit's two lines `Future changes will wait for you.` · `Plans already accepted stay accepted.`; then the pen writes `i turned it off` under `can i turn it off?` with the pen sound (first time only).
+4. **The main line: write to her with Dani.** Dani's part 2 (§8.29) changes after `want me to try it?`:
+   - suggestion `can we write it together?` → Dani: `ok. what do you want to say` (draft) → an email draft opens inside Dani's thread: `From: Dani · To: Rachel · Subject: from {name}`.
+   - The player picks the email's lines from suggestions, one at a time, in three steps (all drafts):
+     - **Opening (one):** `it's {name}. dani gave me this address` · `this is {name}, using dani's email`
+     - **What happened (one or two, only what the player has found):** `i waited at halfway tonight` (always) · `i never said yes to saturday. orbit did` (saw by/for) · `i turned off the thing that answered for me` (first win) · `i got your note` (read the note) · `your profile says you're leaving at 12:40` (refreshed) · `a message came from your account tonight. was it you?` (the fake arrived)
+     - **Closing (always the same, it answers her note):** `saturday works. 9 at halfway`
+   - Then `Send`: Dani `sending it now` … `sent. i'll tell you if she answers`. Notebook: `Dani emailed her. I told her saturday works.`
+   - The email can be sent before or after 12:40 (email isn't Orbit).
+5. **When the night can end:** `Go to sleep` appears once the email is sent, or once 12:40 has passed. Before either, it isn't offered. Juno's bedtime line comes only then.
+6. **The last scene shows what Orbit sent, not a label:** the desk phone at 1:12 AM shows Dani's last line and the reply Orbit sent as the player, in two lines, then `Sent by Conversation Assist`. If no question of Dani's was left open, Dani sends `you still up?` (draft) and Orbit replies `going to sleep. talk tomorrow.` (draft). A player who never messaged Dani gets no scene.
+7. **Wednesday follows:** if the email was sent, Rachel's reply to it reaches Dani overnight and Dani's morning opens with `she answered` (§3.1).

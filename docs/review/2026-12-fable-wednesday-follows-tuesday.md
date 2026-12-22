@@ -1,46 +1,57 @@
-# 下一步：让周三接上现在的第一晚
+# 下一步：让周三接上现在的第一晚（第二版）
 
-2026-12-22。作者说「继续做游戏本身」。我先核对了构建做到哪（Unity `develop` `6db1931`，最后一次提交是 12 月 3 日），再定下一步做什么。这一份很短：现在的状态、一处必须先修的断口、接下来的顺序、给开发会话的 prompt。
+2026-12-22。第一版写完后，作者让我和总控一起讨论、再查一遍漏洞。这一版是讨论之后的结论。两边没有分歧剩下。
 
----
-
-## 1. 现在做到哪（从代码里核对的）
-
-**游戏已经能从标题一路玩到片尾。** 第一晚 → 周三早上 → 第二晚 → 第三晚 → 周六 → 片尾，三条路线都通。
-
-| | 状态 |
-|---|---|
-| 第一晚 | 做得最细。主线已经改成「回她的纸条」：History → 给她发消息 → 她的「回信」→ 找 Dani → 和 Dani 一起写邮件 → 睡。邮件、结尾页、四个时刻、房间里的钟、第一次赢，都做了。 |
-| 周三到片尾 | 灰盒：最朴素的画面，每一拍都有。我写的那批台词已经换进去了。 |
-| **没做的** | 第二晚的三次倒计时；对一对；三晚的笔记本；最后十分钟；充电的新规则（现在还是 11%、还有 `Leave it charging` 的菜单）；每个玩家不一样的地方（那条消息的另外两个版本等）；看图的反应（已定暂不做）。 |
+- **总控查出六处**（第 2 节标「总控」）。
+- **我自己对着 Unity 代码又查出八处**（标「Fable」），其中三处是我第一版写错了。
+- 这一版没有在 Unity 里跑过：这边没有 Unity，都是读 `develop`（`6db1931`）的代码和台词文件得出的。
 
 ---
 
-## 2. 一处要先修的断口
+## 1. 现在做到哪
 
-第一晚在 12 月 3 日那天改了很多（`revision-2026-11.md` §8.26 到 §8.40）。周三和后面两晚是照**改之前**的第一晚设计的。连起来玩，周三一早就对不上。
+**游戏已经能从标题玩到片尾**，三条路线都通。第一晚做得最细；周三到片尾是灰盒（朴素画面，每一拍都有）。
 
-**现在的构建里，走主线的玩家会遇到这个：**
+**没做的：** 三次倒计时；对一对；三晚的笔记本；最后十分钟；充电的新规则；每个玩家不一样的地方；看图的反应（已定暂不做）。
 
-1. 第一晚，玩家和 Dani 一起写了邮件。里面可能有 `i never said yes to saturday. orbit did`，结尾一定是 `saturday works. 9 at halfway`。Dani 是看着写的，是她发的。
-2. 周三早上，Rachel 的回信是 `tell them i'm fine` · `i'm literally at work`。邮件里写的，她一个字没接。
-3. 然后 Dani 说：`she says she moved it to saturday and you said yes??`。可是昨晚那封邮件就是在说「不是我同意的」，她亲手发的。
-4. 然后 Dani 说：`she says she didn't text you last night` · `at all`。但没有人问过 Rachel 这件事，除非玩家在邮件里问了，或者把那条消息转给过 Dani。
-5. Orbit 半夜替玩家回了 Dani（最后一幕手机亮的那一下）。按 §8.40，玩家该在周三早上从 `did you send this?` 知道。但构建里写了邮件的玩家走的是另一个分支，**永远看不到这一句**。那一下亮就白亮了。
+**断口：** 第一晚在 12 月 3 日改成了「和 Dani 一起给她写邮件」（`revision-2026-11.md` §8.26–§8.40），周三和后两晚是照改之前的第一晚做的。走主线的玩家，周三早上收到的回信是 `tell them i'm fine` · `i'm literally at work`，邮件里写的她一个字没接；Dani 接着说 `she says she moved it to saturday and you said yes??`，而那封邮件是她亲手发的。
 
-**为什么这一处最要紧：** 那封邮件是玩家在第一晚亲手做的唯一一件事，是那一晚的目标。它换来什么回答，就是第一晚有没有意义。现在它换来的是一封跟它无关的回信。
+那封邮件是玩家第一晚亲手做的唯一一件事。它得换来一个回答。
 
-### 2.1 周三早上，改成这样
+---
 
-规矩只有一条，就是 §8.26 第 5 条：**每个人只知道别人告诉过她的事。**
+## 2. 第一版哪里不对
 
-**先说半夜那一条。** Orbit 替玩家回过 Dani 的，不管后面是哪种情况，Dani 的第一句都是 `did you send this?` 加那张截图。然后才是下面的。
+| # | 谁 | 问题 | 怎么改 |
+|---|---|---|---|
+| 1 | Fable | **我读错了构建。** 我写「写了邮件的玩家永远看不到 Orbit 半夜替自己回 Dani 的那一条」。不对：周三锁屏上每种情况都有 `ORBIT · 1:12 AM · Conversation Assist sent a reply to Dani · Review`。缺的只是 Dani 的反应。 | 不用「每种情况都把它放第一句」。见 3.1 |
+| 2 | 总控 | Dani 的 `did you send this?` 在主线里像是没理由：Orbit 回的是一句很平常的 `going to sleep. talk tomorrow.`。 | 核对了 §3.1：截图是「with Orbit's ring」，Dani 那边看得见圆环，所以她问得出来。保留，但放到 Rachel 回信这一段说完之后（一次一个话题，§8.29） |
+| 3 | 总控 | `what did i say`（问周二）和第二晚的 `What do you remember saying?`（问二月）撞车，玩家会分不清。 | 撤回。所有人最后一行都是 `are you ok` |
+| 4 | 总控 + Fable | **第二晚她那一页开头的话也接不上。** `nobody says yes to me that fast so i waited for your email`：主线玩家的邮件昨晚就到了。`while you were getting haunted`：没人告诉过她那条消息的话，她说不出这句。 | 开头几行跟早上的回信一起分版本。见 3.3 |
+| 5 | 总控 | 主线玩家的三个回复里有 `is she okay`，可她刚亲自写了信。 | 换成回答她那句 `are you ok`。见 3.1 |
+| 6 | Fable | **我写的「Dani 的输入框后两晚也不能打字」会造成死路。** 第一晚的规矩其实是：Conversation Assist 和 Suggested replies 都开着才引导，关了就能打字。照我原来写的，关掉的玩家既没有回复可点、又不能打字，答不了 `here or text?`，第二晚卡死。 | 后两晚用第一晚同一条规矩。见 3.4 |
+| 7 | Fable | **「后两晚不按钟」我写得太空，有一处会卡死。** Dani 的 `here or text?` 现在要等玩家处理完 Orbit 那张 `Keep talking` 卡片再过 3 分钟，或者到 12:08。早上说的是「今晚」，玩家晚上先开 Dani 的对话会什么都没有；只拿掉 12:08 又不给别的，就睡不了。 | 每一样写明跟着哪一步。见 3.4 |
+| 8 | Fable | 情况 B 我多写了一行。现在的第一晚里，Dani 提出发邮件之前，玩家一定说过 `she moved our plan and i never saw it`，所以「Dani 没听过」的情况不存在；而 `you said yes??` 在这里读作惊讶，不算矛盾。 | B 只去掉没人问过的那句否认 |
+| 9 | Fable | 情况 C 我写的 `orbit says they're fine with saturday`，读起来像她知道是 Orbit 答的。她不知道。 | 改成 `they said yes to saturday in one second` |
+| 10 | Fable | **Dani 的 `i turned mine off` 现在谁也看不到。** 它是 §8.19 定的三个回收之一。构建里要做过「game night 改时间」那个实验才有，而 §8.29 把实验关了。 | 改挂到邮件上。见 3.2 |
+| 11 | 总控 + Fable | **周二那一对不做之后，二月那一对成了第一次、也是唯一一次「对一对」。** 原来周二那一对是容易的那一对，让玩家先学会这个动作。最重的那一下不能同时是教学。 | 换一对容易的放在前面。见 3.5 |
+| 12 | 总控 | 没人问过那条消息的玩家，需要一个自己能走的入口，不然第二晚看到 `Keep talking` 会接不上。 | 玩家随时可以自己问。见 3.2 |
+| 13 | Fable | 早上还是「读一段、点一下」，没有玩家自己做的事。 | 她问了 `are you ok`，玩家答，她晚上接。见 3.1 |
+| 14 | Fable | 第二晚的 Juno 没接模型，回复之外打什么字都回 `mm`。§8.33 定了不能这样。 | 不放这一轮，记着，等第二晚搬进真手机时一起做 |
 
-**A. 玩家和 Dani 一起写的邮件发出去了**（主线）
+---
 
-Dani：`she answered`，然后是 Rachel 回信的截图。**这封信是写给玩家的**（玩家的邮件开头就说了自己是谁），所以她说的是 `you`。
+## 3. 改成这样
 
-她的信 = 对玩家写的那一两句各回两行，再加固定的三行。草稿，她的声音最后由作者写：
+规矩只有一条，§8.26 第 5 条：**每个人只知道别人告诉过她的事。**
+
+「有人告诉过 Rachel 那条消息」= 玩家在邮件里问了，或者第一晚把那条消息转给过 Dani，或者周三自己问了（3.2）。下面叫「她知道那条消息」。
+
+### 3.1 周三早上
+
+**A. 和 Dani 一起写的邮件发出去了（主线）**
+
+Dani：`she answered`，然后是 Rachel 回信的截图。信是写给玩家的。玩家写的每一句，她回两行（草稿，她的声音最后由作者写）：
 
 | 玩家写了 | 她回 |
 |---|---|
@@ -51,7 +62,7 @@ Dani：`she answered`，然后是 Rachel 回信的截图。**这封信是写给�
 | `your profile says you're leaving at 12:40` | `yes i'm leaving it` · `i was going to tell you saturday like a person` |
 | `a message came from your account tonight. was it you?` | `i didn't message you last night` · `i haven't opened that app since 5` |
 
-固定的三行（接玩家那句 `saturday works. 9 at halfway`）：
+所有人都有的三行：
 
 ```text
 i'm sending you something tonight
@@ -59,119 +70,200 @@ look at it before you say saturday works
 are you ok
 ```
 
-玩家问了那条消息的，最后一行换成：`what did i say`
+然后 Dani：`she's sending it through me` · `i'm the mailbox now`。
 
-然后 Dani：`she's sending it through me` · `i'm the mailbox now`。三个回复照旧（`is she okay` · `what is it` · `ok`）。
+**回复**（最多同时三个）：`tell her i'm ok` · `tell her i'm not sure` · `what is she sending`。
 
-- **`look at it before you say saturday works`**：玩家昨晚说了周六可以。她没有接，她要玩家先看二月。这样第三晚她那句 `saturday` · `9 at halfway` 才是她的回答：玩家答了二月，她才说好。现在的构建里她第三晚只是把玩家说过的话重复一遍。
-- **`what did i say`**：她问「我」说了什么。这一晚没有地方回答她。
-- 原来 Dani 转述的 `she says she didn't text you last night` · `at all` 不要了：她自己说了。
-
-**B. Dani 自己发的邮件**（Orbit 半夜替玩家说了 `yes please. thank you.`，或者玩家只说了好、没一起写）
-
-Rachel 的回信照现在的（`tell them i'm fine` · `i'm literally at work`），这时它是对的：Dani 问的就是她好不好。Dani 接着说的话，看她昨晚知道什么：
-
-| Dani 昨晚 | Dani |
+| 玩家 | Dani |
 |---|---|
-| 听玩家说过 `she moved our plan and i never saw it` | `she says you said yes to saturday` · `i told her you never saw it` |
-| 没听过 | `she says she moved it to saturday and you said yes??`（现在的） |
-| 玩家把那条消息转给过她 | 再加 `i asked her about that message` · `she says she didn't text you last night` · `at all` |
-| 都有 | `she wants to send you something tonight` |
+| `tell her i'm ok` | `ok` · `telling her` |
+| `tell her i'm not sure` | `ok` · `telling her that exactly` |
+| `what is she sending` | `idk. she said "tell them february"`（现在的） |
+
+这一段说完（玩家回了一句、Dani 答了），如果 Orbit 半夜替玩家回过她：Dani `also` · `did you send this?` 加截图，后面照现在的（`no` · `orbit did` → `ok good` · `it didn't sound like you`）。
+
+- **`look at it before you say saturday works`**：玩家昨晚说了周六可以，她没接，要玩家先看二月。这样第三晚她那句 `saturday` · `9 at halfway` 才是回答。现在的构建里，她只是把玩家说过的话重复一遍。
+- **`are you ok` 有人答了**：她「总是反问一句」是定了的声音。这是三晚里第一次，玩家答得了她。
+
+**B. Dani 自己发的邮件**（玩家没接 `want me to try it?`，Orbit 半夜替玩家说了 `yes please. thank you.`）
+
+照现在的。只改一处：`she says she didn't text you last night` · `at all` 只在她知道那条消息时才有。
 
 **C. 没有邮件**
 
-Rachel 自己写给 Dani 的（她等了一晚上玩家的邮件）：
+不管玩家昨晚跟 Dani 说到哪，Dani 都是 `rachel emailed me. about you`（现在「玩家回过 Dani」的分支是 `she answered`，可没人问过她）。Rachel 写给 Dani 的：
 
 ```text
-orbit says they're fine with saturday
-they never emailed
+they said yes to saturday in one second
+then nothing
 are they ok
 ```
 
-Dani：`rachel emailed me. about you`（现在的）→ 截图 → `she wants to send you something tonight`。
+Dani：`she wants to send you something tonight`。
 
-**三种情况都一样的：** 没有人告诉过 Rachel 或 Dani 那条消息的话，周三早上**没有人说它不是她发的**。这位玩家要到第二晚看到 `Keep talking`（`Replies are generated`），或者第三晚的导出，才知道。这比早上直接告诉每个人要好：没问过的人，没有人替他问。笔记本上那行 `not her. she never texted me` 和 Juno 那里的 `she says she didn't text me last night`，也都只在有人说过之后才有。
+### 3.2 没人问过的事没人答，但玩家随时可以问
 
-### 2.2 跟着要动的四处小的
+她不知道那条消息的玩家，周三早上没有人说「不是她发的」。笔记本上 `who wrote that` 留着不划。
 
-| # | 现在 | 改成 | 为什么 |
-|---|---|---|---|
-| 1 | 第二、三晚有几样东西按钟来：`here or text?`（3 分钟后，最晚 12:08）、Orbit 那条通知（7 分钟）、Dani 给号码（打开她那一页之后若干分钟）、Rachel 最后三句（5 分钟后） | 都改成「上一步做完之后的第一个停顿」 | §8.26 写的是「每一晚」，现在只有第一晚照做了 |
-| 2 | 周三可以给 Dani 打字（`i didn't say yes` → `then who did`） | Orbit 里 Dani 的输入框和第一晚一样不能打字。`then who did` 留着，但改成对一个回复的回答：只有知道是 Orbit 替自己同意的、而 Dani 还不知道的玩家，才多一个回复 `i never saw it` | §8.27 定了只有 Juno 能自由打字；第一晚和第二晚不能两套规矩 |
-| 3 | 笔记本周三、周四的问题和答案只存着，没显示 | 显示出来（`2026-12-fable-night2-night3-lines.md` 2.6、3.5，加上最后那个划不掉的问题）。`her email?` 这个问题去掉：第一晚已经改成 `she wanted an email. who else has it?`，而且第一晚就答了 | 第一晚的问题换过了 |
-| 4 | 周二那一对（她的截图对玩家的 History） | **不做了。** 她那张周二的截图留在她那一页上 | 见下 |
+**玩家可以自己问。** 读过那条消息的玩家，Dani 那里多一个回复，用掉之前一直在（早上和晚上都在）：
 
-**周二那一对为什么不做：** 它原来要揭开的是「她写了邮箱，Orbit 藏了」。现在第一晚的 History 里玩家就看到了 `[hidden]`，整个第一晚的主线就是绕开它。到第二晚再对一遍，没有新东西。对一对只留二月那一对：十一行一行对一行，然后五行，玩家这边是空的。一个动作，只为最重的那一下用一次。
+| | |
+|---|---|
+| 玩家 | `did she text me last night` |
+| Dani | `what` · `i'll ask` |
+| 晚上，Dani 先说这件事 | `she says no` · `she says she hasn't opened it since 5` |
+| 然后才是 | `rachel said i can send you something` · `here or text?` |
 
----
+听到否认之后才有的三样：笔记本 `not her. she never texted me`；Juno 那里的回复 `she says she didn't text me last night`；她那一页上「haunted」那一句。
 
-## 3. 接下来的顺序
+从头到尾不问的玩家，到第二晚 `Keep talking` 的说明（`Replies are generated. They are not sent by the person who left.`）自己知道。
 
-| 轮 | 做什么 | 大小 |
+**Dani 的 `i turned mine off`：** 邮件里写了 `i never said yes to saturday. orbit did` 或 `i turned off the thing that answered for me` 的玩家，Dani 是看着写的。早上她在自己那两行后面多三行（现在的台词）：`was that the auto thing` · `i turned mine off` · `it had said yes to three things i've never heard of`。
+
+### 3.3 第二晚她那一页的开头
+
+现在是六行，所有人一样。改成按情况拼：
+
+| 行 | 谁有 | 台词 |
 |---|---|---|
-| **2a（下一步）** | 第 2 节全部：周三早上按邮件回；半夜那一条每种情况都露出来；第二、三晚的事跟着玩家的步子走；Dani 不能打字；三晚的笔记本 | 小。都在现在的灰盒画面里 |
-| 2b | 三次倒计时，和 `Timed replies` | 中 |
-| 2c | 二月那一对。它要用第一晚那套卡片和桌面，所以第二晚她的对话和她那一页要搬到真的手机里 | 大 |
-| 然后 | 最后十分钟、充电；每个玩家不一样的地方 | |
+| 1 | 早上答了 `tell her i'm ok` | `dani says you're ok` · `dani would say that` |
+| | 早上答了 `tell her i'm not sure` | `dani says you're not sure` · `same` |
+| | B、C | `ok so i'm fine`（现在的） |
+| 2 | 她知道那条消息 | `i was counting popcorn tubs while you were getting haunted`（现在的） |
+| 3 | B、C | `it said accepted in one second` · `nobody says yes to me that fast so i waited for your email`（现在的） |
+| | A，早上没有 `so that yes wasn't you` 的 | `it said accepted in one second` · `i believed it` |
+| | A，早上有的 | 没有这一行（早上说过了） |
+| 4 | 所有人 | `look at february first` · `then tell me if you remember writing it`（现在的） |
 
-**2a 做完，请你自己从标题玩到片尾一遍。** 三晚连起来到底怎么样，现在没有人知道，包括我。后面先做什么，应该看那一遍玩下来哪里最空。
+### 3.4 后两晚跟着玩家的步子走
+
+| 现在 | 改成 |
+|---|---|
+| Orbit 的 `Rachel has left Orbit.` · `Keep the conversation going?`：解锁 7 分钟后还没开她的对话才通知 | 第二晚 11:20 一开始就在锁屏上。它是这一晚的开头，像第一晚的 `still awake?` |
+| Dani 的 `here or text?`：卡片处理完 3 分钟后，最晚 12:08 | 卡片处理完之后的第一个停顿，**或者**玩家这一晚打开 Dani 的对话之后，哪个先到算哪个。先真的后假的、先假的后真的，都成立 |
+| Dani 给 Rachel 的号码：打开她那一页 2 分钟后 | 玩家打开过二月那一样、又离开那一页之后的第一个停顿（她说的是 `look at february first`） |
+| `Go to sleep`：她的东西到了或者玩家说了 `not yet`（已经是跟着目标的） | 不变。出现时像第一晚那样轻轻亮一下（§8.39） |
+| 手机放下 8 分钟后 Juno 来一句 | 不变。§8.26：等待可以等来 Juno |
+
+第三晚没有查到按钟来的东西。
+
+**Dani 的输入框，三晚同一条规矩：** Conversation Assist 和 Suggested replies 都开着时，一次只给回复、不能打字（§8.27）；关了就能打字。Messages 里不归 Orbit 管，一直能打字（现在的构建里 Messages 里的 Dani 也看 Orbit 的开关，是错的）。
+
+**打字不能卡住**（总控补的）：Dani 没接模型。玩家打的字对不上任何一个回复时，Dani 把当前的问题再问一遍（`here or text?`），早上则不需要回答也能出门。
+
+### 3.5 对一对：换一对容易的在前面
+
+周二那一对不做了（它要揭开的「邮箱被藏了」，第一晚已经是主线）。但二月那一对前面需要一对容易的。总控提的，我同意：
+
+**她真的写的，对周二那条假的。** 周三早上玩家手里第一次有了她真的写的东西（那封回信的截图，三种情况都有）。把它拖到桌上，放到周二那条消息旁边。一个没有句号、反问一句；一个有句号、把话说完。对上的那一下，笔记本上 `who wrote that` 划掉，玩家自己写下 `not her`。
+
+- 这就是原型里的第三条线索（那条回信不是她的声音），现在用手做一次。
+- 它不需要一行对一行的记号，所以容易。
+- 做过这一对的玩家，到二月那一对已经会了。没做过的，二月那一对第一次给一步一步的提示，像 §8.40 给 Juno 看证据那样。
+
+**它做不进这一轮。** 周三现在是灰盒的朴素画面，没有桌面和卡片。要等第二晚搬进真的手机那一轮（2c）。
 
 ---
 
-## 4. 给开发会话的 prompt（2a）
+## 4. 顺序
+
+| | 做什么 |
+|---|---|
+| **先** | **作者自己从标题玩到片尾一遍**，大约一小时。总控提的，我原来写的是改完再玩，它说得对：三个星期没人玩过后两晚，先玩能把别的断口一起找出来，放进同一轮 |
+| 2a | 第 3 节的 3.1 到 3.4，加上三晚的笔记本。都在现在的灰盒画面里 |
+| 2b | 三次倒计时和 `Timed replies` |
+| 2c | 第二晚搬进真的手机；两对（3.5）；第二晚的 Juno 接上模型 |
+| 然后 | 最后十分钟、充电；每个玩家不一样的地方 |
+
+**玩的时候请留意这几处**（我从代码里看着可疑、但没法确认的）：
+
+1. 周三早上到「出门」之间，有没有觉得自己做了什么。
+2. 第二晚一开始，你第一个想点开的是谁。如果是 Dani，她那里现在是空的。
+3. 她那一页：五样折着的东西，是想一样一样点开，还是像在读报告。
+4. 第二晚给 Juno 打字，它回 `mm` 的时候。
+5. 第三晚的导出，看到第几条开始不想看了。
+6. 周六那一下，够不够。
+
+---
+
+## 5. 给开发会话的 prompt（2a，作者玩过之后再发）
 
 ```text
 Round 2a: Wednesday follows the Tuesday that was actually played
-(docs/review/2026-12-fable-wednesday-follows-tuesday.md, sections 2.1 and 2.2).
+(docs/review/2026-12-fable-wednesday-follows-tuesday.md, section 3).
 
 Night 1 changed on Dec 3 (revision §8.26–§8.40); Wednesday and the later
 nights were built against the Night 1 before that. Fix the seam, in the
 grey box's plain screens. No new art, no countdowns, no pairing.
 
-1. The morning answers the email. Three cases by last night (section 2.1):
-   A the email written with Dani went: Rachel's reply is to the player, two
-   lines for each "what happened" line the player chose (the table), then
-   her three fixed lines; its last line is "what did i say" if the email
-   asked about her message. Then Dani's two lines. B Dani's own email: as
-   built, with Dani's next line by what she was told last night. C no
-   email: Rachel's three lines to Dani.
-2. Orbit's overnight reply to Dani always surfaces: whenever it happened,
-   Dani's first lines are "did you send this?" and its screenshot, in every
-   case, before the rest. Today the email branch skips it.
-3. Nobody denies what nobody asked. "she didn't text you last night" (from
-   Rachel in case A, from Dani in case B) is said only if the email asked,
-   or the player forwarded her reply to Dani on Night 1. Without it: no
-   notebook line "not her. she never texted me", and Juno's reply chip
-   "she says she didn't text me last night" isn't offered.
-4. Revision §8.26 on Nights 2 and 3: no clock fallbacks, nothing arrives
-   mid-page or mid-exchange. Dani's "here or text?", Orbit's Keep talking
-   notification, Dani's contact card for Rachel, and Rachel's last three
-   lines each come at the first pause after the step before them.
-5. Dani's input in Orbit takes no typing on any night (§8.27). "then who
-   did" answers a suggested reply "i never saw it", offered only when the
-   player knows Orbit accepted for them and Dani was never told.
-6. The notebook on Wednesday and Thursday shows its questions and answers
-   (lines doc 2.6 and 3.5, and the one question that is never struck).
-   Drop "her email?" from the later nights.
+"She knows about the message" below means: the email asked about it, or
+the player forwarded her reply to Dani on Night 1, or the player asked on
+Wednesday (item 3).
 
-Lines in section 2.1 are drafts; build them as written. Done when the
-three sample saves, plus one that wrote the email with each of its six
-lines, each reach the credits, and in none of them does anyone on
-Wednesday say something the player's own email already contradicted.
+1. The morning by last night (3.1).
+   A, the email written with Dani went: "she answered", then Rachel's
+   reply to the player: two lines for each "what happened" line the player
+   chose (the table), then three fixed lines; then Dani's two lines.
+   Replies: "tell her i'm ok" / "tell her i'm not sure" / "what is she
+   sending". After the first reply is answered, if Orbit replied to Dani
+   overnight: "also" · "did you send this?" and its screenshot, then as
+   built.
+   B, Dani's own email: as built, except "she says she didn't text you
+   last night" · "at all" only if she knows about the message.
+   C, no email at all (every branch where none was sent): "rachel emailed
+   me. about you", Rachel's three lines to Dani, then "she wants to send
+   you something tonight".
+2. Nobody denies what nobody asked (3.2). Without the denial: no notebook
+   line "not her. she never texted me", and Juno's reply chip "she says
+   she didn't text me last night" isn't offered.
+3. The player can ask (3.2). If they read her Night 1 reply and she doesn't
+   know about the message: Dani has one more reply, "did she text me last
+   night", morning or night, until used → "what" · "i'll ask". At night
+   Dani's answer ("she says no" · "she says she hasn't opened it since 5")
+   comes before "here or text?".
+4. Dani's "i turned mine off" block hangs on the email, not on the game
+   night move test (which is off): it plays when the email had "i never
+   said yes to saturday. orbit did" or "i turned off the thing that
+   answered for me".
+5. The top of Rachel's shared page is put together by case (3.3 table).
+6. Nights 2 and 3 follow the player's steps (3.4 table): Orbit's Keep
+   talking notification is on the 11:20 PM lock screen; "here or text?"
+   comes at the first pause after the card is handled or after Dani's
+   thread is opened that night, whichever is first; Rachel's number comes
+   at the first pause after February was opened and the page left. The
+   3-minute, 7-minute, 2-minute and 12:08 rules go. Go to sleep pulses
+   once when it appears.
+7. Dani's input, all nights: guided (no typing) only while Conversation
+   Assist and Suggested replies are on; typing otherwise. Messages is not
+   Orbit: always typing there, never gated by Orbit's switches. A typed
+   message that matches no reply makes Dani ask her open question again;
+   nothing can block the night.
+8. The notebook on Wednesday and Thursday shows its questions and answers
+   (lines doc 2.6 and 3.5, and the one question that is never struck).
+   "who wrote that" carries over from Night 1 and stays open until the
+   denial is heard. Drop "her email?".
+
+Lines in section 3 are drafts; build them as written. Done when the three
+sample saves, plus one save that wrote the email with each of its six
+lines, plus one with Suggested replies off, each reach the credits, and in
+none of them does anyone say something they were never told, or something
+the player's own email already answered.
 ```
 
 ---
 
-## 5. 要你定的
+## 6. 要你定的
 
-| # | 问题 | 我的建议 |
+| # | 问题 | 两边的建议 |
 |---|---|---|
-| 1 | 下一步做 2a，不是最后十分钟和充电 | 是。第一晚已经是三晚里最细的；断口在它后面 |
-| 2 | 周二那一对不做，只留二月那一对 | 是 |
-| 3 | 没人问过那条消息的玩家，周三早上不被告知「不是她」 | 是 |
-| 4 | Rachel 周三的回信里不答应周六，要玩家先看 | 是。这样第三晚她那句 `saturday` 才是回答 |
+| 1 | 先玩一遍，再做 2a，然后才是最后十分钟和充电 | 是 |
+| 2 | Rachel 周三的回信不答应周六，要玩家先看 | 是 |
+| 3 | 没人问过那条消息的玩家，早上不被告知「不是她」；但可以自己问 | 是 |
+| 4 | 周二那一对不做；前面换成「她真的写的对那条假的」，放 2c | 是 |
+| 5 | 早上玩家可以让 Dani 带话回答她的 `are you ok`，她晚上接一句 | 是。台词是草稿，她的声音你来写 |
 
-## 6. 我没法做的
+## 7. 没法确认的
 
-- **我不能直接在 Unity 里做。** 你电脑上的 `StayALittleLonger_Rebuild` 文件夹在 Remote Control 的列表里，但现在不对云端会话开放；云端这边也没有 Unity。所以还是照原来的办法：我写要做什么，你电脑上的开发会话做。
-- **这三个星期有没有人玩过后两晚，我不知道。** 仓库里 12 月 3 日之后没有新的提交。如果你或者别人玩过，告诉我哪里最不对，顺序可以跟着改。
+- **我不能直接在 Unity 里做，也没跑过构建。** 你电脑上的 `StayALittleLonger_Rebuild` 在 Remote Control 的列表里，但现在不对云端会话开放。第 2 节里关于构建的话都来自读代码。
+- **这三个星期有没有人玩过后两晚，我和总控都不知道。**
+- **`it took my note seven hours to reach you`** 是按邮件 12:05 到算的。玩家如果很晚才发（比如 12:50），差得不多，没另写。

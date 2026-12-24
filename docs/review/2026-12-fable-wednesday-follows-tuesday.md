@@ -180,7 +180,7 @@ Dani：`she wants to send you something tonight`。
 
 | | 做什么 |
 |---|---|
-| **先** | **作者自己从标题玩到片尾一遍**，大约一小时。总控提的，我原来写的是改完再玩，它说得对：三个星期没人玩过后两晚，先玩能把别的断口一起找出来，放进同一轮 |
+| ~~先~~ | ~~作者自己从标题玩到片尾一遍~~（总控和我的建议）。**作者 12-24 定：不先玩，直接做 2a。** 2a 做完的那个构建再从头玩，下面六处那时留意 |
 | 2a | 第 3 节的 3.1 到 3.4，加上三晚的笔记本。都在现在的灰盒画面里 |
 | 2b | 三次倒计时和 `Timed replies` |
 | 2c | 第二晚搬进真的手机；两对（3.5）；第二晚的 Juno 接上模型 |
@@ -197,11 +197,14 @@ Dani：`she wants to send you something tonight`。
 
 ---
 
-## 5. 给开发会话的 prompt（2a，作者玩过之后再发）
+## 5. 给开发会话的 prompt（2a；作者 12-24 定：不先玩，直接发）
 
 ```text
-Round 2a: Wednesday follows the Tuesday that was actually played
-(docs/review/2026-12-fable-wednesday-follows-tuesday.md, section 3).
+Round 2a: Wednesday follows the Tuesday that was actually played.
+Design: the design repository, branch claude/quirky-wright-npkzcf (pull it
+first), docs/review/2026-12-fable-wednesday-follows-tuesday.md, section 3.
+The numbers in brackets below (3.1 … 3.4) are its subsections; lines doc
+means docs/review/2026-12-fable-night2-night3-lines.md.
 
 Night 1 changed on Dec 3 (revision §8.26–§8.40); Wednesday and the later
 nights were built against the Night 1 before that. Fix the seam, in the
@@ -272,7 +275,7 @@ the player's own email already answered.
 
 | # | 问题 | 两边的建议 |
 |---|---|---|
-| 1 | 先玩一遍，再做 2a，然后才是最后十分钟和充电 | 是 |
+| 1 | 先玩一遍，再做 2a，然后才是最后十分钟和充电 | 是。**作者 12-24：直接做 2a，不先玩** |
 | 2 | Rachel 周三的回信不答应周六，要玩家先看 | 是 |
 | 3 | 没人问过那条消息的玩家，早上不被告知「不是她」；但可以自己问 | 是 |
 | 4 | 周二那一对不做；前面换成「她真的写的对那条假的」，放 2c | 是 |

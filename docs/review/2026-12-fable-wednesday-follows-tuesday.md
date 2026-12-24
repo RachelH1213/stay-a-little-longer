@@ -1,6 +1,6 @@
 # 下一步：让周三接上现在的第一晚（第二版）
 
-2026-12-22。第一版写完后，作者让我和总控一起讨论、再查一遍漏洞。这一版是讨论之后的结论。两边没有分歧剩下。
+2026-12-22，12-24 补两处。第一版写完后，作者让我和总控一起讨论、再查一遍漏洞。这一版是讨论之后的结论。总控 12-24 确认：没有分歧剩下，可以合起来给作者。它最后补的两处（`in one second` 别用两次；第二晚的 `Go to sleep` 要写明跟着哪个目标）已经改进 3.1 和 3.4。
 
 - **总控查出六处**（第 2 节标「总控」）。
 - **我自己对着 Unity 代码又查出八处**（标「Fable」），其中三处是我第一版写错了。
@@ -32,7 +32,7 @@
 | 6 | Fable | **我写的「Dani 的输入框后两晚也不能打字」会造成死路。** 第一晚的规矩其实是：Conversation Assist 和 Suggested replies 都开着才引导，关了就能打字。照我原来写的，关掉的玩家既没有回复可点、又不能打字，答不了 `here or text?`，第二晚卡死。 | 后两晚用第一晚同一条规矩。见 3.4 |
 | 7 | Fable | **「后两晚不按钟」我写得太空，有一处会卡死。** Dani 的 `here or text?` 现在要等玩家处理完 Orbit 那张 `Keep talking` 卡片再过 3 分钟，或者到 12:08。早上说的是「今晚」，玩家晚上先开 Dani 的对话会什么都没有；只拿掉 12:08 又不给别的，就睡不了。 | 每一样写明跟着哪一步。见 3.4 |
 | 8 | Fable | 情况 B 我多写了一行。现在的第一晚里，Dani 提出发邮件之前，玩家一定说过 `she moved our plan and i never saw it`，所以「Dani 没听过」的情况不存在；而 `you said yes??` 在这里读作惊讶，不算矛盾。 | B 只去掉没人问过的那句否认 |
-| 9 | Fable | 情况 C 我写的 `orbit says they're fine with saturday`，读起来像她知道是 Orbit 答的。她不知道。 | 改成 `they said yes to saturday in one second` |
+| 9 | Fable | 情况 C 我写的 `orbit says they're fine with saturday`，读起来像她知道是 Orbit 答的。她不知道。 | 改成 `they said yes to saturday`。「一秒钟」留给晚上她那一页说（总控：别用两次） |
 | 10 | Fable | **Dani 的 `i turned mine off` 现在谁也看不到。** 它是 §8.19 定的三个回收之一。构建里要做过「game night 改时间」那个实验才有，而 §8.29 把实验关了。 | 改挂到邮件上。见 3.2 |
 | 11 | 总控 + Fable | **周二那一对不做之后，二月那一对成了第一次、也是唯一一次「对一对」。** 原来周二那一对是容易的那一对，让玩家先学会这个动作。最重的那一下不能同时是教学。 | 换一对容易的放在前面。见 3.5 |
 | 12 | 总控 | 没人问过那条消息的玩家，需要一个自己能走的入口，不然第二晚看到 `Keep talking` 会接不上。 | 玩家随时可以自己问。见 3.2 |
@@ -94,10 +94,12 @@ are you ok
 不管玩家昨晚跟 Dani 说到哪，Dani 都是 `rachel emailed me. about you`（现在「玩家回过 Dani」的分支是 `she answered`，可没人问过她）。Rachel 写给 Dani 的：
 
 ```text
-they said yes to saturday in one second
+they said yes to saturday
 then nothing
 are they ok
 ```
+
+她为什么不信那个「同意」（`it said accepted in one second`），留到晚上她那一页才说。
 
 Dani：`she wants to send you something tonight`。
 
@@ -142,10 +144,19 @@ Dani：`she wants to send you something tonight`。
 | Orbit 的 `Rachel has left Orbit.` · `Keep the conversation going?`：解锁 7 分钟后还没开她的对话才通知 | 第二晚 11:20 一开始就在锁屏上。它是这一晚的开头，像第一晚的 `still awake?` |
 | Dani 的 `here or text?`：卡片处理完 3 分钟后，最晚 12:08 | 卡片处理完之后的第一个停顿，**或者**玩家这一晚打开 Dani 的对话之后，哪个先到算哪个。先真的后假的、先假的后真的，都成立 |
 | Dani 给 Rachel 的号码：打开她那一页 2 分钟后 | 玩家打开过二月那一样、又离开那一页之后的第一个停顿（她说的是 `look at february first`） |
-| `Go to sleep`：她的东西到了或者玩家说了 `not yet`（已经是跟着目标的） | 不变。出现时像第一晚那样轻轻亮一下（§8.39） |
+| `Go to sleep`：她的东西一到就有，哪怕还没点开（或者玩家说了 `not yet`） | 跟着这一晚的目标走，见下 |
 | 手机放下 8 分钟后 Juno 来一句 | 不变。§8.26：等待可以等来 Juno |
 
 第三晚没有查到按钟来的东西。
+
+**第二晚的目标，和 `Go to sleep` 什么时候出现**（总控要求写明的）。目标是她自己说的那两行：`look at february first` · `then tell me if you remember writing it`。看二月，然后告诉她。
+
+| 玩家做到哪 | `Go to sleep` |
+|---|---|
+| 给 Rachel 发出了那条短信（目标做完） | 发出之后的第一个停顿出现，轻轻亮一下，只一次（§8.39 的做法） |
+| 看过二月，Dani 给了她的号码，玩家没有发 | 号码到了就有，不亮。今晚不回答是玩家的选择，第三晚已经有这种情况的写法（她不回，结尾页是 `N3EndNotWritten`） |
+| 对 Dani 说了 `not yet`，没收她的东西 | 照现在的，有 |
+| 她的东西到了，还没看二月 | 没有。现在的构建里这时就能睡，改掉 |
 
 **Dani 的输入框，三晚同一条规矩：** Conversation Assist 和 Suggested replies 都开着时，一次只给回复、不能打字（§8.27）；关了就能打字。Messages 里不归 Orbit 管，一直能打字（现在的构建里 Messages 里的 Dani 也看 Orbit 的开关，是错的）。
 
@@ -211,7 +222,8 @@ Wednesday (item 3).
    B, Dani's own email: as built, except "she says she didn't text you
    last night" · "at all" only if she knows about the message.
    C, no email at all (every branch where none was sent): "rachel emailed
-   me. about you", Rachel's three lines to Dani, then "she wants to send
+   me. about you", Rachel's three lines to Dani ("they said yes to
+   saturday" · "then nothing" · "are they ok"), then "she wants to send
    you something tonight".
 2. Nobody denies what nobody asked (3.2). Without the denial: no notebook
    line "not her. she never texted me", and Juno's reply chip "she says
@@ -231,8 +243,12 @@ Wednesday (item 3).
    comes at the first pause after the card is handled or after Dani's
    thread is opened that night, whichever is first; Rachel's number comes
    at the first pause after February was opened and the page left. The
-   3-minute, 7-minute, 2-minute and 12:08 rules go. Go to sleep pulses
-   once when it appears.
+   3-minute, 7-minute, 2-minute and 12:08 rules go. Go to sleep follows
+   the night's goal (look at February, then tell her): it appears with
+   one pulse at the first pause after the player's text to Rachel is
+   delivered; without that text it appears, no pulse, once Dani has given
+   her number; after "not yet" it is there as built. It is no longer
+   offered just because the link arrived.
 7. Dani's input, all nights: guided (no typing) only while Conversation
    Assist and Suggested replies are on; typing otherwise. Messages is not
    Orbit: always typing there, never gated by Orbit's switches. A typed

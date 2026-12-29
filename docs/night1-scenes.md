@@ -232,7 +232,6 @@ The two older notes (character only, never evidence):
 presentation
 10am
 print boards by 8
-don't apologise for the type
 ```
 
 ```text

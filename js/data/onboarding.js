@@ -5,9 +5,8 @@
    to find out and what they've found) and Photos (their screenshots; since 2026-10-14, see
    js/data/investigation.js). Notes and Photos are the player's, not Orbit's.
 
-   DRAFT, written by Claude Code (2026-10-08; reworked 2026-10-10 for a notebook beside the phone,
-   then the same day for a home screen + Notes app, the author's choice).
-   [author] Every string here is a placeholder for the author's own wording. */
+   Written 2026-10-08; reworked 2026-10-10 for a notebook beside the phone,
+   then the same day for a home screen + Notes app, the author's choice. */
 
 const ONBOARDING = {
   // Inside the phone, first launch only: older notifications under Juno's on the lock screen.
@@ -20,7 +19,7 @@ const ONBOARDING = {
   junoSub: "your Orbit companion",
 
   // The start page, before the story (the author's call, 2026-10-13). Premise and the two choices:
-  // ChatGPT's proposal with Claude Code's edits, chosen by the author as a combined version. All drafts.
+  // A combined version, chosen by the author.
   intro: {
     kicker: "Before you start",
     title: "Stay a Little Longer",
@@ -59,7 +58,7 @@ const ONBOARDING = {
   },
 
   // Juno's thread before tonight: scroll up to see how it started (no flashback scene).
-  // Claude Code drafts (2026-10-13); the 3am line is from the combined proposal.
+  // Added 2026-10-13; the 3am line is from the combined proposal.
   junoHistory: [
     { day: "March 2025", from: "juno", text: "hi. i'm juno\ni'll remember what you tell me, so you don't have to say it twice" },
     { day: "March 2025", from: "me",   text: "ok" },
@@ -69,7 +68,7 @@ const ONBOARDING = {
     { day: "September 2026", from: "juno", text: "you haven't opened orbit since thursday\ni kept your spot" },
   ],
 
-  // Juno's profile, from its name in the thread header. Claude Code drafts (2026-10-13).
+  // Juno's profile, from its name in the thread header (2026-10-13).
   junoProfile: {
     title: "Juno",
     sub: "Your Orbit companion",
@@ -78,7 +77,7 @@ const ONBOARDING = {
     remembers: "Juno remembers",
   },
 
-  // (no longer used) Orbit's one-time sign-in after an update: what should Juno call you? (2026-10-12, Claude Code draft)
+  // (no longer used) Orbit's one-time sign-in after an update: what should Juno call you? (2026-10-12)
   signin: {
     title: "Welcome back",
     body: "Orbit updated overnight. What should Juno call you?",
@@ -86,7 +85,7 @@ const ONBOARDING = {
     button: "Continue",
   },
 
-  // Rachel's profile before and while refreshing (2026-10-13, Claude Code drafts).
+  // Rachel's profile before and while refreshing (2026-10-13).
   profile: {
     stale: "Updated 2 days ago · Pull down to refresh",
     refreshing: "Refreshing…",

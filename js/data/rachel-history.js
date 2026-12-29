@@ -9,7 +9,7 @@
 // What the player said back to "why did you keep talking to me". Tapping the empty reply in her
 // thread opens these; the choice becomes the player's message. `observe`: the observation (LIES "sync"
 // in investigation.js) this answer points to; it's listed first when the player tells Juno what's different.
-// Claude Code drafts from ChatGPT's proposal (2026-10-13).
+// Added 2026-10-13.
 const RACHEL_RECALL = {
   prompt: "What did you say back?",
   options: [
@@ -35,7 +35,7 @@ const RACHEL_HISTORY = [
   { day: "August 2025", from: "me", text: "nothing really. just couldn't sleep" },
   { day: "August 2025", from: "rachel", text: "ok stay here then\nill talk about the plant until you get bored" },
   // The player chooses what they said back (RACHEL_RECALL), so what Rachel was like to them is
-  // theirs to say (the author's call, 2026-10-13). Rachel's line is a Claude Code draft (no full stops).
+  // theirs to say (the author's call, 2026-10-13). Rachel's line has no full stops.
   { day: "August 2025", from: "rachel", text: "ok real question\nwhy did you keep talking to me\nlike after juno introduced us\nmost people ghost after a week lol" },
   { day: "August 2025", from: "me", recall: true },
 
@@ -44,7 +44,7 @@ const RACHEL_HISTORY = [
   { day: "January 2026", from: "rachel", text: "yeah\nanyway look at this" },
 
   // The last time she went quiet, and how she came back. First three lines: the author's (2026-10-12).
-  // "what did i miss" (her asking back) is a Claude Code draft.
+  // "what did i miss" is her asking back.
   { day: "February 2026", from: "me", text: "hello?? are you alive" },
   { day: "February 2026", from: "rachel", text: "sorry i vanished\ncat situation became a plant situation became a floor situation\nim alive unfortunately\nwhat did i miss", evidence: "old-dms" },
 

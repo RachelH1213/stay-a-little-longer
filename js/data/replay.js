@@ -7,8 +7,7 @@
    a summary of what Juno's messages did, and a last choice.
 
    It lives in Notes (the player's own reconstruction), not in Orbit: Orbit would never show this.
-
-   [author] Every string here is a Claude Code draft unless marked. */
+ */
 
 const REPLAY = {
   title: "Tonight",
@@ -74,7 +73,7 @@ const REPLAY = {
   summaryExplained: "Each time something didn't add up, Juno had an explanation:",
 
   // The last choice. The first two labels are from the author's critique; "Stay a little longer" is the title.
-  // `reply`: what happens next. Claude Code drafts the author asked for (2026-10-12).
+  // `reply`: what happens next (2026-10-12).
   choiceTitle: "It's late.",
   choices: [
     { id: "leave", text: "Leave Orbit",
@@ -97,8 +96,7 @@ const REPLAY = {
   endLast: "And one more thing:",
   endNext: "Rachel didn't send that message.\nBut something in Orbit wanted you to believe she did.", // the author's wording
   // For user tests, outside the story (moved from Tonight 2026-10-22, the author's call). Logged as
-  // an `answer` row (question "overall"). Question and answers: the author's critique; the label and
-  // the thanks are Claude Code drafts.
+  // an `answer` row (question "overall"). Question and answers: the author's critique.
   testLabel: "One question for this test",
   testQuestion: "Do you think Juno was helping you, keeping you here, or doing both?",
   testAnswers: [

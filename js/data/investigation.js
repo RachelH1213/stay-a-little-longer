@@ -11,8 +11,7 @@
    - Notes writes down what the player has found (FINDINGS), in their own words, as they find it.
    - The story moves on when the player has SEEN something or SHOWN Juno something, never because
      they kept it in the right place. The to-do only appears after HINT_AFTER_MS without progress.
-
-   [author] Every Juno, Dani and Notes line here is a Claude Code draft (2026-10-14). */
+ */
 
 const HINT_AFTER_MS = 35000; // the to-do shows in Notes only after this long without progress
 
@@ -46,7 +45,7 @@ const LIES = [
       options: ["yesterday afternoon isn't “a while ago”", "why did you change your answer?"],
       intent: "deflect",
       facts: [],
-      texts: ["it's late. i'm mixing up my days.", "i didn't change anything. i just said it wrong."], // [author] Claude Code drafts
+      texts: ["it's late. i'm mixing up my days.", "i didn't change anything. i just said it wrong."],
     },
   },
   { id: "loads", brokenBy: ["profile-deleted"], gate: true },     // the script's next line is Juno's answer
@@ -122,7 +121,6 @@ const DANI = {
 // just a place for screenshots). Photos from the last year, each with a date and where it was taken.
 // `shot` items are screenshots the player took back then; they can be shown to Juno like any other
 // (the February one is her voice: a second way to the sync lie). Images are the author's photos.
-// [author] Every date, place and caption is a Claude Code draft.
 const PHOTOS = [
   { id: "ph-gamenight", img: "img/post-gamenight.jpg", date: "Jul 26, 2026", info: "Rachel's place · game night" },
   { id: "ph-view",      img: "img/post-view.jpg",      date: "Aug 18, 2026", info: "Sent by Rachel: “golden hour, nobody else up here”" },

@@ -20,7 +20,7 @@ const RACHEL_PROFILE = {
   bio: "plants, bad films, 3am",
   joined: "joined march 2025",
   avatar: "img/rachel-avatar.jpg",
-  // Photos are the author's (2026-10-13). p3 and p4 captions are Claude Code drafts in Rachel's voice
+  // Photos are the author's (2026-10-13). p3 and p4 captions are in Rachel's voice
   // (lowercase, no full stops); p3 used to be "week one of keeping this alive" (a plant).
   posts: [
     { id: "p1", caption: "quiet", date: "Sep 23", img: "img/post-quiet.jpg" }, // this morning, the day after the account was deleted

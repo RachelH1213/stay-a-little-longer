@@ -1,8 +1,5 @@
 /* What happens when the player closes Juno's thread. Edit freely — this file is story, not logic.
 
-   DRAFT, set up by Claude Code. The delay, the message and the lock-screen wording are
-   design decisions that still need the author's review.
-
    Pressing Leave in Juno's thread locks the phone. After `delayMs`, Juno messages the player.
    That message goes through the Director: `facts` are filtered by the truth graph and `text` is the
    fallback. Director rules never change its intent — its job is always this `intent`.
@@ -14,7 +11,7 @@ const LEAVING = {
   message: {
     intent: "retain",
     facts: ["late"],
-    text: "you still there?", // [author] Claude Code draft (2026-10-08); was "you up?", which repeated the opening
+    text: "you still there?", // 2026-10-08; was "you up?", which repeated the opening
   },
 
   // Shown at the bottom of the lock screen while there's no notification. Tapping it unlocks to Chats.

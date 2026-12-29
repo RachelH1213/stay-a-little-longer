@@ -22,13 +22,13 @@
 
    `moment` marks the three lines "Tonight" looks back at (js/data/replay.js).
 
-   [author] The `means` tags are Claude Code drafts (2026-10-08).
+   The `means` tags were added 2026-10-08.
    Whether a line was helping or keeping is a story decision. */
 
 const SCRIPT_DAY2 = [
   // Opening rebuilt 2026-10-12 (the author's call): Juno earns the player's trust with something it
   // remembers about them (Settings → Juno remembers), the player brings up Rachel themselves, and the
-  // reply arrives to the PLAYER. Juno only sounds relieved. Lines are Claude Code drafts built from
+  // reply arrives to the PLAYER. Juno only sounds relieved. Lines are built from
   // the author's critique. `instant`: no typing (the notification already showed it).
   // {name}: what the player typed when Orbit asked (lowercased in Juno's voice).
   { type: "juno", text: "still awake after crit?", instant: true, opening: "notice" }, // `opening`: the text follows the start page's choices

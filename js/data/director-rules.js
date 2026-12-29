@@ -1,7 +1,5 @@
 /* How the Director picks Juno's intent. Edit freely — this file is story, not logic.
 
-   DRAFT, proposed by Claude Code. These are narrative decisions and still need the author's review.
-
    Rules only apply to `juno` steps that have a default intent (the model-written lines).
    They are checked top to bottom; the first one whose `when` matches wins.
    If none match, the script's own intent is used.
@@ -17,7 +15,7 @@
 
    `text` is what Juno says if the model fails (and always from file://) when this rule fires.
    Without it, the script's own line would show — written for a different intent.
-   [author] The four `text` lines are Claude Code drafts (2026-10-08).
+   The four `text` lines were added 2026-10-08.
    SIGNALS revised 2026-10-08 (item 6): bare "off" and "later" replaced with phrases, because they
    matched unrelated sentences. Negation ("i don't think it's weird") is still not understood.
    Rules never apply to the notification after Leave (item 7). */

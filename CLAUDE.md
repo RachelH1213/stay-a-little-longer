@@ -93,6 +93,7 @@ Plain `<script>` tags and globals on purpose, so the file opens from disk withou
 - **Time is the story's time.** The status bar clock moves with the script (`clock` steps, the notification's own time, never backwards) and with what the player does (`NIGHT.costs`); "Tonight" reports the story's clock (from 23:31 to when the night ended), never real playing time.
 - **Let the player find it.** No character states a contradiction the player is meant to work out, and the game doesn't announce motives: Juno's manipulation shows in how it talks (warm and needy at first, precise and technical when questioned, intimate again at the end), and the look-back describes what each message *did*, not what Juno "really" meant. (The author's direction, 2026-10-12.)
 - Times in the fiction are fixed strings, not `new Date()`, so screenshots stay reproducible.
+- **Don't label who drafted a line.** Code comments and data files don't mark dialogue, captions or interface text as a draft by Claude Code or any other tool (the author's call, 2026-12-29). A comment can still say what a line is for, or what is waiting for the author's decision.
 - **Going online:** changes collect on the working branch. Open one PR to `main` (which Vercel deploys) only when the author wants to test or show the game, not after every change. Commit messages and PR descriptions are one or two plain sentences about what changed.
 
 ## State

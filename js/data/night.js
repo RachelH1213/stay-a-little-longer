@@ -9,7 +9,7 @@
 
    For demos: index.html?clock=00:28&battery=5 starts the night later and lower (both optional).
 
-   [author] Every number and line here is a Claude Code draft, to tune after playtests. */
+   Every number here can be tuned after playtests. */
 
 const NIGHT = {
   start: "23:31",

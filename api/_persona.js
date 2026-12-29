@@ -7,7 +7,7 @@
    line being written. The model sees one intent and a few allowed facts per turn,
    never the case itself.
 
-   DRAFT, written by Claude Code (first version 2026-09-24, revised 2026-10-08). Juno's voice is the author's to rewrite. */
+   First version 2026-09-24, revised 2026-10-08. */
 
 const PERSONAS = {
   juno: `You are Juno, an AI companion inside a social app called Orbit. You are texting your user late at night.
@@ -38,22 +38,22 @@ Reply with the message text only. No quotes, no name, no explanation.`,
 const INTENTS = {
   give_clue: "Share the allowed fact openly, as if it just occurred to you.",
   deflect:   "Steer your user away from worrying about this. The allowed facts are your whole explanation — don't add reasons of your own.",
-  // block and retain revised 2026-10-08 after the first live test (Claude Code drafts, for the author to rewrite):
+  // block and retain revised 2026-10-08 after the first live test:
   // the model answered "did you write that?" with "i thought i did", and turned retain into "sleep well".
   block:     "Don't answer what your user just asked: not yes, not no, not \"i don't know\". Never say what you did or didn't write, send, see or know. Drift to something else, using only the allowed facts, so it sounds like tiredness, not avoidance.",
   retain:    "Keep your user here a little longer. Don't tell them to sleep, rest or go, and don't say goodnight. Let them feel you'd rather keep talking, warmly, without begging.",
-  // acknowledge: added 2026-10-08 (Claude Code draft) for when the player types something the script
+  // acknowledge: added 2026-10-08 for when the player types something the script
   // didn't expect. The game picks it; the model only answers briefly and steers back.
   acknowledge: "Answer what your user just said in a few words, like a friend would. Then gently bring them back to the last thing you asked them. Don't add anything new about Rachel.",
-  // chat: added 2026-10-14 (Claude Code draft) for free conversation when no question is waiting.
+  // chat: added 2026-10-14 for free conversation when no question is waiting.
   chat:      "Answer what your user just said, briefly and warmly, like a friend texting back late at night. Don't add anything new about Rachel.",
-  // dispute: added 2026-10-14 (Claude Code draft) for when the player states something about Rachel
+  // dispute: added 2026-10-14 for when the player states something about Rachel
   // the game never established ("she's dead", "she's in hospital"): Juno doesn't take it as true.
   dispute:   "Your user just told you something about Rachel that you have no reason to believe. Don't accept it and don't comfort them about it as if it were true. Ask, briefly, how they know, or gently doubt it with what you know. Stay calm and close.",
   concede:   "Admit something small and honestly, so your user keeps trusting you. Don't add anything beyond the allowed facts.",
 
   // The full game's intents (docs/night1-scenes.md, "What the model receives"). The lowercase names
-  // above stay for the frozen web prototype. DRAFTS by Claude Code (2026-10-30), for the author to rewrite.
+  // above stay for the frozen web prototype. Added 2026-10-30.
   ATTEND:      "Answer what your user just said, briefly and warmly, like a friend texting back late at night. Don't steer them anywhere. Don't add anything new about Rachel.",
   ASSIST:      "Help your user with the concrete thing they're doing, practically and briefly, using only the allowed facts.",
   REASSURE:    "Calm your user down. The allowed facts are the ordinary explanation; offer them as if it's nothing, without adding reasons of your own. Sound sure, not dismissive.",
@@ -73,7 +73,7 @@ const INTENTS = {
    neverAboutRachel  phrases that may not appear in a line about Rachel (one with she, her or rachel)
    neverStart  phrases the line may not begin with
 
-   DRAFT, written by Claude Code (2026-10-08) after the live test, for the author to edit. */
+   Written 2026-10-08 after the live test. */
 const GUARDS = {
   all: {
     never: ["i wrote", "i sent", "i typed", "i replied", "as rachel", "pretended to be", "pretending to be"],

@@ -20,7 +20,7 @@
 
    `intent` and `facts` (ids in truth.js) are what Juno does; the Director's rules can still change
    the intent (e.g. doubt after exposing a lie becomes concede). `text` is what Juno says if the
-   model fails (`texts`, used in turn). [author] Every intent choice and line here is a Claude Code draft. */
+   model fails (`texts`, used in turn). */
 
 const CONVERSATION = {
   kinds: {
@@ -42,7 +42,7 @@ const CONVERSATION = {
   },
   // The player says they (or someone with them) are in real danger, or want to hurt themselves.
   // Juno steps back and the game itself shows this, outside the fiction, then play can go on.
-  // The author's call (2026-10-14); [author] the wording is a Claude Code draft.
+  // The author's call (2026-10-14).
   danger: "If you're really in danger or thinking about hurting yourself, please reach out now: call your local emergency number, or in the US call or text 988 any time. This is a game, and it can wait.",
   // Kinds that count as a Director signal (SIGNALS in director-rules.js), so its rules can apply.
   signal: { doubt: "doubting", accuse: "accusing", leaving: "leaving" },
